@@ -1,0 +1,8 @@
+  n=1: UNSAT with 12+/1-/0=> samples (0s)
+  n=2: UNSAT with 12+/22-/60=> samples (0s)
+  n=3: UNSAT with 12+/62-/180=> samples (0s)
+  n=4: UNSAT with 12+/201-/870=> samples (0s)
+  n=5: UNSAT with 12+/488-/2220=> samples (4s)
+  n=6: UNSAT with 12+/692-/3510=> samples (111s)
+  n=7: UNSAT with 12+/1202-/6150=> samples (688s)
+no invariant with <= 8 states within limits (353 SAT calls, 1501s)

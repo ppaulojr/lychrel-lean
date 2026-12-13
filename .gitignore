@@ -1,0 +1,7 @@
+lean/.lake/
+__pycache__/
+*.pyc
+.DS_Store
+search/out/
+search/famdfs2
+search/famdfs3

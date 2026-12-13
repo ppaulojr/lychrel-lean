@@ -1,0 +1,46 @@
+base 6 K=4 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000090 nodes, maxW=5 maxQ=59, cuts=1544748, states=12 skips=0, NODE CAP HIT
+base 6 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000187 nodes, maxW=5 maxQ=59, cuts=338108, states=76 skips=0, NODE CAP HIT
+base 6 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000556 nodes, maxW=175 maxQ=21, cuts=0, states=2269176 skips=37633, NODE CAP HIT
+base 9 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 1 solution(s), 513219396 nodes, maxW=565 maxQ=8, cuts=0, states=569304 skips=20645
+base 9 K=11 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 698831697 nodes, maxW=45 maxQ=8, cuts=0, states=218207 skips=11
+base 12 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000389 nodes, maxW=172 maxQ=0, cuts=0, states=5335267 skips=704, NODE CAP HIT
+base 14 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 813419365 nodes, maxW=134 maxQ=6, cuts=0, states=288708 skips=3554
+base 14 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000723 nodes, maxW=213 maxQ=14, cuts=0, states=1614561 skips=10906, NODE CAP HIT
+base 14 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 1457412809 nodes, maxW=26 maxQ=3, cuts=0, states=113180 skips=2
+base 15 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 1862284473 nodes, maxW=45 maxQ=0, cuts=0, states=634450 skips=0
+base 18 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000538 nodes, maxW=113 maxQ=59, cuts=14178, states=31636 skips=35, NODE CAP HIT
+base 18 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000354 nodes, maxW=112 maxQ=0, cuts=0, states=2381029 skips=256, NODE CAP HIT
+base 19 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 524368373 nodes, maxW=50 maxQ=0, cuts=0, states=131935 skips=180
+base 19 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 7920216621 nodes, maxW=62 maxQ=0, cuts=0, states=1676650 skips=3840
+base 21 K=11 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 1672370792 nodes, maxW=72 maxQ=0, cuts=0, states=313456 skips=0
+base 21 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 3502174066 nodes, maxW=38 maxQ=0, cuts=0, states=609102 skips=48
+base 22 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 8101266706 nodes, maxW=244 maxQ=2, cuts=0, states=1512400 skips=21570
+base 23 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 6297758078 nodes, maxW=287 maxQ=0, cuts=0, states=1321446 skips=5472
+base 23 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 4795433293 nodes, maxW=25 maxQ=0, cuts=0, states=702925 skips=0
+base 24 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 516544870 nodes, maxW=33 maxQ=3, cuts=0, states=16068 skips=1026
+base 24 K=11 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 1647673762 nodes, maxW=73 maxQ=0, cuts=0, states=238766 skips=0
+base 24 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000983 nodes, maxW=179 maxQ=6, cuts=0, states=528313 skips=2, NODE CAP HIT
+base 25 K=11 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 944441192 nodes, maxW=26 maxQ=0, cuts=0, states=126324 skips=0
+base 25 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 2991516167 nodes, maxW=27 maxQ=0, cuts=0, states=374282 skips=4992
+base 27 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 543917354 nodes, maxW=41 maxQ=0, cuts=0, states=82594 skips=1424
+base 27 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 760339988 nodes, maxW=35 maxQ=0, cuts=0, states=95940 skips=0
+base 27 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000172 nodes, maxW=80 maxQ=0, cuts=0, states=1064378 skips=3208, NODE CAP HIT
+base 28 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000001222 nodes, maxW=855 maxQ=0, cuts=0, states=1411851 skips=8365, NODE CAP HIT
+base 28 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000002261 nodes, maxW=508 maxQ=0, cuts=0, states=981583 skips=4, NODE CAP HIT
+base 29 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000002861 nodes, maxW=776 maxQ=0, cuts=0, states=1320187 skips=5742, NODE CAP HIT
+base 29 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000307 nodes, maxW=68 maxQ=0, cuts=0, states=921096 skips=1024, NODE CAP HIT
+base 30 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 7592455416 nodes, maxW=32 maxQ=5, cuts=0, states=22452 skips=4
+base 30 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000284 nodes, maxW=138 maxQ=0, cuts=0, states=1010452 skips=544, NODE CAP HIT
+base 30 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000091 nodes, maxW=48 maxQ=0, cuts=0, states=856158 skips=544, NODE CAP HIT
+base 31 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 3140298815 nodes, maxW=57 maxQ=0, cuts=0, states=365360 skips=2112
+base 31 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000025 nodes, maxW=51 maxQ=0, cuts=0, states=814798 skips=3328, NODE CAP HIT
+base 33 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000001817 nodes, maxW=385 maxQ=0, cuts=0, states=704319 skips=24, NODE CAP HIT
+base 34 K=6 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 585918914 nodes, maxW=106 maxQ=0, cuts=0, states=71508 skips=3816
+base 34 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 5051662770 nodes, maxW=198 maxQ=3, cuts=0, states=381795 skips=17440
+base 34 K=11 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 658715018 nodes, maxW=15 maxQ=0, cuts=0, states=47234 skips=0
+base 34 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000955 nodes, maxW=211 maxQ=0, cuts=0, states=668685 skips=144, NODE CAP HIT
+base 35 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 2580024845 nodes, maxW=55 maxQ=0, cuts=0, states=235778 skips=0
+base 35 K=10 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 1755744359 nodes, maxW=34 maxQ=0, cuts=0, states=130120 skips=0
+base 35 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000251 nodes, maxW=45 maxQ=3, cuts=0, states=450133 skips=3, NODE CAP HIT
+base 36 K=8 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 2746104374 nodes, maxW=47 maxQ=3, cuts=0, states=44410 skips=386
+base 36 K=12 dmax=2 Pmax=2 W<=100000 Q<=60: 0 solution(s), 10000000521 nodes, maxW=197 maxQ=0, cuts=0, states=599939 skips=0, NODE CAP HIT

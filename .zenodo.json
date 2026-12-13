@@ -1,0 +1,14 @@
+{
+  "title": "Lychrel numbers in Lean: a machine-checked proof of Kusayama's base-9 family and an independent base-9 family",
+  "upload_type": "software",
+  "description": "Lean 4 proofs (core library only, standard axioms) that Kusayama's base-9 family N(m) = P 8^m 10581 0^m S, m >= 2, consists of Lychrel numbers, together with an independent base-9 family, re-proofs of known families in bases 2, powers of 2, 11, 17, 20 and 26, and the search code used (including exhaustive negative results for base 10). Priority for base-9 Lychrel numbers belongs to Yuki Kusayama.",
+  "creators": [
+    {"name": "Oliveira Junior, Pedro Paulo de Magalhães"}
+  ],
+  "license": "MIT",
+  "keywords": ["Lychrel numbers", "reverse-and-add", "palindromes", "Lean 4", "formal verification", "base 9"],
+  "related_identifiers": [
+    {"identifier": "https://zenodo.org/records/24581754", "relation": "references", "resource_type": "publication"},
+    {"identifier": "https://github.com/dew-web/lychrel-self-similar", "relation": "references", "resource_type": "software"}
+  ]
+}

@@ -1,0 +1,2425 @@
+✔ [2/30] Built Lychrel.Basic (2.7s)
+⚠ [4/30] Built Lychrel.BaseB (2.8s)
+warning: Lychrel/BaseB.lean:20:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6/30] Built Lychrel.TwentyTwo (1.2s)
+⚠ [7/30] Built Lychrel.Families.Base11 (5.2s)
+warning: Lychrel/Families/Base11.lean:124:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:124:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:124:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:124:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:132:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:132:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:132:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:132:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:140:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:140:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:140:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:140:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:148:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:148:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:148:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:148:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:156:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:156:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:156:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:156:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base11.lean:164:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8/30] Built Lychrel.Families.Base17 (6.4s)
+warning: Lychrel/Families/Base17.lean:124:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:124:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:124:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:124:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:132:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:132:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:132:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:132:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:140:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:140:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:140:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:140:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:148:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:148:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:148:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:148:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:156:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:156:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:156:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:156:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base17.lean:164:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [12/30] Built Lychrel.Families.Base26 (2.3s)
+warning: Lychrel/Families/Base26.lean:92:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:92:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:92:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:92:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:100:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:100:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:100:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:100:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:108:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:108:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:108:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:108:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base26.lean:116:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [13/30] Built Lychrel.Families.Base32 (4.4s)
+warning: Lychrel/Families/Base32.lean:220:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:220:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:220:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:220:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:228:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:228:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:228:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:228:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:236:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:236:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:236:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:236:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:244:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:244:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:244:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:244:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:252:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:252:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:252:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:252:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:260:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:260:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:260:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:260:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:268:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:268:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:268:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:268:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:276:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:276:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:276:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:276:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:284:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:284:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:284:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:284:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:292:59: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P9, P10, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:292:185: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P9, P10, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:292:199: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P9, P10, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:292:212: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P9, P10, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:300:60: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P10, P11, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:300:186: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P10, P11, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:300:200: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P10, P11, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:300:213: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P10, P11, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base32.lean:308:59: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P11, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [14/30] Built Lychrel.Families.Base16 (5.2s)
+warning: Lychrel/Families/Base16.lean:188:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:188:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:188:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:188:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:196:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:196:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:196:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:196:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:204:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:204:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:204:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:204:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:212:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:212:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:212:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:212:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:220:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:220:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:220:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:220:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:228:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:228:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:228:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:228:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:236:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:236:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:236:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:236:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:244:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:244:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:244:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:244:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:252:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:252:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:252:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:252:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base16.lean:260:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P9, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [15/30] Built Lychrel.Families.Base8 (3.9s)
+warning: Lychrel/Families/Base8.lean:156:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:156:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:156:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:156:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:164:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:164:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:164:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:164:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:172:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:172:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:172:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:172:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:180:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:180:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:180:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:180:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:188:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:188:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:188:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:188:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:196:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:196:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:196:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:196:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:204:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:204:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:204:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:204:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base8.lean:212:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [16/30] Built Lychrel.Families.Base2 (2.3s)
+warning: Lychrel/Families/Base2.lean:92:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:92:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:92:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:92:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:100:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:100:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:100:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:100:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:108:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:108:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:108:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:108:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base2.lean:116:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [22/30] Built Lychrel.Families.Base4 (3.2s)
+warning: Lychrel/Families/Base4.lean:124:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:124:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:124:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:124:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:132:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:132:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:132:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:132:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:140:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:140:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:140:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:140:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:148:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:148:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:148:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:148:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:156:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:156:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:156:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:156:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base4.lean:164:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [24/30] Built Lychrel.Families.Base20 (25s)
+warning: Lychrel/Families/Base20.lean:156:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:156:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:156:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:156:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:164:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:164:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:164:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:164:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:172:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:172:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:172:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:172:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:180:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:180:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:180:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:180:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:188:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:188:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:188:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:188:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:196:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:196:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:196:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:196:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:204:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:204:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:204:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:204:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base20.lean:212:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [26/30] Built Lychrel.Families.Base9 (61s)
+warning: Lychrel/Families/Base9.lean:188:2: exponent 398 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:188:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:188:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:188:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:188:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P0, P1, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:196:2: exponent 398 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:196:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:196:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:196:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:196:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P1, P2, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:204:2: exponent 398 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:204:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:204:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:204:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:204:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P2, P3, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:212:2: exponent 399 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:212:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:212:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:212:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:212:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P3, P4, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:220:2: exponent 399 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:220:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:220:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:220:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:220:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P4, P5, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:228:2: exponent 399 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:228:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:228:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:228:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:228:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P5, P6, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:236:2: exponent 399 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:236:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:236:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:236:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:236:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P6, P7, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:244:2: exponent 399 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:244:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:244:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:244:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:244:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P7, P8, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:252:2: exponent 400 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:252:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:252:184: This simp argument is unused:
+  repunit_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:252:198: This simp argument is unused:
+  Nat.pow_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:252:211: This simp argument is unused:
+  Nat.pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P8, P9, ofDigits_append, ofDigits_replicate, List.length_append, List.length_replicate,
+    List.length_cons, List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lychrel/Families/Base9.lean:260:2: exponent 400 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Lychrel/Families/Base9.lean:260:58: This simp argument is unused:
+  List.length_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P9, P0, ofDigits_append, ofDigits_replicate, List.length_replicate, List.length_cons,
+    List.length_nil, ofDigits_cons, ofDigits_nil, List.append_assoc, repunit_succ, Nat.pow_add, Nat.pow_one,
+    Nat.reduceAdd, Nat.reduceMul, Nat.reducePow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [28/30] Built Lychrel (329ms)
+Build completed successfully (30 jobs).

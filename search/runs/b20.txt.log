@@ -1,0 +1,7 @@
+base 20 K=2 delta=1: 0 solution(s), 2660 nodes
+base 20 K=3 delta=1: 0 solution(s), 5700 nodes
+base 20 K=4 delta=1: 0 solution(s), 252110809 nodes
+base 20 K=5 delta=1: 0 solution(s), 160120 nodes
+base 20 K=6 delta=1: 0 solution(s), 2542728398 nodes
+base 20 K=7 delta=1: 0 solution(s), 289911890 nodes
+base 20 K=8 delta=1: 1 solution(s), 9337544183 nodes
