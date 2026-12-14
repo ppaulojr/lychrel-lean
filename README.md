@@ -1,5 +1,7 @@
 # Lychrel numbers in Lean: base-9 families
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169722.svg)](https://doi.org/10.5281/zenodo.25169722)
+
 Machine-checked proofs, in Lean 4, that certain numbers never reach a palindrome under
 reverse-and-add. The main results:
 
@@ -69,6 +71,14 @@ Ronald Sprague (base 2), David Seal (bases 11, 17, 20, 26), Yuki Kusayama (base 
 mizopl (bases 50, 98, 146), T. B. Hughes (base 6, with Lean). The search code, the proof
 generator and the write-up were produced with an AI assistant (Claude) under the author's
 direction.
+
+## Citation
+
+Oliveira Junior, P. P. de M. (2026). *Lychrel numbers in Lean: a machine-checked proof of
+Kusayama's base-9 family and an independent base-9 family* (v1.0.1). Zenodo.
+https://doi.org/10.5281/zenodo.25169722
+
+Please also cite Kusayama's original result: https://zenodo.org/records/24581754
 
 ## License
 

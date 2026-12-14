@@ -2,6 +2,8 @@
 
 Pedro Paulo de Magalhães Oliveira Junior · 13 December 2026
 
+Code and Lean proofs: https://github.com/ppaulojr/lychrel-lean · archived at https://doi.org/10.5281/zenodo.25169722
+
 ## Summary
 
 - **A machine-checked proof of Kusayama's theorem.** Yuki Kusayama showed that N(m) = P 8^m 10581 0^m S is a Lychrel number in base 9 for every m ≥ 2. His proof is computer-assisted, and expert confirmation is listed as pending. We prove the same statement, in his own parametrization, in Lean 4. The Lean kernel checks it using only the three standard axioms.

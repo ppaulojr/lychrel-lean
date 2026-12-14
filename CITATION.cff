@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and cite Kusayama's original base-9 result."
+title: "Lychrel numbers in Lean: a machine-checked proof of Kusayama's base-9 family and an independent base-9 family"
+authors:
+  - family-names: "Oliveira Junior"
+    given-names: "Pedro Paulo de Magalhães"
+version: "1.0.1"
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25169722
+license: MIT
+repository-code: "https://github.com/ppaulojr/lychrel-lean"
+references:
+  - type: software
+    title: "Self-similar reverse-and-add cycles and a base-9 Lychrel family"
+    authors:
+      - family-names: "Kusayama"
+        given-names: "Yuki"
+    url: "https://zenodo.org/records/24581754"
