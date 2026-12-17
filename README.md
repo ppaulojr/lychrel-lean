@@ -18,6 +18,8 @@ reverse-and-add. The main results:
   theorem kusayama (m : Nat) (hm : 2 ≤ m) : IsLychrel 9 (ofDigits 9 (Nd m))
   ```
 
+  See [a concise human-readable proof](verification/PROOF-kusayama.md).
+
 - **An independent base-9 family**, `X 8^(2n) Y 0^(2n) Z` with |X| = |Z| = 396, found by our own
   search (`lean/Lychrel/Families/Base9.lean`). Smallest proved member: 812 base-9 digits.
 
