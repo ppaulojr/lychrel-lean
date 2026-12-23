@@ -32,3 +32,18 @@ Monitor with `tail -f out/b10k16.heavy.*.log` (one PROGRESS line every 10 minute
 `free -g`. If the machine stops, run the same command again: finished jobs are skipped.
 Results are in `out/b10k16.jobs` (one line per pattern) and `out/b10k16.sol.*` (families, if any).
 The last line of a run says EXHAUSTIVE, NOT EXHAUSTIVE or INCOMPLETE.
+
+## One-step setup on a cloud machine
+
+`digitalocean-user-data.sh` does the whole setup and run on a fresh Ubuntu machine with
+16 vCPUs and 128 GB (written for a DigitalOcean Memory-Optimized droplet). Paste these two lines
+as the machine's user data / initialization script:
+
+```
+#!/bin/bash
+curl -fsSL https://raw.githubusercontent.com/ppaulojr/lychrel-lean/main/search/bigbox/digitalocean-user-data.sh | bash
+```
+
+It runs period 16 (the two hard patterns for at most 40 hours) and, on the other cores,
+step 1 of periods 17 to 20. Progress goes to `/root/STATUS.txt`. Destroy the machine when it
+is done: a stopped droplet still bills.
