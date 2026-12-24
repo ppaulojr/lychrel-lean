@@ -7,8 +7,9 @@
 # For each period K:
 #   1. back.c runs every overflow pattern (one per rotation class) in parallel;
 #   2. patterns that hit the state limit (CAPPED) are run again, one at a time, with 8x the limit;
-#   3. patterns that back.c cannot exclude (REACHABLE) are checked with the outside-in search
-#      famdfs3.c, with limits large enough to cover every split of the growth into block pairs.
+#   3. patterns that back.c cannot settle (REACHABLE, or still CAPPED) are checked with the
+#      outside-in search famdfs3.c, with limits that cover every split of the growth into block
+#      pairs. sol=0 cuts=0 nodecap=0 there also excludes the pattern.
 # Results go to out-back/: one file per period, plus summary-kK.txt and progress.log.
 # Everything resumes: after a stop or a reboot, run the same command again.
 # On a Mac the run keeps the computer awake (caffeinate) until it ends.
@@ -35,7 +36,7 @@ while [ "$K" -le "$K2" ]; do
     ./back sweep 10 "$K" $((8 * M)) 1 "$R" 2>> out-back/progress.log > out-back/summary-k$K.txt
   fi
   log "K=$K: $(head -1 out-back/summary-k$K.txt)"
-  for p in $(awk '$1 == "REACHABLE" {print $2}' out-back/summary-k$K.txt); do
+  for p in $(awk '$1 == "REACHABLE" || $1 == "CAPPED" {print $2}' out-back/summary-k$K.txt); do
     J=out-back/check-k$K-$p
     if [ -s "$J.jobs" ] && grep -q "nodecap=0" "$J.jobs"; then continue; fi
     ones=$(echo "obase=2; ibase=16; $(echo "$p" | tr a-f A-F)" | bc | tr -cd 1 | wc -c | tr -d ' ')
