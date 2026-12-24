@@ -5,3 +5,6 @@ __pycache__/
 search/out/
 search/famdfs2
 search/famdfs3
+search/wtab/
+search/out-back/
+search/back
