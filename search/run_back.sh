@@ -2,7 +2,7 @@
 # Base-10 sweep with the backward search (back.c), period by period, on this machine.
 #
 #   ./run_back.sh [first K] [last K] [workers] [max states per worker]
-#   defaults:      12         20      physical cores   40000000 (about 1 GB per worker)
+#   defaults:      12         20      physical cores   50000000 (up to about 1.2 GB per worker)
 #
 # For each period K:
 #   1. back.c runs every overflow pattern (one per rotation class) in parallel;
@@ -19,7 +19,7 @@ if [ -z "$RUN_BACK_AWAKE" ] && command -v caffeinate >/dev/null 2>&1; then
 fi
 K1=${1:-12}; K2=${2:-20}
 CORES=$(sysctl -n hw.physicalcpu 2>/dev/null || getconf _NPROCESSORS_ONLN)
-W=${3:-$CORES}; M=${4:-40000000}
+W=${3:-$CORES}; M=${4:-50000000}
 ulimit -s unlimited 2>/dev/null || ulimit -s 65520 2>/dev/null || true
 cc -O3 -march=native -o back back.c
 cc -O3 -march=native -w -o famdfs3 famdfs3.c

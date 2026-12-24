@@ -56,6 +56,9 @@ typedef struct { int cb[KM], ct[KM], td[KM]; } X;
 static int b, K, o[KM];
 static long long maxst, n, cap, hcap, edges;
 static S *q; static unsigned *h;
+static int narrow;        /* this pattern's interfaces fit in 64 bits: store them in 8 bytes */
+static inline S qget(long long i) { return narrow ? (S)((unsigned long long *)q)[i] : q[i]; }
+static inline void qset(long long i, S k) { if (narrow) ((unsigned long long *)q)[i] = (unsigned long long)k; else q[i] = k; }
 static int rots[KM], nrot, hit, capped;
 static S S0;
 static int verbose, worker_id = -1;
@@ -81,11 +84,8 @@ static void unpack(S k, X *x) {
         x->ct[s] = (int)(k & 1); x->cb[s] = (int)(k >> 1 & 1); k >>= 2;
     }
 }
-static int fits(void) {            /* does every interface fit in 128 bits? */
-    long double v = 1;
-    for (int s = 0; s < K; s++) v *= o[s] ? 4.0L * b : 4.0L;
-    return v < 3.0e38L;
-}
+static long double span(void) { long double v = 1; for (int s = 0; s < K; s++) v *= o[s] ? 4.0L * b : 4.0L; return v; }
+static int fits(void) { return span() < 3.0e38L; }        /* every interface fits in 128 bits */
 static unsigned long long hs(S k) {
     unsigned long long a = (unsigned long long)k * 0x9e3779b97f4a7c15ULL ^ (unsigned long long)(k >> 64) * 0xff51afd7ed558ccdULL;
     a ^= a >> 32; a *= 0xc4ceb9fe1a85ec53ULL; return a ^ (a >> 29);
@@ -93,13 +93,13 @@ static unsigned long long hs(S k) {
 static void add(S k) {
     if (k == S0) hit = 1;
     unsigned long long i = hs(k) & (hcap - 1);
-    while (h[i]) { if (q[h[i] - 1] == k) return; i = (i + 1) & (hcap - 1); }
+    while (h[i]) { if (qget(h[i] - 1) == k) return; i = (i + 1) & (hcap - 1); }
     if (n == cap) { capped = 1; return; }
-    q[n++] = k; h[i] = (unsigned)n;
+    qset(n, k); n++; h[i] = (unsigned)n;
     if (n * 10 > hcap * 7) {
         free(h); hcap *= 2; h = calloc(hcap, sizeof *h);
         if (!h) { fprintf(stderr, "out of memory (hash, %lld states)\n", n); exit(3); }
-        for (long long j = 0; j < n; j++) { i = hs(q[j]) & (hcap - 1); while (h[i]) i = (i + 1) & (hcap - 1); h[i] = (unsigned)(j + 1); }
+        for (long long j = 0; j < n; j++) { i = hs(qget(j)) & (hcap - 1); while (h[i]) i = (i + 1) & (hcap - 1); h[i] = (unsigned)(j + 1); }
     }
 }
 
@@ -275,6 +275,7 @@ static int run(unsigned pat) {
     for (int s = 0; s < K; s++) o[s] = pat >> s & 1;
     n = 0; hit = 0; capped = 0; edges = 0; ngoals = 0;
     if (!fits()) return 3;
+    narrow = span() < 1.8e19L;
     nrot = 0;
     for (int r = 0; r < K; r++) { int ok = 1; for (int s = 0; s < K; s++) if (o[s] != o[(s + r) % K]) ok = 0; if (ok) rots[nrot++] = r; }
     setup_windows();
@@ -285,7 +286,7 @@ static int run(unsigned pat) {
     ngoals = n;
     long long i = 0, nxt = 1 << 22; time_t t0 = time(NULL), tl = t0;
     for (; i < n && !hit && n < maxst && !capped; i++) {
-        unpack(q[i], &x);
+        unpack(qget(i), &x);
         reach();
         for (int B = 0; B < b; B++) for (int T = 0; T < b; T++) { i0 = B * b + T; gB0 = B; gT0 = T; if (can(0, B, T)) pred(0, B, T, B, T); }
         if (i >= nxt) {
