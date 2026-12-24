@@ -9,7 +9,7 @@ Code and Lean proofs: https://github.com/ppaulojr/lychrel-lean · archived at ht
 - **A machine-checked proof of Kusayama's theorem.** Yuki Kusayama showed that N(m) = P 8^m 10581 0^m S is a Lychrel number in base 9 for every m ≥ 2. His proof is computer-assisted, and expert confirmation is listed as pending. We prove the same statement, in his own parametrization, in Lean 4. The Lean kernel checks it using only the three standard axioms.
 - **A second, independent base-9 family.** Our own search found a different family, X 8^{2n} Y 0^{2n} Z, with the same period (10 steps) but much longer fixed parts. Its smallest proved member has 812 base-9 digits. It is also proved in Lean.
 - **What is not new.** Base-9 Lychrel numbers were first published by Kusayama on 11 October 2026. The mechanism, families that reproduce themselves with growing blocks, goes back to David Seal (1996).
-- **Base 10 is still open.** Our exhaustive searches find no family of this kind in base 10 with period up to 15. Kusayama's searches exclude a narrower class up to period 23.
+- **Base 10 is still open.** Our exhaustive searches find no family of this kind in base 10 with period up to 16. Kusayama's searches exclude a narrower class up to period 23.
 
 ## Background
 
@@ -160,7 +160,7 @@ The families come from a search that builds a candidate from the outside in, one
 
 When the search finishes without cutting any branch, its result is exhaustive: no family of that kind exists, of any size. That is what the "none" entries below mean.
 
-- **Base 10:** none for periods K = 2 to 15. At K = 16, 32,765 of the 32,767 overflow patterns (which steps carry out of the top digit) are excluded. The two left are the alternating patterns, an overflow every other step, which are rotations of each other. They are being run on a larger machine.
+- **Base 10:** none for periods K = 2 to 16. K = 16 was finished on 24 December 2026 by a backward search (`search/back.c`) that starts from every interface where a block can fit and works outwards. It excludes the last open overflow pattern (`5555`, an overflow every other step) with 2.2 million states; its rotation `aaaa` is the same case. For K = 2 to 10, and for that pattern, the backward search excludes any number of block pairs and any growth; the other cases use the limits above.
 - **Bases 3, 5, 7, 13, 15, 19, 21, 22, 23 and 25:** none, in a smaller class (at most two block pairs, growth at most two, K ≤ 12).
 - **Base 9:** at K = 10 the search finds both Kusayama's family and ours.
 - **Bases 11, 17, 20, 26 and the powers of 2:** families found and proved in Lean. In bases 11 and 26 the search found Seal's families exactly.

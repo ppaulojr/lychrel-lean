@@ -1,0 +1,10 @@
+Backward search, base 10, K = 16, pattern 5555 (24 December 2026)
+gcc -O3 -march=native -DNARROW -o back64 search/back.c
+WIN=6 ./back64 10 16 400000000 5555
+b=10 K=16 pat=5555 sym=8 goals=40 states=2171073 edges=4495972596 EXCLUDED
+WIN=5 ./back64 10 16 400000000 5555
+b=10 K=16 pat=5555 sym=8 goals=40 states=2836435 edges=5357740658 EXCLUDED
+
+Controls: known families reached in bases 2 (K=4), 4 (K=6), 8 (K=8), 9 (K=10, pattern 318),
+11 (K=6), 20 (K=8, filter off) and 26 (K=4). Base 10, all patterns, K = 2..10: all excluded.
+With and without the window filter, K = 8 (55) and K = 12 (555) agree: excluded.
