@@ -216,8 +216,43 @@ static void goals(int s, int u, int v, int u0, int v0) {
             goals(s + 1, (sig + ct) % b, (sig + cb) % b, u0, v0);
         }
 }
-/* ---------- predecessors: x = what a level passes inwards, p = what it received ---------- */
+/* ---------- predecessors: x = what a level passes inwards, p = what it received ----------
+ * F[s][B+T] = the starting digits (B0,T0) that a level with digits (B,T) at step s < K can come
+ * back to at step K, given x (index B0*b+T0, a bitset). It depends on B+T only. Computed once
+ * per x; the search below then follows only paths that can still close the cycle (without it,
+ * almost all paths die at the last step).                                                       */
 static X x, p;
+static int NW, BB, NS;
+static unsigned long long *F, *U;
+#define FS(s, g) (F + ((size_t)(s) * NS + (g)) * NW)
+static inline void orset(unsigned long long *r, const unsigned long long *f) { for (int j = 0; j < NW; j++) r[j] |= f[j]; }
+static void reach(void) {
+    for (int s = K - 1; s >= 0; s--) {
+        if (o[s]) for (int nb = 0; nb < b; nb++) {                  /* any slid digit t */
+            unsigned long long *u = U + (size_t)nb * NW;
+            for (int j = 0; j < NW; j++) u[j] = 0;
+            if (s + 1 == K) for (int t = 0; t < b; t++) { int k = nb * b + t; u[k >> 6] |= 1ULL << (k & 63); }
+            else for (int t = 0; t < b; t++) orset(u, FS(s + 1, nb + t));
+        }
+        for (int sig = 0; sig < NS; sig++) {
+            unsigned long long *r = FS(s, sig);
+            for (int j = 0; j < NW; j++) r[j] = 0;
+            int d = (sig + x.ct[s]) % b;
+            if (o[s] && d != x.td[s]) continue;
+            for (int c = 0; c < 2; c++) if ((sig + c) / b == x.cb[s]) {
+                int nb = (sig + c) % b;
+                if (o[s]) orset(r, U + (size_t)nb * NW);
+                else if (s + 1 == K) { int k = nb * b + d; r[k >> 6] |= 1ULL << (k & 63); }
+                else orset(r, FS(s + 1, nb + d));
+            }
+        }
+    }
+}
+static int i0, gB0, gT0;  /* the digits the path has to come back to */
+static inline int can(int s, int B, int T) {
+    if (s == K) return B == gB0 && T == gT0;
+    return FS(s, B + T)[i0 >> 6] >> (i0 & 63) & 1;
+}
 static void pred(int s, int B, int T, int B0, int T0) {
     edges++;
     if (s == K) { if (B == B0 && T == T0 && wrap_ok(&p)) add(canon(&p)); return; }
@@ -227,8 +262,8 @@ static void pred(int s, int B, int T, int B0, int T0) {
     for (int c = 0; c < 2; c++) if ((sig + c) / b == x.cb[s]) {
         p.cb[s] = c;
         int nb = (sig + c) % b;
-        if (o[s]) { for (int t = 0; t < b; t++) { p.td[s] = t; if (ends_ok(&p, s)) pred(s + 1, nb, t, B0, T0); } }
-        else if (ends_ok(&p, s)) pred(s + 1, nb, d, B0, T0);
+        if (o[s]) { for (int t = 0; t < b; t++) if (can(s + 1, nb, t)) { p.td[s] = t; if (ends_ok(&p, s)) pred(s + 1, nb, t, B0, T0); } }
+        else if (can(s + 1, nb, d) && ends_ok(&p, s)) pred(s + 1, nb, d, B0, T0);
     }
 }
 
@@ -251,7 +286,8 @@ static int run(unsigned pat) {
     long long i = 0, nxt = 1 << 22; time_t t0 = time(NULL), tl = t0;
     for (; i < n && !hit && n < maxst && !capped; i++) {
         unpack(q[i], &x);
-        for (int B = 0; B < b; B++) for (int T = 0; T < b; T++) pred(0, B, T, B, T);
+        reach();
+        for (int B = 0; B < b; B++) for (int T = 0; T < b; T++) { i0 = B * b + T; gB0 = B; gT0 = T; if (can(0, B, T)) pred(0, B, T, B, T); }
         if (i >= nxt) {
             nxt += 1 << 22; time_t now = time(NULL);
             if (verbose || now - tl >= 300) {
@@ -348,12 +384,14 @@ int main(int argc, char **argv) {
     }
     char **a = argv + sw;
     b = atoi(a[1]); K = atoi(a[2]); maxst = atoll(a[3]);
-    if (b < 2 || K < 1 || K > 24 || maxst < 1) { fprintf(stderr, "limits: 2 <= base, 1 <= K <= 24\n"); return 1; }
+    if (b < 2 || b > 64 || K < 1 || K > 24 || maxst < 1) { fprintf(stderr, "limits: 2 <= base <= 64, 1 <= K <= 24\n"); return 1; }
     if (getenv("WMAX")) WMAX = atoi(getenv("WMAX"));
     if (getenv("WCOST")) WCOST = atof(getenv("WCOST"));
     if (getenv("WIN") && !atoi(getenv("WIN"))) WON = 0;
     if (getenv("WDIR")) WDIR = getenv("WDIR");
     mkdir(WDIR, 0755);
+    BB = b * b; NW = (BB + 63) / 64; NS = 2 * b - 1;
+    F = malloc((size_t)K * NS * NW * sizeof *F); U = malloc((size_t)b * NW * sizeof *U);
     cap = maxst + (1 << 22); hcap = 1 << 22;
     q = mmap(NULL, (size_t)cap * sizeof(S), PROT_READ | PROT_WRITE, MAP_PRIVATE | MAP_ANON | MAP_NORESERVE, -1, 0);
     h = calloc(hcap, sizeof *h);
