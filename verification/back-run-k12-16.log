@@ -1,0 +1,13 @@
+2026-12-24 17:33:25 K=12: sweep with 6 workers, up to 50000000 states each
+2026-12-24 17:34:45 K=12: base 10 K=12: classes 179, listed 179: excluded 179, reachable 0, capped 0, too wide 0; largest set 1163290 (pattern 1d5) -> ALL EXCLUDED
+2026-12-24 17:34:45 K=13: sweep with 6 workers, up to 50000000 states each
+2026-12-24 17:36:02 K=13: base 10 K=13: classes 315, listed 315: excluded 315, reachable 0, capped 0, too wide 0; largest set 4091558 (pattern 355) -> ALL EXCLUDED
+2026-12-24 17:36:02 K=14: sweep with 6 workers, up to 50000000 states each
+2026-12-24 17:46:06 K=14: base 10 K=14: classes 595, listed 595: excluded 595, reachable 0, capped 0, too wide 0; largest set 26698284 (pattern 749) -> ALL EXCLUDED
+2026-12-24 17:46:06 K=15: sweep with 6 workers, up to 50000000 states each
+2026-12-24 18:24:06 K=15: capped patterns again, one at a time, 400000000 states
+2026-12-24 18:41:44 K=15: base 10 K=15: classes 1095, listed 1095: excluded 1095, reachable 0, capped 0, too wide 0; largest set 67484688 (pattern 61d) -> ALL EXCLUDED
+2026-12-24 18:41:44 K=16: sweep with 6 workers, up to 50000000 states each
+2026-12-24 21:08:39 K=16: capped patterns again, one at a time, 400000000 states
+2026-12-25 07:10:22 K=16: base 10 K=16: classes 2067, listed 2067: excluded 2067, reachable 0, capped 0, too wide 0; largest set 262316960 (pattern 1d55) -> ALL EXCLUDED
+2026-12-25 07:10:22 done: see out-back/summary-k*.txt and out-back/check-*.jobs

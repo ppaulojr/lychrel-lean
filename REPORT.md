@@ -160,7 +160,7 @@ The families come from a search that builds a candidate from the outside in, one
 
 When the search finishes without cutting any branch, its result is exhaustive: no family of that kind exists, of any size. That is what the "none" entries below mean.
 
-- **Base 10:** none for periods K = 2 to 16. K = 16 was finished on 24 December 2026 by a backward search (`search/back.c`) that starts from every interface where a block can fit and works outwards. It excludes the last open overflow pattern (`5555`, an overflow every other step) with 2.2 million states; its rotation `aaaa` is the same case. For K = 2 to 10, and for that pattern, the backward search excludes any number of block pairs and any growth; the other cases use the limits above.
+- **Base 10:** none for periods K = 2 to 16, with no limit on the number of block pairs or on how the growth is split among them. This comes from a backward search (`search/back.c`) that starts from every interface where a block can fit and works outwards, run over every overflow pattern (which steps carry out of the top digit). It settles every pattern but one, at K = 11, which the outside-in search finishes. K = 16 took about 24 hours of CPU time. Details in `verification/base10-k2-16.md`.
 - **Bases 3, 5, 7, 13, 15, 19, 21, 22, 23 and 25:** none, in a smaller class (at most two block pairs, growth at most two, K ≤ 12).
 - **Base 9:** at K = 10 the search finds both Kusayama's family and ours.
 - **Bases 11, 17, 20, 26 and the powers of 2:** families found and proved in Lean. In bases 11 and 26 the search found Seal's families exactly.

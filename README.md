@@ -64,7 +64,7 @@ All main theorems depend only on `propext`, `Classical.choice` and `Quot.sound`;
 
 ## Base 10
 
-No base-10 Lychrel number is known. Our searches exclude families of this kind in base 10 for periods K = 2 to 16 (`search/famdfs3.c`, and `search/back.c` for the alternating pattern at K = 16).
+No base-10 Lychrel number is known. Our searches exclude families with single-digit blocks in base 10 for periods K = 2 to 16, with no limit on the number of block pairs (`search/back.c`; one pattern at K = 11 by `search/famdfs3.c`). Details in `verification/base10-k2-16.md`.
 Kusayama reports that base 10 has no two-run cycles for periods 2 to 23.
 
 ## Credits
