@@ -1,0 +1,4 @@
+k=35276 n=14650 d_no=13 -> fooling at D=12 (beam 2000, width <= 48)
+  T= 32: outer controller not found
+  T= 40: outer controller not found
+  T= 48: outer controller not found

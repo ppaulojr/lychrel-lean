@@ -1,0 +1,4 @@
+bz_inter_ratio   196 mean over 24 p100 iterates = 0.78107; refs 0.78123 +- 0.00121 (N=20); z = -0.13
+xz_inter_ratio   196 mean over 24 p100 iterates = 0.80251; refs 0.80390 +- 0.00223 (N=20); z = -0.62
+He               196 mean over 24 p100 iterates = 1.50012; refs 1.49993 +- 0.00063 (N=20); z = 0.30
+H1               196 mean over 24 p100 iterates = 3.30154; refs 3.30151 +- 0.00066 (N=20); z = 0.05

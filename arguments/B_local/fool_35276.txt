@@ -1,0 +1,21 @@
+k=35276 n=14650 d_no=13 -> fooling at D=12
+  T= 1: VERIFIED witness, w=1, outer ctrl 0, inner ctrl 7
+  T= 2: VERIFIED witness, w=1, outer ctrl 0, inner ctrl 3
+  T= 3: VERIFIED witness, w=1, outer ctrl 0, inner ctrl 1
+  T= 4: VERIFIED witness, w=3, outer ctrl 10 0 0, inner ctrl 10 9 10
+  T= 5: VERIFIED witness, w=3, outer ctrl 5 0 0, inner ctrl 6 4 5
+  T= 6: VERIFIED witness, w=4, outer ctrl 1 0 0 0, inner ctrl 1 5 8 15
+  T= 7: VERIFIED witness, w=4, outer ctrl 7 3 0 0, inner ctrl 9 13 1 7
+  T= 8: VERIFIED witness, w=4, outer ctrl 18 1 0 0, inner ctrl 11 14 10 13
+  T= 9: VERIFIED witness, w=4, outer ctrl 9 1 0 0, inner ctrl 2 8 7 6
+  T=10: VERIFIED witness, w=4, outer ctrl 6 5 0 0, inner ctrl 2 6 1 5
+  T=11: VERIFIED witness, w=4, outer ctrl 7 7 0 0, inner ctrl 1 7 10 12
+  T=12: no witness found (w<=5)
+  T=13: no witness found (w<=5)
+  T=14: no witness found (w<=5)
+  T=15: no witness found (w<=5)
+  T=16: no witness found (w<=5)
+  T=17: no witness found (w<=5)
+  T=18: no witness found (w<=5)
+  T=19: no witness found (w<=5)
+  T=20: no witness found (w<=5)

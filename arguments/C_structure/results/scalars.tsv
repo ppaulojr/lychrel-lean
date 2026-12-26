@@ -1,0 +1,1777 @@
+analysis	feature	x196	ref_mean	ref_sd	z	p	holm_q	extreme
+A: small-start reference, all features	E:Bfrac_g0	0.44967304	0.45013322	0.00033	-1.366	0.185	1	0
+A: small-start reference, all features	E:Bfrac_g1	0.44522322	0.44552895	0.0003171	-0.945	0.355	1	0
+A: small-start reference, all features	E:Bfrac_g2	0.44737676	0.44684629	0.0003301	1.575	0.129	1	0
+A: small-start reference, all features	E:Cfrac_g0	0.4993227	0.49958103	0.0003151	-0.803	0.43	1	0
+A: small-start reference, all features	E:Cfrac_g1	0.49992781	0.50016618	0.0003181	-0.734	0.47	1	0
+A: small-start reference, all features	E:Cfrac_g2	0.50088317	0.50011386	0.0003587	2.101	0.0468	1	0
+A: small-start reference, all features	E:D_eq0	0.38644444	0.38158333	0.003693	1.290	0.21	1	0
+A: small-start reference, all features	E:D_eq1	0.30166667	0.30137037	0.00322	0.090	0.929	1	0
+A: small-start reference, all features	E:D_eq2	0.11188889	0.11673611	0.003246	-1.463	0.157	1	0
+A: small-start reference, all features	E:D_eq3	0.080888889	0.083796296	0.002919	-0.976	0.339	1	0
+A: small-start reference, all features	E:D_max	30	19.791667	2.587	3.866	0.000784	nan	1
+A: small-start reference, all features	E:D_mean	1.4401111	1.4411991	0.01753	-0.061	0.952	1	0
+A: small-start reference, all features	E:N9frac_g0	0.099243233	0.098959303	0.0001326	2.098	0.0471	1	0
+A: small-start reference, all features	E:N9frac_g1	0.10962036	0.10931225	0.0001707	1.768	0.0902	1	0
+A: small-start reference, all features	E:N9frac_g2	0.10688105	0.10662412	0.0003039	0.828	0.416	1	0
+A: small-start reference, all features	E:Peq_g0	0.11259578	0.11264315	0.0001814	-0.256	0.8	1	0
+A: small-start reference, all features	E:Peq_g1	0.50242352	0.50242376	0.0003966	-0.001	1	1	0
+A: small-start reference, all features	E:Peq_g2	0.50153446	0.50083197	0.000302	2.279	0.0323	1	0
+A: small-start reference, all features	E:Pm1_g0	0.096361646	0.096578896	0.0002187	-0.973	0.341	1	0
+A: small-start reference, all features	E:Pm1_g1	0.24812832	0.24817338	0.0001974	-0.224	0.825	1	0
+A: small-start reference, all features	E:Pm1_g2	0.24861604	0.24894881	0.0001523	-2.141	0.0431	1	0
+A: small-start reference, all features	E:Pp1_g0	0.096347661	0.096695023	0.0001637	-2.079	0.049	1	0
+A: small-start reference, all features	E:Pp1_g1	0.24944816	0.24940285	0.0002389	0.186	0.854	1	0
+A: small-start reference, all features	E:Pp1_g2	0.2498495	0.25021922	0.0002093	-1.731	0.0969	1	0
+A: small-start reference, all features	E:R_minus_log2h_max	23.603395	22.142281	2.426	0.590	0.561	nan	1
+A: small-start reference, all features	E:R_minus_log2h_mean	2.1191485	2.1337534	0.03084	-0.464	0.647	nan	1
+A: small-start reference, all features	E:R_minus_log2h_sd	2.853817	2.8774657	0.03548	-0.653	0.52	nan	1
+A: small-start reference, all features	E:adj_MI_g0	0.0066923699	0.0060758264	0.0005066	1.193	0.245	1	0
+A: small-start reference, all features	E:adj_MI_g1	0.00057558388	0.00060062341	5.873e-05	-0.418	0.68	1	0
+A: small-start reference, all features	E:adj_MI_g2	0.0072896162	0.0083213871	0.0008285	-1.220	0.235	1	0
+A: small-start reference, all features	E:adj_equal_g0	0.1113076	0.11129647	0.0005612	0.019	0.985	1	0
+A: small-start reference, all features	E:adj_equal_g1	0.10077754	0.10094314	0.0004517	-0.359	0.723	1	0
+A: small-start reference, all features	E:adj_equal_g2	0.11125459	0.11191021	0.00079	-0.813	0.424	1	0
+A: small-start reference, all features	E:blev_MI_g0	0.0025189865	0.002550022	0.0001759	-0.173	0.864	1	0
+A: small-start reference, all features	E:blev_MI_g1	1.8352021	1.8351095	0.001125	0.081	0.936	1	0
+A: small-start reference, all features	E:blev_MI_g2	1.8235074	1.825509	0.001002	-1.956	0.0627	1	0
+A: small-start reference, all features	E:bulk_digit0_g0	0.10525394	0.10471665	0.0005834	0.902	0.376	1	0
+A: small-start reference, all features	E:bulk_digit0_g1	0.1023242	0.10251527	0.0003823	-0.490	0.629	1	0
+A: small-start reference, all features	E:bulk_digit0_g2	0.10492492	0.1042096	0.0005728	1.224	0.233	1	0
+A: small-start reference, all features	E:bulk_digit1_g0	0.099278759	0.09883998	0.0004782	0.899	0.378	1	0
+A: small-start reference, all features	E:bulk_digit1_g1	0.097833815	0.098322888	0.0003278	-1.462	0.157	1	0
+A: small-start reference, all features	E:bulk_digit1_g2	0.098427868	0.097753066	0.0004444	1.488	0.15	1	0
+A: small-start reference, all features	E:bulk_digit2_g0	0.099220354	0.099013709	0.0004378	0.462	0.648	1	0
+A: small-start reference, all features	E:bulk_digit2_g1	0.10015049	0.10023393	0.0004189	-0.195	0.847	1	0
+A: small-start reference, all features	E:bulk_digit2_g2	0.098443803	0.09948422	0.0007221	-1.412	0.171	1	0
+A: small-start reference, all features	E:bulk_digit3_g0	0.097405035	0.097458439	0.0003204	-0.163	0.872	1	0
+A: small-start reference, all features	E:bulk_digit3_g1	0.098963432	0.098891021	0.0004664	0.152	0.88	1	0
+A: small-start reference, all features	E:bulk_digit3_g2	0.097059707	0.097750103	0.0006264	-1.080	0.291	1	0
+A: small-start reference, all features	E:bulk_digit4_g0	0.099688785	0.099841429	0.0003357	-0.446	0.66	1	0
+A: small-start reference, all features	E:bulk_digit4_g1	0.10055766	0.10008996	0.0003789	1.209	0.239	1	0
+A: small-start reference, all features	E:bulk_digit4_g2	0.10029913	0.1008988	0.0005312	-1.106	0.28	1	0
+A: small-start reference, all features	E:bulk_digit5_g0	0.099330013	0.10004067	0.000477	-1.460	0.158	1	0
+A: small-start reference, all features	E:bulk_digit5_g1	0.10022835	0.10015212	0.0004977	0.150	0.882	1	0
+A: small-start reference, all features	E:bulk_digit5_g2	0.10058596	0.10089303	0.0005401	-0.557	0.583	1	0
+A: small-start reference, all features	E:bulk_digit6_g0	0.097967629	0.097581089	0.0005233	0.724	0.477	1	0
+A: small-start reference, all features	E:bulk_digit6_g1	0.098863873	0.098671036	0.0002916	0.648	0.523	1	0
+A: small-start reference, all features	E:bulk_digit6_g2	0.098493885	0.097528646	0.0004431	2.135	0.0437	1	0
+A: small-start reference, all features	E:bulk_digit7_g0	0.099264456	0.099351814	0.000424	-0.202	0.842	1	0
+A: small-start reference, all features	E:bulk_digit7_g1	0.099785436	0.10031464	0.0004205	-1.233	0.23	1	0
+A: small-start reference, all features	E:bulk_digit7_g2	0.099693587	0.099337714	0.0006624	0.526	0.604	1	0
+A: small-start reference, all features	E:bulk_digit8_g0	0.098554062	0.098575995	0.0004899	-0.044	0.965	1	0
+A: small-start reference, all features	E:bulk_digit8_g1	0.098489886	0.098384055	0.0004752	0.218	0.829	1	0
+A: small-start reference, all features	E:bulk_digit8_g2	0.097626549	0.097887225	0.0007085	-0.360	0.722	1	0
+A: small-start reference, all features	E:bulk_digit9_g0	0.10403697	0.10458024	0.0004904	-1.085	0.289	1	0
+A: small-start reference, all features	E:bulk_digit9_g1	0.10280286	0.10242509	0.0004552	0.813	0.425	1	0
+A: small-start reference, all features	E:bulk_digit9_g2	0.10444459	0.10425759	0.000533	0.344	0.734	1	0
+A: small-start reference, all features	E:bulk_even_g0	0.50068477	0.49972887	0.0006831	1.371	0.184	1	0
+A: small-start reference, all features	E:bulk_even_g1	0.50038611	0.49989425	0.0006643	0.725	0.476	1	0
+A: small-start reference, all features	E:bulk_even_g2	0.49978829	0.50000849	0.0008034	-0.269	0.791	1	0
+A: small-start reference, all features	E:carry_bin00_g0	0.49148881	0.49570684	0.003118	-1.326	0.198	1	0
+A: small-start reference, all features	E:carry_bin00_g1	0.50007627	0.502478	0.003161	-0.744	0.464	1	0
+A: small-start reference, all features	E:carry_bin00_g2	0.50845537	0.5002101	0.003891	2.076	0.0493	1	0
+A: small-start reference, all features	E:carry_bin01_g0	0.50034572	0.50042974	0.002794	-0.029	0.977	1	0
+A: small-start reference, all features	E:carry_bin01_g1	0.49567238	0.49975189	0.003223	-1.240	0.227	1	0
+A: small-start reference, all features	E:carry_bin01_g2	0.49091489	0.49913879	0.00363	-2.220	0.0366	1	0
+A: small-start reference, all features	E:carry_bin02_g0	0.50431425	0.49957527	0.002825	1.644	0.114	1	0
+A: small-start reference, all features	E:carry_bin02_g1	0.49993619	0.49912323	0.003303	0.241	0.812	1	0
+A: small-start reference, all features	E:carry_bin02_g2	0.5040284	0.49990057	0.00334	1.211	0.238	1	0
+A: small-start reference, all features	E:carry_bin03_g0	0.49277229	0.50044775	0.003126	-2.406	0.0246	1	0
+A: small-start reference, all features	E:carry_bin03_g1	0.50139226	0.49966479	0.002338	0.724	0.476	1	0
+A: small-start reference, all features	E:carry_bin03_g2	0.49674215	0.49944511	0.004692	-0.564	0.578	1	0
+A: small-start reference, all features	E:carry_bin04_g0	0.49704354	0.49992232	0.003196	-0.883	0.387	1	0
+A: small-start reference, all features	E:carry_bin04_g1	0.49780433	0.49935293	0.003134	-0.484	0.633	1	0
+A: small-start reference, all features	E:carry_bin04_g2	0.50485039	0.49843655	0.003803	1.652	0.112	1	0
+A: small-start reference, all features	E:carry_bin05_g0	0.50063136	0.50050845	0.002695	0.045	0.965	1	0
+A: small-start reference, all features	E:carry_bin05_g1	0.50283134	0.49964738	0.002881	1.083	0.29	1	0
+A: small-start reference, all features	E:carry_bin05_g2	0.50693781	0.50130231	0.00241	2.291	0.0314	1	0
+A: small-start reference, all features	E:carry_bin06_g0	0.49457856	0.4998989	0.003194	-1.632	0.116	1	0
+A: small-start reference, all features	E:carry_bin06_g1	0.50162135	0.49972681	0.002525	0.735	0.47	1	0
+A: small-start reference, all features	E:carry_bin06_g2	0.50273075	0.49868698	0.003669	1.080	0.291	1	0
+A: small-start reference, all features	E:carry_bin07_g0	0.50249302	0.50037346	0.003914	0.531	0.601	1	0
+A: small-start reference, all features	E:carry_bin07_g1	0.50352454	0.50056532	0.002722	1.065	0.298	1	0
+A: small-start reference, all features	E:carry_bin07_g2	0.49327865	0.5003716	0.004627	-1.502	0.147	1	0
+A: small-start reference, all features	E:carry_bin08_g0	0.50260894	0.49991332	0.002545	1.038	0.31	1	0
+A: small-start reference, all features	E:carry_bin08_g1	0.49938769	0.49933568	0.002641	0.019	0.985	nan	0
+A: small-start reference, all features	E:carry_bin08_g2	0.50027295	0.49998682	0.003326	0.084	0.934	1	0
+A: small-start reference, all features	E:carry_bin09_g0	0.49884185	0.50074207	0.002923	-0.637	0.53	1	0
+A: small-start reference, all features	E:carry_bin09_g1	0.50140658	0.49993036	0.002448	0.591	0.56	1	0
+A: small-start reference, all features	E:carry_bin09_g2	0.49963504	0.50070376	0.003182	-0.329	0.745	1	0
+A: small-start reference, all features	E:carry_bin10_g0	0.49925059	0.50076631	0.002972	-0.500	0.622	1	0
+A: small-start reference, all features	E:carry_bin10_g1	0.50161788	0.50034097	0.001799	0.695	0.494	1	0
+A: small-start reference, all features	E:carry_bin10_g2	0.5000909	0.50061705	0.003707	-0.139	0.891	1	0
+A: small-start reference, all features	E:carry_bin11_g0	0.5017656	0.49998446	0.002968	0.588	0.562	1	0
+A: small-start reference, all features	E:carry_bin11_g1	0.49914408	0.49921817	0.002711	-0.027	0.979	1	0
+A: small-start reference, all features	E:carry_bin11_g2	0.49956734	0.50002787	0.003514	-0.128	0.899	1	0
+A: small-start reference, all features	E:carry_bin12_g0	0.50269201	0.5002569	0.004067	0.587	0.563	1	0
+A: small-start reference, all features	E:carry_bin12_g1	0.50353217	0.50029616	0.002388	1.328	0.197	1	0
+A: small-start reference, all features	E:carry_bin12_g2	0.49285389	0.50026317	0.005072	-1.431	0.166	1	0
+A: small-start reference, all features	E:carry_bin13_g0	0.49495768	0.49981113	0.003413	-1.393	0.177	1	0
+A: small-start reference, all features	E:carry_bin13_g1	0.50051083	0.49949688	0.00269	0.369	0.715	1	0
+A: small-start reference, all features	E:carry_bin13_g2	0.50177579	0.49861983	0.003708	0.834	0.413	1	0
+A: small-start reference, all features	E:carry_bin14_g0	0.50021473	0.50021087	0.002736	0.001	0.999	1	0
+A: small-start reference, all features	E:carry_bin14_g1	0.50150702	0.49992764	0.00286	0.541	0.594	1	0
+A: small-start reference, all features	E:carry_bin14_g2	0.50432802	0.50116778	0.002327	1.331	0.196	1	0
+A: small-start reference, all features	E:carry_bin15_g0	0.49790276	0.49932649	0.00328	-0.425	0.675	1	0
+A: small-start reference, all features	E:carry_bin15_g1	0.49951503	0.4995039	0.002798	0.004	0.997	1	0
+A: small-start reference, all features	E:carry_bin15_g2	0.50407318	0.49855798	0.004223	1.280	0.213	1	0
+A: small-start reference, all features	E:carry_bin16_g0	0.49327077	0.50059407	0.003351	-2.141	0.0431	1	0
+A: small-start reference, all features	E:carry_bin16_g1	0.50219377	0.49951756	0.002295	1.142	0.265	1	0
+A: small-start reference, all features	E:carry_bin16_g2	0.50004551	0.49982895	0.00462	0.046	0.964	1	0
+A: small-start reference, all features	E:carry_bin17_g0	0.50307612	0.49932912	0.002952	1.244	0.226	1	0
+A: small-start reference, all features	E:carry_bin17_g1	0.49872338	0.49899426	0.003099	-0.086	0.932	1	0
+A: small-start reference, all features	E:carry_bin17_g2	0.50680814	0.49972189	0.003663	1.895	0.0707	1	0
+A: small-start reference, all features	E:carry_bin18_g0	0.49996425	0.50070137	0.002593	-0.278	0.783	1	0
+A: small-start reference, all features	E:carry_bin18_g1	0.49471669	0.49954466	0.003013	-1.570	0.13	1	0
+A: small-start reference, all features	E:carry_bin18_g2	0.4896445	0.49872371	0.004123	-2.158	0.0416	1	0
+A: small-start reference, all features	E:carry_bin19_g0	0.49143008	0.49647305	0.003177	-1.555	0.134	1	0
+A: small-start reference, all features	E:carry_bin19_g1	0.49928224	0.50147564	0.00289	-0.744	0.465	1	0
+A: small-start reference, all features	E:carry_bin19_g2	0.50601198	0.50059669	0.003107	1.708	0.101	1	0
+A: small-start reference, all features	E:cin_acf1	-0.16372063	-0.15853184	0.007855	-0.647	0.524	1	0
+A: small-start reference, all features	E:cin_acf2	-0.059581507	-0.080881093	0.0085	2.455	0.0221	1	0
+A: small-start reference, all features	E:cin_acf3	-0.10350141	-0.089904737	0.008814	-1.511	0.144	1	0
+A: small-start reference, all features	E:cin_acf4	0.03112898	0.044701986	0.01175	-1.132	0.269	1	0
+A: small-start reference, all features	E:cin_acf5	-0.033031867	-0.033217779	0.008814	0.021	0.984	1	0
+A: small-start reference, all features	E:cin_freq	0.50744444	0.50514815	0.003609	0.623	0.539	1	0
+A: small-start reference, all features	E:cin_h1	0.98041867	0.98163692	0.001819	-0.656	0.518	1	0
+A: small-start reference, all features	E:cin_h2	0.97472206	0.97287008	0.002341	0.775	0.446	1	0
+A: small-start reference, all features	E:cin_h4	0.95058108	0.95083149	0.003224	-0.076	0.94	1	0
+A: small-start reference, all features	E:cin_h8	0.70089758	0.69787286	0.007504	0.395	0.697	1	0
+A: small-start reference, all features	E:cin_p1_t01	0.077731092	0.089257028	0.018	-0.627	0.537	nan	0
+A: small-start reference, all features	E:cin_p1_t02	0.41165414	0.42726551	0.01897	-0.806	0.428	1	0
+A: small-start reference, all features	E:cin_p1_t03	0.27659574	0.29403598	0.02235	-0.765	0.452	1	0
+A: small-start reference, all features	E:cin_p1_t04	0.35809019	0.38431208	0.02089	-1.230	0.231	1	0
+A: small-start reference, all features	E:cin_p1_t05	0.31103679	0.29039335	0.02291	0.883	0.387	1	0
+A: small-start reference, all features	E:cin_p1_t06	0.64285714	0.6309631	0.01184	0.985	0.335	1	0
+A: small-start reference, all features	E:cin_p1_t07	0.8594306	0.84873422	0.01025	1.023	0.317	1	0
+A: small-start reference, all features	E:cin_p1_t08	0.67007498	0.66965556	0.012	0.034	0.973	1	0
+A: small-start reference, all features	E:cin_p1_t09	0.58189655	0.58833221	0.01307	-0.482	0.634	1	0
+A: small-start reference, all features	E:cin_p1_t10	0.27310924	0.27218218	0.02158	0.042	0.967	1	0
+A: small-start reference, all features	E:cin_p1_t11	0.29032258	0.35899647	0.04868	-1.382	0.18	1	0
+A: small-start reference, all features	E:cin_p1_t12	0.95918367	0.93278063	0.01487	1.739	0.0954	1	0
+A: small-start reference, all features	E:cin_p1_t13	0.26303855	0.27937169	0.02051	-0.780	0.443	1	0
+A: small-start reference, all features	E:cin_p1_t14	0.32911392	0.24907387	0.05295	1.481	0.152	1	0
+A: small-start reference, all features	E:cin_p1_t15	0.51345756	0.51944427	0.0237	-0.247	0.807	1	0
+A: small-start reference, all features	E:cin_p1_t16	0.99380165	0.99330833	0.003661	0.132	0.896	1	0
+A: small-start reference, all features	E:cin_p1_t17	0.30315361	0.31021278	0.01112	-0.622	0.54	1	0
+A: small-start reference, all features	E:cin_p1_t18	0.68041237	0.68246756	0.02509	-0.080	0.937	1	0
+A: small-start reference, all features	E:cin_t_MI	0.19619496	0.18637794	0.006914	1.391	0.177	1	0
+A: small-start reference, all features	E:corr_zB_zN9	-0.29488488	-0.29629329	0.009691	0.142	0.888	1	0
+A: small-start reference, all features	E:dd_MI_g0	0.00025462472	0.00031088074	4.837e-05	-1.139	0.266	1	0
+A: small-start reference, all features	E:dd_MI_g1	0.039779498	0.040577033	0.000648	-1.206	0.24	1	0
+A: small-start reference, all features	E:dd_MI_g2	0.0094489352	0.00989238	0.0003047	-1.426	0.167	1	0
+A: small-start reference, all features	E:frac_g1	0.36555556	0.36	0.004634	1.175	0.252	1	0
+A: small-start reference, all features	E:frac_g2	0.21811111	0.22639815	0.00655	-1.240	0.228	1	0
+A: small-start reference, all features	E:high00_even_g1	0.45805471	0.46145334	0.008796	-0.379	0.708	1	0
+A: small-start reference, all features	E:high00_even_g2	0.36169129	0.34003831	0.008355	2.539	0.0183	1	0
+A: small-start reference, all features	E:high00_mean_g1	5.918845	5.7968937	0.09085	1.315	0.201	1	0
+A: small-start reference, all features	E:high00_mean_g2	5.8904738	5.8102125	0.0782	1.006	0.325	nan	0
+A: small-start reference, all features	E:high01_even_g0	0.38243928	0.40209268	0.01053	-1.829	0.0804	1	0
+A: small-start reference, all features	E:high01_even_g1	0.46778116	0.47059532	0.009018	-0.306	0.763	1	0
+A: small-start reference, all features	E:high01_even_g2	0.36321956	0.35745964	0.01027	0.550	0.588	1	0
+A: small-start reference, all features	E:high01_mean_g0	4.7136376	4.6018876	0.08252	1.327	0.198	1	0
+A: small-start reference, all features	E:high01_mean_g1	4.6617021	4.7010312	0.03476	-1.109	0.279	1	0
+A: small-start reference, all features	E:high01_mean_g2	4.8741722	4.8294374	0.08098	0.541	0.594	1	0
+A: small-start reference, all features	E:high02_even_g0	0.39044569	0.40028867	0.01041	-0.926	0.364	1	0
+A: small-start reference, all features	E:high02_even_g1	0.5	0.49677471	0.009823	0.322	0.751	1	0
+A: small-start reference, all features	E:high02_even_g2	0.40091696	0.40226368	0.008359	-0.158	0.876	1	0
+A: small-start reference, all features	E:high02_mean_g0	4.4803843	4.4753965	0.06046	0.081	0.936	1	0
+A: small-start reference, all features	E:high02_mean_g1	4.493921	4.5686576	0.0441	-1.661	0.11	1	0
+A: small-start reference, all features	E:high02_mean_g2	4.4686704	4.5655281	0.08841	-1.073	0.294	1	0
+A: small-start reference, all features	E:high03_even_g0	0.54363491	0.53447544	0.007394	1.214	0.237	1	0
+A: small-start reference, all features	E:high03_even_g1	0.51610942	0.50333994	0.008868	1.411	0.172	1	0
+A: small-start reference, all features	E:high03_even_g2	0.46612328	0.47508337	0.01263	-0.695	0.494	1	0
+A: small-start reference, all features	E:high03_mean_g0	4.4798505	4.5314947	0.05289	-0.957	0.349	1	0
+A: small-start reference, all features	E:high03_mean_g1	4.4571429	4.521599	0.06385	-0.989	0.333	1	0
+A: small-start reference, all features	E:high03_mean_g2	4.6204789	4.5573234	0.06837	0.905	0.375	1	0
+A: small-start reference, all features	E:high04_even_g0	0.50226848	0.5036154	0.009445	-0.140	0.89	1	0
+A: small-start reference, all features	E:high04_even_g1	0.51823708	0.50379594	0.009023	1.568	0.131	1	0
+A: small-start reference, all features	E:high04_even_g2	0.51095262	0.50219926	0.01215	0.706	0.487	1	0
+A: small-start reference, all features	E:high04_mean_g0	4.4358153	4.4927376	0.04895	-1.139	0.266	1	0
+A: small-start reference, all features	E:high04_mean_g1	4.4951368	4.5027527	0.04694	-0.159	0.875	1	0
+A: small-start reference, all features	E:high04_mean_g2	4.4472746	4.5137154	0.07756	-0.839	0.41	1	0
+A: small-start reference, all features	E:high05_even_g0	0.49559648	0.49909177	0.008467	-0.404	0.69	1	0
+A: small-start reference, all features	E:high05_even_g1	0.4881459	0.49739572	0.008635	-1.050	0.305	1	0
+A: small-start reference, all features	E:high05_even_g2	0.49821701	0.49858865	0.01213	-0.030	0.976	1	0
+A: small-start reference, all features	E:high05_mean_g0	4.514545	4.4986309	0.04845	0.322	0.75	1	0
+A: small-start reference, all features	E:high05_mean_g1	4.4115502	4.4994892	0.04322	-1.994	0.0582	1	0
+A: small-start reference, all features	E:high05_mean_g2	4.4202751	4.4933306	0.06962	-1.028	0.315	1	0
+A: small-start reference, all features	E:high06_even_g0	0.48759007	0.50031038	0.007242	-1.721	0.0987	1	0
+A: small-start reference, all features	E:high06_even_g1	0.48145897	0.50059982	0.008855	-2.118	0.0452	1	0
+A: small-start reference, all features	E:high06_even_g2	0.49974529	0.50282904	0.01271	-0.238	0.814	1	0
+A: small-start reference, all features	E:high06_mean_g0	4.5108086	4.5110407	0.0517	-0.004	0.997	1	0
+A: small-start reference, all features	E:high06_mean_g1	4.518541	4.489864	0.05012	0.561	0.581	1	0
+A: small-start reference, all features	E:high06_mean_g2	4.5736118	4.4928396	0.07201	1.099	0.283	1	0
+A: small-start reference, all features	E:high07_even_g0	0.50120096	0.50254972	0.008367	-0.158	0.876	1	0
+A: small-start reference, all features	E:high07_even_g1	0.50273556	0.49780136	0.008851	0.546	0.59	1	0
+A: small-start reference, all features	E:high07_even_g2	0.51451859	0.50038359	0.008703	1.591	0.125	1	0
+A: small-start reference, all features	E:high07_mean_g0	4.4785161	4.5086505	0.04672	-0.632	0.534	1	0
+A: small-start reference, all features	E:high07_mean_g1	4.5404255	4.5026105	0.03709	0.999	0.328	1	0
+A: small-start reference, all features	E:high07_mean_g2	4.4365767	4.4769304	0.08915	-0.444	0.662	1	0
+A: small-start reference, all features	E:high08_even_g0	0.50813985	0.50126244	0.007766	0.868	0.395	1	0
+A: small-start reference, all features	E:high08_even_g1	0.49969605	0.49854733	0.006816	0.165	0.87	1	0
+A: small-start reference, all features	E:high08_even_g2	0.50483953	0.49938797	0.01267	0.422	0.677	1	0
+A: small-start reference, all features	E:high08_mean_g0	4.42087	4.5048776	0.04493	-1.832	0.08	1	0
+A: small-start reference, all features	E:high08_mean_g1	4.4571429	4.5070816	0.04993	-0.980	0.337	1	0
+A: small-start reference, all features	E:high08_mean_g2	4.5206317	4.5121216	0.05765	0.145	0.886	1	0
+A: small-start reference, all features	E:high09_even_g0	0.50040032	0.50096039	0.007249	-0.076	0.94	1	0
+A: small-start reference, all features	E:high09_even_g1	0.50851064	0.50049332	0.008881	0.885	0.386	1	0
+A: small-start reference, all features	E:high09_even_g2	0.50891493	0.50143923	0.01063	0.689	0.498	1	0
+A: small-start reference, all features	E:high09_mean_g0	4.5348279	4.5151769	0.03645	0.528	0.602	1	0
+A: small-start reference, all features	E:high09_mean_g1	4.4854103	4.5198788	0.0462	-0.731	0.472	1	0
+A: small-start reference, all features	E:high09_mean_g2	4.4971982	4.5148346	0.07617	-0.227	0.823	1	0
+A: small-start reference, all features	E:high10_even_g0	0.496664	0.49943183	0.007077	-0.383	0.705	1	0
+A: small-start reference, all features	E:high10_even_g1	0.50030395	0.50045326	0.008692	-0.017	0.987	1	0
+A: small-start reference, all features	E:high10_even_g2	0.50127356	0.50211603	0.00851	-0.097	0.924	1	0
+A: small-start reference, all features	E:high10_mean_g0	4.5652522	4.5001876	0.04339	1.469	0.155	1	0
+A: small-start reference, all features	E:high10_mean_g1	4.5355623	4.5048663	0.05369	0.560	0.581	1	0
+A: small-start reference, all features	E:high10_mean_g2	4.5853286	4.5008947	0.06819	1.213	0.237	1	0
+A: small-start reference, all features	E:high11_even_g0	0.50120096	0.49920468	0.008749	0.224	0.825	1	0
+A: small-start reference, all features	E:high11_even_g1	0.50577508	0.50128908	0.008699	0.505	0.618	1	0
+A: small-start reference, all features	E:high11_even_g2	0.48497198	0.50179343	0.01322	-1.247	0.225	1	0
+A: small-start reference, all features	E:high11_mean_g0	4.4251401	4.5060898	0.048	-1.652	0.112	1	0
+A: small-start reference, all features	E:high11_mean_g1	4.4431611	4.5009351	0.04798	-1.180	0.25	1	0
+A: small-start reference, all features	E:high11_mean_g2	4.6006113	4.4907966	0.06083	1.769	0.0902	1	0
+A: small-start reference, all features	E:high12_even_g0	0.49079263	0.50287226	0.008005	-1.479	0.153	1	0
+A: small-start reference, all features	E:high12_even_g1	0.50577508	0.50240117	0.009606	0.344	0.734	1	0
+A: small-start reference, all features	E:high12_even_g2	0.49516047	0.49947121	0.01069	-0.395	0.696	1	0
+A: small-start reference, all features	E:high12_mean_g0	4.4686416	4.4958033	0.05412	-0.492	0.628	1	0
+A: small-start reference, all features	E:high12_mean_g1	4.5106383	4.5079963	0.05277	0.049	0.961	1	0
+A: small-start reference, all features	E:high12_mean_g2	4.481406	4.5195351	0.03951	-0.946	0.354	1	0
+A: small-start reference, all features	E:high13_even_g0	0.51374433	0.50230468	0.008568	1.308	0.204	1	0
+A: small-start reference, all features	E:high13_even_g1	0.5112462	0.49967112	0.0093	1.219	0.235	1	0
+A: small-start reference, all features	E:high13_even_g2	0.49108507	0.49926524	0.01249	-0.642	0.527	1	0
+A: small-start reference, all features	E:high13_mean_g0	4.3725647	4.4960021	0.04609	-2.624	0.0152	1	0
+A: small-start reference, all features	E:high13_mean_g1	4.5416413	4.5161421	0.05814	0.430	0.671	1	0
+A: small-start reference, all features	E:high13_mean_g2	4.4915945	4.507017	0.06629	-0.228	0.822	1	0
+A: small-start reference, all features	E:high14_even_g0	0.51454497	0.50099271	0.00955	1.390	0.178	1	0
+A: small-start reference, all features	E:high14_even_g1	0.50091185	0.50292899	0.007926	-0.249	0.805	1	0
+A: small-start reference, all features	E:high14_even_g2	0.49668874	0.50058141	0.01308	-0.292	0.773	1	0
+A: small-start reference, all features	E:high14_mean_g0	4.456632	4.518937	0.0401	-1.522	0.142	1	0
+A: small-start reference, all features	E:high14_mean_g1	4.5610942	4.5005735	0.04207	1.410	0.172	1	0
+A: small-start reference, all features	E:high14_mean_g2	4.5787061	4.4810937	0.07165	1.335	0.195	1	0
+A: small-start reference, all features	E:high15_even_g0	0.49239392	0.50202708	0.008133	-1.161	0.258	1	0
+A: small-start reference, all features	E:high15_even_g1	0.51428571	0.50388702	0.01145	0.890	0.383	1	0
+A: small-start reference, all features	E:high15_even_g2	0.49719817	0.50049587	0.01025	-0.315	0.755	1	0
+A: small-start reference, all features	E:high15_mean_g0	4.556712	4.4831875	0.05272	1.366	0.185	1	0
+A: small-start reference, all features	E:high15_mean_g1	4.5319149	4.5055344	0.03472	0.745	0.464	1	0
+A: small-start reference, all features	E:high15_mean_g2	4.5048395	4.5003897	0.08095	0.054	0.958	1	0
+A: small-start reference, all features	E:lev00_MI_g1	2.2463278	2.257396	0.01402	-0.773	0.447	1	0
+A: small-start reference, all features	E:lev00_MI_g2	2.0931482	2.0809055	0.008962	1.338	0.194	1	0
+A: small-start reference, all features	E:lev01_MI_g0	0.37146502	0.39091376	0.01467	-1.299	0.207	1	0
+A: small-start reference, all features	E:lev01_MI_g1	2.3061952	2.2990543	0.007635	0.916	0.369	1	0
+A: small-start reference, all features	E:lev01_MI_g2	2.3040718	2.2976639	0.004772	1.316	0.201	1	0
+A: small-start reference, all features	E:lev02_MI_g0	0.047162852	0.054659668	0.006457	-1.138	0.267	1	0
+A: small-start reference, all features	E:lev02_MI_g1	1.8537032	1.8493161	0.01079	0.398	0.694	1	0
+A: small-start reference, all features	E:lev02_MI_g2	1.8327376	1.8279927	0.01114	0.417	0.68	1	0
+A: small-start reference, all features	E:lev03_MI_g0	0.022649941	0.027136326	0.004015	-1.095	0.285	1	0
+A: small-start reference, all features	E:lev03_MI_g1	1.8327083	1.8321344	0.008907	0.063	0.95	1	0
+A: small-start reference, all features	E:lev03_MI_g2	1.8249725	1.8300575	0.01218	-0.409	0.686	1	0
+A: small-start reference, all features	E:lev04_MI_g0	0.018547302	0.018765089	0.00238	-0.090	0.929	1	0
+A: small-start reference, all features	E:lev04_MI_g1	1.8396563	1.8355997	0.009804	0.405	0.689	1	0
+A: small-start reference, all features	E:lev04_MI_g2	1.8174074	1.8271819	0.01112	-0.861	0.398	1	0
+A: small-start reference, all features	E:lev05_MI_g0	0.023810136	0.017744266	0.002547	2.334	0.0287	1	0
+A: small-start reference, all features	E:lev05_MI_g1	1.8478497	1.8355818	0.008793	1.367	0.185	1	0
+A: small-start reference, all features	E:lev05_MI_g2	1.8241587	1.8310998	0.008758	-0.777	0.445	1	0
+A: small-start reference, all features	E:lev06_MI_g0	0.019828587	0.018439033	0.003138	0.434	0.668	1	0
+A: small-start reference, all features	E:lev06_MI_g1	1.84255	1.8369606	0.00834	0.657	0.518	1	0
+A: small-start reference, all features	E:lev06_MI_g2	1.8410487	1.8261704	0.01417	1.029	0.314	1	0
+A: small-start reference, all features	E:lev07_MI_g0	0.018485828	0.018541509	0.002457	-0.022	0.982	1	0
+A: small-start reference, all features	E:lev07_MI_g1	1.8318666	1.8355075	0.01037	-0.344	0.734	1	0
+A: small-start reference, all features	E:lev07_MI_g2	1.8362391	1.8323619	0.01358	0.280	0.782	1	0
+A: small-start reference, all features	E:lev08_MI_g0	0.019276293	0.01870804	0.002833	0.197	0.846	1	0
+A: small-start reference, all features	E:lev08_MI_g1	1.857466	1.8363501	0.01	2.068	0.05	1	0
+A: small-start reference, all features	E:lev08_MI_g2	1.8328145	1.8240529	0.008894	0.965	0.344	1	0
+A: small-start reference, all features	E:lev09_MI_g0	0.01653228	0.017645175	0.003495	-0.312	0.758	1	0
+A: small-start reference, all features	E:lev09_MI_g1	1.84615	1.8347247	0.008798	1.272	0.216	1	0
+A: small-start reference, all features	E:lev09_MI_g2	1.8362386	1.8264839	0.01089	0.878	0.389	1	0
+A: small-start reference, all features	E:lev10_MI_g0	0.017891173	0.018214495	0.002042	-0.155	0.878	1	0
+A: small-start reference, all features	E:lev10_MI_g1	1.8382882	1.8382018	0.01077	0.008	0.994	1	0
+A: small-start reference, all features	E:lev10_MI_g2	1.8352675	1.8312471	0.0106	0.372	0.714	1	0
+A: small-start reference, all features	E:lev11_MI_g0	0.024836544	0.01841005	0.003124	2.016	0.0557	1	0
+A: small-start reference, all features	E:lev11_MI_g1	1.8412935	1.8405627	0.008912	0.080	0.937	1	0
+A: small-start reference, all features	E:lev11_MI_g2	1.8273488	1.8342647	0.009401	-0.721	0.478	1	0
+A: small-start reference, all features	E:lev12_MI_g0	0.017676041	0.019065815	0.002791	-0.488	0.63	1	0
+A: small-start reference, all features	E:lev12_MI_g1	1.8420125	1.8379689	0.009683	0.409	0.686	1	0
+A: small-start reference, all features	E:lev12_MI_g2	1.858554	1.8327652	0.009572	2.640	0.0146	1	0
+A: small-start reference, all features	E:lev13_MI_g0	0.018393585	0.018469207	0.002739	-0.027	0.979	1	0
+A: small-start reference, all features	E:lev13_MI_g1	1.8462415	1.839018	0.01203	0.588	0.562	1	0
+A: small-start reference, all features	E:lev13_MI_g2	1.8168165	1.8341055	0.01092	-1.551	0.135	1	0
+A: small-start reference, all features	E:lev14_MI_g0	0.01183682	0.018608114	0.003762	-1.764	0.0911	1	0
+A: small-start reference, all features	E:lev14_MI_g1	1.8417604	1.8393185	0.007691	0.311	0.759	1	0
+A: small-start reference, all features	E:lev14_MI_g2	1.8456026	1.8264089	0.01127	1.668	0.109	1	0
+A: small-start reference, all features	E:lev15_MI_g0	0.016587182	0.017945258	0.002798	-0.476	0.639	1	0
+A: small-start reference, all features	E:lev15_MI_g1	1.828421	1.8371074	0.01187	-0.717	0.481	1	0
+A: small-start reference, all features	E:lev15_MI_g2	1.8511372	1.8302072	0.01141	1.797	0.0855	1	0
+A: small-start reference, all features	E:low00_even_g0	0.39444889	0.40681529	0.009702	-1.249	0.224	1	0
+A: small-start reference, all features	E:low00_even_g1	0.60759878	0.59260039	0.0113	1.300	0.206	1	0
+A: small-start reference, all features	E:low00_even_g2	0.73408049	0.7203221	0.008018	1.681	0.106	1	0
+A: small-start reference, all features	E:low00_mean_g0	4.9103283	4.8485926	0.05047	1.198	0.243	1	0
+A: small-start reference, all features	E:low00_mean_g1	5.3990881	5.2899469	0.08141	1.313	0.202	1	0
+A: small-start reference, all features	E:low00_mean_g2	5.434539	5.3482236	0.07981	1.060	0.3	nan	0
+A: small-start reference, all features	E:low01_even_g0	0.52868962	0.53592146	0.006089	-1.164	0.257	1	0
+A: small-start reference, all features	E:low01_even_g1	0.55410334	0.56150976	0.007961	-0.912	0.371	1	0
+A: small-start reference, all features	E:low01_even_g2	0.53693327	0.53686176	0.01062	0.007	0.995	1	0
+A: small-start reference, all features	E:low01_mean_g0	4.4504937	4.4671155	0.047	-0.347	0.732	1	0
+A: small-start reference, all features	E:low01_mean_g1	4.4118541	4.445916	0.02611	-1.278	0.214	1	0
+A: small-start reference, all features	E:low01_mean_g2	4.6383087	4.6249624	0.08302	0.158	0.876	1	0
+A: small-start reference, all features	E:low02_even_g0	0.46330398	0.47222691	0.005983	-1.461	0.158	1	0
+A: small-start reference, all features	E:low02_even_g1	0.51428571	0.5130968	0.009218	0.126	0.901	1	0
+A: small-start reference, all features	E:low02_even_g2	0.47172695	0.49345065	0.01334	-1.595	0.124	1	0
+A: small-start reference, all features	E:low02_mean_g0	4.4950627	4.5261456	0.04092	-0.744	0.464	1	0
+A: small-start reference, all features	E:low02_mean_g1	4.5896657	4.6547281	0.04458	-1.430	0.166	1	0
+A: small-start reference, all features	E:low02_mean_g2	4.3846154	4.456193	0.07651	-0.917	0.369	1	0
+A: small-start reference, all features	E:low03_even_g0	0.49239392	0.50033268	0.008583	-0.906	0.374	1	0
+A: small-start reference, all features	E:low03_even_g1	0.50911854	0.50125393	0.01006	0.766	0.451	1	0
+A: small-start reference, all features	E:low03_even_g2	0.51604687	0.49616125	0.01094	1.781	0.0881	1	0
+A: small-start reference, all features	E:low03_mean_g0	4.4606352	4.5184514	0.04667	-1.214	0.237	1	0
+A: small-start reference, all features	E:low03_mean_g1	4.4483283	4.512154	0.05974	-1.047	0.306	1	0
+A: small-start reference, all features	E:low03_mean_g2	4.5430464	4.5484926	0.07574	-0.070	0.944	1	0
+A: small-start reference, all features	E:low04_even_g0	0.50627168	0.50422987	0.006735	0.297	0.769	1	0
+A: small-start reference, all features	E:low04_even_g1	0.50577508	0.49898787	0.006528	1.019	0.319	1	0
+A: small-start reference, all features	E:low04_even_g2	0.49719817	0.50175517	0.01109	-0.403	0.691	1	0
+A: small-start reference, all features	E:low04_mean_g0	4.5086736	4.4895543	0.04001	0.468	0.644	1	0
+A: small-start reference, all features	E:low04_mean_g1	4.4765957	4.5083146	0.05383	-0.577	0.569	1	0
+A: small-start reference, all features	E:low04_mean_g2	4.4763118	4.5020532	0.07333	-0.344	0.734	1	0
+A: small-start reference, all features	E:low05_even_g0	0.50627168	0.5005423	0.007422	0.756	0.457	1	0
+A: small-start reference, all features	E:low05_even_g1	0.49665653	0.49902892	0.00605	-0.384	0.704	1	0
+A: small-start reference, all features	E:low05_even_g2	0.51299032	0.50157077	0.009386	1.192	0.245	1	0
+A: small-start reference, all features	E:low05_mean_g0	4.4611689	4.5055599	0.05346	-0.814	0.424	1	0
+A: small-start reference, all features	E:low05_mean_g1	4.3817629	4.4996481	0.03932	-2.937	0.0074	1	0
+A: small-start reference, all features	E:low05_mean_g2	4.397351	4.5025283	0.06821	-1.511	0.144	1	0
+A: small-start reference, all features	E:low06_even_g0	0.5046704	0.50244687	0.007935	0.275	0.786	1	0
+A: small-start reference, all features	E:low06_even_g1	0.49544073	0.50153733	0.009314	-0.641	0.528	1	0
+A: small-start reference, all features	E:low06_even_g2	0.49312277	0.49993638	0.01277	-0.523	0.606	1	0
+A: small-start reference, all features	E:low06_mean_g0	4.4809181	4.4984283	0.04514	-0.380	0.707	1	0
+A: small-start reference, all features	E:low06_mean_g1	4.4863222	4.4886863	0.04813	-0.048	0.962	1	0
+A: small-start reference, all features	E:low06_mean_g2	4.5180846	4.489956	0.07732	0.356	0.725	1	0
+A: small-start reference, all features	E:low07_even_g0	0.49132639	0.49903739	0.007774	-0.972	0.341	1	0
+A: small-start reference, all features	E:low07_even_g1	0.50942249	0.50106305	0.01033	0.793	0.436	1	0
+A: small-start reference, all features	E:low07_even_g2	0.49057565	0.49950791	0.009775	-0.895	0.38	1	0
+A: small-start reference, all features	E:low07_mean_g0	4.4024553	4.51167	0.0439	-2.438	0.0229	1	0
+A: small-start reference, all features	E:low07_mean_g1	4.5416413	4.4988199	0.04301	0.976	0.339	1	0
+A: small-start reference, all features	E:low07_mean_g2	4.4900662	4.4786733	0.08746	0.128	0.9	1	0
+A: small-start reference, all features	E:low08_even_g0	0.50226848	0.50125577	0.006438	0.154	0.879	1	0
+A: small-start reference, all features	E:low08_even_g1	0.49331307	0.49721279	0.007709	-0.496	0.625	1	0
+A: small-start reference, all features	E:low08_even_g2	0.51146205	0.50120893	0.009954	1.009	0.323	1	0
+A: small-start reference, all features	E:low08_mean_g0	4.5094742	4.5133226	0.04015	-0.094	0.926	1	0
+A: small-start reference, all features	E:low08_mean_g1	4.5066869	4.5113384	0.05604	-0.081	0.936	1	0
+A: small-start reference, all features	E:low08_mean_g2	4.4640856	4.4989745	0.04267	-0.801	0.431	1	0
+A: small-start reference, all features	E:low09_even_g0	0.49826528	0.49811062	0.00902	0.017	0.987	1	0
+A: small-start reference, all features	E:low09_even_g1	0.49969605	0.49948064	0.006692	0.032	0.975	1	0
+A: small-start reference, all features	E:low09_even_g2	0.48140601	0.49897273	0.01351	-1.274	0.215	1	0
+A: small-start reference, all features	E:low09_mean_g0	4.5609821	4.4985058	0.04053	1.510	0.145	1	0
+A: small-start reference, all features	E:low09_mean_g1	4.4674772	4.5222518	0.05324	-1.008	0.324	1	0
+A: small-start reference, all features	E:low09_mean_g2	4.6102904	4.5185442	0.07158	1.256	0.222	1	0
+A: small-start reference, all features	E:low10_even_g0	0.50974113	0.49886888	0.009219	1.156	0.26	1	0
+A: small-start reference, all features	E:low10_even_g1	0.51550152	0.50232378	0.009899	1.304	0.205	1	0
+A: small-start reference, all features	E:low10_even_g2	0.50789608	0.50059959	0.01136	0.629	0.535	1	0
+A: small-start reference, all features	E:low10_mean_g0	4.4795837	4.511034	0.04779	-0.645	0.525	1	0
+A: small-start reference, all features	E:low10_mean_g1	4.4723404	4.5040137	0.04493	-0.691	0.497	1	0
+A: small-start reference, all features	E:low10_mean_g2	4.5980642	4.4987498	0.06364	1.529	0.14	1	0
+A: small-start reference, all features	E:low11_even_g0	0.4926608	0.50113795	0.008452	-0.983	0.336	1	0
+A: small-start reference, all features	E:low11_even_g1	0.50303951	0.50080012	0.008308	0.264	0.794	1	0
+A: small-start reference, all features	E:low11_even_g2	0.49006623	0.49924037	0.0131	-0.686	0.499	1	0
+A: small-start reference, all features	E:low11_mean_g0	4.5089405	4.5010599	0.03521	0.219	0.828	1	0
+A: small-start reference, all features	E:low11_mean_g1	4.3796353	4.494803	0.0492	-2.293	0.0313	1	0
+A: small-start reference, all features	E:low11_mean_g2	4.6393276	4.4949116	0.07417	1.908	0.069	1	0
+A: small-start reference, all features	E:low12_even_g0	0.47344542	0.50023751	0.005432	-4.833	7.06e-05	0.0814	0
+A: small-start reference, all features	E:low12_even_g1	0.48085106	0.50114648	0.006938	-2.866	0.00873	1	0
+A: small-start reference, all features	E:low12_even_g2	0.48497198	0.50008107	0.009125	-1.622	0.118	1	0
+A: small-start reference, all features	E:low12_mean_g0	4.4198025	4.5054212	0.05103	-1.644	0.114	1	0
+A: small-start reference, all features	E:low12_mean_g1	4.4851064	4.5054561	0.04725	-0.422	0.677	1	0
+A: small-start reference, all features	E:low12_mean_g2	4.4375955	4.5006143	0.04697	-1.315	0.202	1	0
+A: small-start reference, all features	E:low13_even_g0	0.50306912	0.49820519	0.01023	0.466	0.646	1	0
+A: small-start reference, all features	E:low13_even_g1	0.5	0.49873995	0.008648	0.143	0.888	1	0
+A: small-start reference, all features	E:low13_even_g2	0.4915945	0.50048017	0.008669	-1.004	0.326	1	0
+A: small-start reference, all features	E:low13_mean_g0	4.4665065	4.5195514	0.04735	-1.098	0.284	nan	0
+A: small-start reference, all features	E:low13_mean_g1	4.5462006	4.5200581	0.05661	0.452	0.655	1	0
+A: small-start reference, all features	E:low13_mean_g2	4.4798777	4.5078568	0.05643	-0.486	0.632	1	0
+A: small-start reference, all features	E:low14_even_g0	0.49586336	0.50282786	0.008406	-0.812	0.425	1	0
+A: small-start reference, all features	E:low14_even_g1	0.50638298	0.50044346	0.006609	0.880	0.388	1	0
+A: small-start reference, all features	E:low14_even_g2	0.48548141	0.500413	0.01414	-1.035	0.311	1	0
+A: small-start reference, all features	E:low14_mean_g0	4.5484388	4.4751413	0.05737	1.252	0.223	1	0
+A: small-start reference, all features	E:low14_mean_g1	4.5191489	4.5084303	0.05817	0.181	0.858	1	0
+A: small-start reference, all features	E:low14_mean_g2	4.7009679	4.4928355	0.06774	3.010	0.00624	1	0
+A: small-start reference, all features	E:low15_even_g0	0.50306912	0.4960485	0.007434	0.925	0.364	1	0
+A: small-start reference, all features	E:low15_even_g1	0.48966565	0.50061392	0.008315	-1.290	0.21	1	0
+A: small-start reference, all features	E:low15_even_g2	0.51451859	0.50212645	0.009867	1.231	0.231	1	0
+A: small-start reference, all features	E:low15_mean_g0	4.436616	4.5040052	0.05362	-1.231	0.231	1	0
+A: small-start reference, all features	E:low15_mean_g1	4.5711246	4.5127591	0.04952	1.155	0.26	1	0
+A: small-start reference, all features	E:low15_mean_g2	4.4437086	4.4947386	0.07029	-0.711	0.484	1	0
+A: small-start reference, all features	E:mid_ge5	0.50066313	0.49925677	0.007459	0.185	0.855	1	0
+A: small-start reference, all features	E:mlev_MI_g0	0.01164353	0.013275911	0.002611	-0.613	0.546	1	0
+A: small-start reference, all features	E:mlev_MI_g1	1.839587	1.8405385	0.007299	-0.128	0.899	1	0
+A: small-start reference, all features	E:mlev_MI_g2	1.8137301	1.8244579	0.008079	-1.301	0.206	1	0
+A: small-start reference, all features	E:ov_acf1	-0.50447985	-0.48432453	0.01752	-1.127	0.271	1	0
+A: small-start reference, all features	E:ov_acf10	0.050626157	0.034853405	0.01858	0.832	0.414	1	0
+A: small-start reference, all features	E:ov_acf11_100_ss	405.96606	451.16658	139.4	-0.318	0.754	1	0
+A: small-start reference, all features	E:ov_acf2	0.30371128	0.27962395	0.0184	1.283	0.212	1	0
+A: small-start reference, all features	E:ov_acf3	-0.38773268	-0.38353516	0.007247	-0.568	0.576	1	0
+A: small-start reference, all features	E:ov_acf4	0.19421291	0.18948455	0.01322	0.350	0.729	1	0
+A: small-start reference, all features	E:ov_acf5	-0.080345847	-0.071306539	0.01159	-0.764	0.452	1	0
+A: small-start reference, all features	E:ov_acf6	0.051989111	0.043366922	0.01318	0.641	0.528	1	0
+A: small-start reference, all features	E:ov_acf7	-0.014704021	-0.0049040493	0.01573	-0.611	0.547	1	0
+A: small-start reference, all features	E:ov_acf8	0.018356669	0.017410571	0.01098	0.084	0.933	1	0
+A: small-start reference, all features	E:ov_acf9	0.016181407	0.033382588	0.01804	-0.934	0.36	1	0
+A: small-start reference, all features	E:ov_freq	0.41633333	0.41360185	0.002397	1.117	0.276	1	0
+A: small-start reference, all features	E:ov_h0	0.97970662	0.97833675	0.001198	1.120	0.274	1	0
+A: small-start reference, all features	E:ov_h1	0.77916437	0.79399963	0.01363	-1.067	0.297	1	0
+A: small-start reference, all features	E:ov_h10	0.3935805	0.39349831	0.003053	0.026	0.979	1	0
+A: small-start reference, all features	E:ov_h11	0.37728206	0.37835861	0.003646	-0.289	0.775	1	0
+A: small-start reference, all features	E:ov_h12	0.36985908	0.37053866	0.003761	-0.177	0.861	1	0
+A: small-start reference, all features	E:ov_h2	0.75542917	0.77154706	0.01401	-1.128	0.271	1	0
+A: small-start reference, all features	E:ov_h3	0.64298495	0.65366685	0.0087	-1.203	0.241	1	0
+A: small-start reference, all features	E:ov_h4	0.58548155	0.59427397	0.007746	-1.112	0.278	1	0
+A: small-start reference, all features	E:ov_h5	0.55803273	0.56221551	0.006391	-0.641	0.528	nan	0
+A: small-start reference, all features	E:ov_h6	0.49025987	0.49114162	0.004992	-0.173	0.864	1	0
+A: small-start reference, all features	E:ov_h7	0.44497361	0.44410364	0.00491	0.174	0.864	1	0
+A: small-start reference, all features	E:ov_h8	0.42001291	0.42270628	0.004258	-0.620	0.542	1	0
+A: small-start reference, all features	E:ov_h9	0.40687626	0.40839572	0.003597	-0.414	0.683	1	0
+A: small-start reference, all features	E:ov_p1_given_000	0.77574048	0.78571093	0.01302	-0.750	0.461	1	0
+A: small-start reference, all features	E:ov_p1_given_001	0.207502	0.21621264	0.01206	-0.707	0.486	1	0
+A: small-start reference, all features	E:ov_p1_given_010	0.67472673	0.66236333	0.009549	1.269	0.217	1	0
+A: small-start reference, all features	E:ov_p1_given_011	0.69259259	0.67500125	0.03562	0.484	0.633	1	0
+A: small-start reference, all features	E:ov_p1_given_100	0.56070288	0.53921758	0.01793	1.174	0.252	1	0
+A: small-start reference, all features	E:ov_p1_given_101	0.0049091802	0.0052167302	0.001455	-0.207	0.838	1	0
+A: small-start reference, all features	E:ov_run0_eq1	0.61926466	0.60352423	0.01203	1.282	0.212	1	0
+A: small-start reference, all features	E:ov_run0_eq2	0.21361288	0.213656	0.004134	-0.010	0.992	1	0
+A: small-start reference, all features	E:ov_run0_eq3	0.11880887	0.1329779	0.0105	-1.322	0.199	1	0
+A: small-start reference, all features	E:ov_run0_eq4	0.048313582	0.049841871	0.004149	-0.361	0.721	1	0
+A: small-start reference, all features	E:ov_run1_eq1	0.91793313	0.91103703	0.006519	1.036	0.311	1	0
+A: small-start reference, all features	E:ov_run1_eq2	0.025227964	0.028934945	0.003715	-0.978	0.338	1	0
+A: small-start reference, all features	E:ov_run1_eq3	0.056838906	0.06002803	0.005276	-0.592	0.559	1	0
+A: small-start reference, all features	E:ov_spec_band00	0.20145093	0.2122863	0.01423	-0.746	0.463	1	0
+A: small-start reference, all features	E:ov_spec_band01	0.13834431	0.13760914	0.0105	0.069	0.946	1	0
+A: small-start reference, all features	E:ov_spec_band02	0.1264038	0.12108179	0.008677	0.601	0.554	1	0
+A: small-start reference, all features	E:ov_spec_band03	0.15492942	0.17779473	0.01141	-1.963	0.0618	1	0
+A: small-start reference, all features	E:ov_spec_band04	0.2973003	0.28878908	0.02345	0.356	0.725	1	0
+A: small-start reference, all features	E:ov_spec_band05	0.57553895	0.55853647	0.04505	0.370	0.715	1	0
+A: small-start reference, all features	E:ov_spec_band06	0.64420642	0.69668833	0.07654	-0.672	0.508	1	0
+A: small-start reference, all features	E:ov_spec_band07	0.64500318	0.76101466	0.06711	-1.694	0.104	1	0
+A: small-start reference, all features	E:ov_spec_band08	0.75449619	0.75149905	0.0749	0.039	0.969	1	0
+A: small-start reference, all features	E:ov_spec_band09	0.72115601	0.70528909	0.07892	0.197	0.846	1	0
+A: small-start reference, all features	E:ov_spec_band10	0.79547194	0.8376875	0.1025	-0.404	0.69	1	0
+A: small-start reference, all features	E:ov_spec_band11	1.0318575	1.1992297	0.1354	-1.212	0.238	1	0
+A: small-start reference, all features	E:ov_spec_band12	0.66570206	0.69533661	0.07787	-0.373	0.713	1	0
+A: small-start reference, all features	E:ov_spec_band13	0.38745712	0.36065022	0.03185	0.825	0.418	1	0
+A: small-start reference, all features	E:ov_spec_band14	0.45437934	0.49474	0.03681	-1.074	0.294	1	0
+A: small-start reference, all features	E:ov_spec_band15	0.66066475	0.63853707	0.04477	0.484	0.633	1	0
+A: small-start reference, all features	E:ov_spec_band16	0.49005486	0.53198125	0.03216	-1.277	0.214	1	0
+A: small-start reference, all features	E:ov_spec_band17	0.35191937	0.36546765	0.03075	-0.432	0.67	1	0
+A: small-start reference, all features	E:ov_spec_band18	0.52412857	0.50264511	0.03224	0.653	0.52	nan	0
+A: small-start reference, all features	E:ov_spec_band19	1.0018827	0.91671024	0.05644	1.479	0.153	1	0
+A: small-start reference, all features	E:ov_spec_band20	1.478608	1.5069392	0.1289	-0.215	0.831	1	0
+A: small-start reference, all features	E:ov_spec_band21	2.78505	2.6332229	0.1446	1.029	0.314	1	0
+A: small-start reference, all features	E:ov_spec_band22	2.4172227	2.5944012	0.1697	-1.023	0.317	1	0
+A: small-start reference, all features	E:ov_spec_band23	3.3026939	3.033668	0.2517	1.047	0.306	1	0
+A: small-start reference, all features	E:ov_spec_band24	4.4004804	4.2907167	0.3256	0.330	0.744	1	0
+A: small-start reference, all features	E:ov_spec_peak	10.045292	8.8602237	1.035	1.121	0.274	nan	1
+A: small-start reference, all features	E:run_ge4_g0	0.0015691471	0.0016729015	6.006e-05	-1.693	0.104	1	0
+A: small-start reference, all features	E:run_ge4_g1	0.0010588604	0.0011323265	4.174e-05	-1.725	0.098	1	0
+A: small-start reference, all features	E:run_ge4_g2	0.0015905703	0.001724757	7.905e-05	-1.663	0.11	1	0
+A: small-start reference, all features	E:run_mean_g0	1.1251871	1.1251738	0.00071	0.018	0.986	1	0
+A: small-start reference, all features	E:run_mean_g1	1.1120178	1.1122227	0.0005586	-0.360	0.722	1	0
+A: small-start reference, all features	E:run_mean_g2	1.1251197	1.1259511	0.001001	-0.814	0.424	1	0
+A: small-start reference, all features	E:s_eq9_g0	0.099740952	0.09909291	0.00039	1.628	0.117	1	0
+A: small-start reference, all features	E:s_eq9_g1	0.11013061	0.10944718	0.0004768	1.405	0.174	1	0
+A: small-start reference, all features	E:s_eq9_g2	0.10634878	0.10678462	0.0007733	-0.552	0.586	1	0
+A: small-start reference, all features	E:s_ge10_g0	0.44916177	0.4505514	0.001186	-1.148	0.263	1	0
+A: small-start reference, all features	E:s_ge10_g1	0.44496359	0.44509461	0.0006829	-0.188	0.853	1	0
+A: small-start reference, all features	E:s_ge10_g2	0.44718876	0.44634666	0.001173	0.704	0.489	1	0
+A: small-start reference, all features	E:s_mean_g0	8.9901679	9.0018605	0.01013	-1.130	0.27	1	0
+A: small-start reference, all features	E:s_mean_g1	9.004105	8.9971093	0.006746	1.016	0.32	1	0
+A: small-start reference, all features	E:s_mean_g2	8.9932197	8.9974499	0.01094	-0.379	0.708	1	0
+A: small-start reference, all features	E:ss_MI_g0	0.12951064	0.13035019	0.0009947	-0.827	0.417	1	0
+A: small-start reference, all features	E:ss_MI_g1	0.038626285	0.039171198	0.0007794	-0.685	0.5	1	0
+A: small-start reference, all features	E:ss_MI_g2	0.023216668	0.025903173	0.002334	-1.128	0.271	1	0
+A: small-start reference, all features	E:ss_bigbig_excess_g0	0.060099228	0.060532012	0.0004887	-0.868	0.394	1	0
+A: small-start reference, all features	E:ss_bigbig_excess_g1	0.0044667441	0.0038319305	0.0004386	1.418	0.17	1	0
+A: small-start reference, all features	E:ss_bigbig_excess_g2	0.0061969857	0.0058045253	0.00048	0.801	0.431	1	0
+A: small-start reference, all features	E:ss_corr_g0	0.36770335	0.36882791	0.001829	-0.603	0.553	1	0
+A: small-start reference, all features	E:ss_corr_g1	0.018497359	0.01696246	0.00187	0.804	0.429	1	0
+A: small-start reference, all features	E:ss_corr_g2	0.027964856	0.026829982	0.002007	0.554	0.585	1	0
+A: small-start reference, all features	E:top_is1	0.46511111	0.46619907	0.001847	-0.577	0.569	1	0
+A: small-start reference, all features	E:zB_acf1	-0.054517449	-0.063707321	0.006578	1.369	0.184	1	0
+A: small-start reference, all features	E:zB_acf10	-0.0072620537	0.001445328	0.01058	-0.807	0.428	1	0
+A: small-start reference, all features	E:zB_acf2	-0.076797083	-0.061721586	0.01091	-1.354	0.189	1	0
+A: small-start reference, all features	E:zB_acf3	-0.0012384032	-0.0066258398	0.00843	0.626	0.537	1	0
+A: small-start reference, all features	E:zB_acf5	-0.0016866663	-0.0019665161	0.0105	0.026	0.979	1	0
+A: small-start reference, all features	E:zB_max	4.8096722	4.5873142	0.4532	0.481	0.635	nan	1
+A: small-start reference, all features	E:zB_min	-4.4518997	-4.4412208	0.3645	-0.029	0.977	nan	1
+A: small-start reference, all features	E:zB_var	1.2361885	1.2477154	0.02694	-0.419	0.679	1	0
+A: small-start reference, all features	E:zN9_acf1	0.32031876	0.31679712	0.01247	0.277	0.784	1	0
+A: small-start reference, all features	E:zN9_var	1.1684025	1.1481917	0.01859	1.065	0.298	1	0
+A: small-start reference, all features	L:Bfrac_g0	0.45042078	0.45044046	2.675e-05	-0.721	0.478	1	0
+A: small-start reference, all features	L:Bfrac_g1	0.44532195	0.44529167	3.802e-05	0.781	0.443	1	0
+A: small-start reference, all features	L:Bfrac_g2	0.44660131	0.44666052	5.212e-05	-1.113	0.277	1	0
+A: small-start reference, all features	L:Cfrac_g0	0.49996106	0.49995842	2.753e-05	0.094	0.926	1	0
+A: small-start reference, all features	L:Cfrac_g1	0.50004666	0.50002357	3.417e-05	0.662	0.514	1	0
+A: small-start reference, all features	L:Cfrac_g2	0.4999471	0.50001054	3.801e-05	-1.635	0.116	1	0
+A: small-start reference, all features	L:D_eq0	0.38137237	0.38231652	0.001916	-0.483	0.634	1	0
+A: small-start reference, all features	L:D_eq1	0.30065399	0.3014573	0.001871	-0.421	0.678	1	0
+A: small-start reference, all features	L:D_eq2	0.11685766	0.11627851	0.002073	0.274	0.787	1	0
+A: small-start reference, all features	L:D_eq3	0.083958321	0.084222482	0.001269	-0.204	0.84	1	0
+A: small-start reference, all features	L:D_max	28	23.25	2.801	1.661	0.11	nan	1
+A: small-start reference, all features	L:D_mean	1.4428911	1.4380329	0.007204	0.661	0.515	1	0
+A: small-start reference, all features	L:N9frac_g0	0.099080598	0.099042172	1.841e-05	2.046	0.0524	1	0
+A: small-start reference, all features	L:N9frac_g1	0.1094535	0.10946133	3.773e-05	-0.203	0.841	1	0
+A: small-start reference, all features	L:N9frac_g2	0.10672733	0.10670589	6.81e-05	0.309	0.76	1	0
+A: small-start reference, all features	L:Peq_g0	0.11276111	0.11275718	2.966e-05	0.130	0.898	1	0
+A: small-start reference, all features	L:Peq_g1	0.5023424	0.50234962	3.323e-05	-0.213	0.833	1	0
+A: small-start reference, all features	L:Peq_g2	0.50089405	0.5009273	3.628e-05	-0.898	0.379	1	0
+A: small-start reference, all features	L:Pm1_g0	0.096636829	0.096584108	6.369e-05	0.811	0.426	1	0
+A: small-start reference, all features	L:Pm1_g1	0.24879317	0.24878981	1.855e-05	0.178	0.86	1	0
+A: small-start reference, all features	L:Pm1_g2	0.24951977	0.24950101	2.231e-05	0.824	0.418	1	0
+A: small-start reference, all features	L:Pp1_g0	0.096637837	0.096592197	6.88e-05	0.650	0.522	1	0
+A: small-start reference, all features	L:Pp1_g1	0.24886442	0.24886057	1.822e-05	0.207	0.838	1	0
+A: small-start reference, all features	L:Pp1_g2	0.24958618	0.24957169	1.934e-05	0.734	0.47	1	0
+A: small-start reference, all features	L:R_minus_log2h_max	31.648509	27.884781	2.104	1.752	0.093	nan	1
+A: small-start reference, all features	L:R_minus_log2h_mean	3.5066414	3.4891212	0.01037	1.655	0.112	nan	1
+A: small-start reference, all features	L:R_minus_log2h_sd	3.2822228	3.2767589	0.01295	0.414	0.683	nan	1
+A: small-start reference, all features	L:adj_MI_g0	0.0066090892	0.0059344448	0.0002825	2.340	0.0283	1	0
+A: small-start reference, all features	L:adj_MI_g1	0.0004892482	0.00052229185	2.351e-05	-1.377	0.182	1	0
+A: small-start reference, all features	L:adj_MI_g2	0.0077240834	0.0082934004	0.0006919	-0.806	0.428	1	0
+A: small-start reference, all features	L:adj_equal_g0	0.11144358	0.11108165	0.0002579	1.375	0.182	1	0
+A: small-start reference, all features	L:adj_equal_g1	0.10083987	0.10089347	0.0001131	-0.464	0.647	1	0
+A: small-start reference, all features	L:adj_equal_g2	0.11180326	0.11193311	0.0003656	-0.348	0.731	1	0
+A: small-start reference, all features	L:blev_MI_g0	0.0025122018	0.0023690141	5.809e-05	2.415	0.0241	1	0
+A: small-start reference, all features	L:blev_MI_g1	1.8353325	1.8352143	0.0003577	0.324	0.749	1	0
+A: small-start reference, all features	L:blev_MI_g2	1.8252802	1.825527	0.0003805	-0.636	0.531	1	0
+A: small-start reference, all features	L:bulk_digit0_g0	0.104713	0.10477072	0.0001991	-0.284	0.779	1	0
+A: small-start reference, all features	L:bulk_digit0_g1	0.10250724	0.10245399	0.0001113	0.469	0.644	1	0
+A: small-start reference, all features	L:bulk_digit0_g2	0.10416905	0.10421501	0.0001716	-0.262	0.795	1	0
+A: small-start reference, all features	L:bulk_digit1_g0	0.098481661	0.098599027	0.0001151	-0.999	0.328	1	0
+A: small-start reference, all features	L:bulk_digit1_g1	0.09841795	0.098266314	0.0001195	1.243	0.226	1	0
+A: small-start reference, all features	L:bulk_digit1_g2	0.098072979	0.097906565	0.0001803	0.904	0.375	1	0
+A: small-start reference, all features	L:bulk_digit2_g0	0.099213603	0.099206964	0.0001676	0.039	0.969	1	0
+A: small-start reference, all features	L:bulk_digit2_g1	0.10042273	0.1003177	9.151e-05	1.125	0.272	1	0
+A: small-start reference, all features	L:bulk_digit2_g2	0.09949908	0.099371398	0.0002242	0.558	0.582	1	0
+A: small-start reference, all features	L:bulk_digit3_g0	0.09751934	0.097503656	0.0001482	0.104	0.918	1	0
+A: small-start reference, all features	L:bulk_digit3_g1	0.098737015	0.098785761	0.0001163	-0.411	0.685	1	0
+A: small-start reference, all features	L:bulk_digit3_g2	0.097886032	0.097656924	0.0001181	1.901	0.0699	1	0
+A: small-start reference, all features	L:bulk_digit4_g0	0.10005668	0.099960318	0.0001254	0.753	0.459	1	0
+A: small-start reference, all features	L:bulk_digit4_g1	0.10008057	0.10018395	0.0001113	-0.911	0.372	1	0
+A: small-start reference, all features	L:bulk_digit4_g2	0.10055588	0.10091721	0.0002015	-1.757	0.0922	1	0
+A: small-start reference, all features	L:bulk_digit5_g0	0.10017241	0.09995932	0.0001285	1.625	0.118	1	0
+A: small-start reference, all features	L:bulk_digit5_g1	0.10007928	0.10021267	0.0001403	-0.931	0.361	1	0
+A: small-start reference, all features	L:bulk_digit5_g2	0.1006455	0.10090881	0.0001901	-1.357	0.188	1	0
+A: small-start reference, all features	L:bulk_digit6_g0	0.097416736	0.097486594	0.0001403	-0.488	0.63	1	0
+A: small-start reference, all features	L:bulk_digit6_g1	0.098809923	0.098772609	0.0001013	0.361	0.721	1	0
+A: small-start reference, all features	L:bulk_digit6_g2	0.097630794	0.097567569	0.0001471	0.421	0.678	1	0
+A: small-start reference, all features	L:bulk_digit7_g0	0.099260264	0.099195951	0.0001545	0.408	0.687	1	0
+A: small-start reference, all features	L:bulk_digit7_g1	0.10012468	0.10025828	0.0001353	-0.968	0.343	1	0
+A: small-start reference, all features	L:bulk_digit7_g2	0.099421012	0.099372527	0.0002738	0.173	0.864	1	0
+A: small-start reference, all features	L:bulk_digit8_g0	0.098441271	0.098574042	0.0001274	-1.021	0.318	1	0
+A: small-start reference, all features	L:bulk_digit8_g1	0.098397738	0.098280529	0.0001296	0.886	0.385	1	0
+A: small-start reference, all features	L:bulk_digit8_g2	0.09805224	0.097861579	0.0001422	1.314	0.202	1	0
+A: small-start reference, all features	L:bulk_digit9_g0	0.10472504	0.10474341	0.0002144	-0.084	0.934	1	0
+A: small-start reference, all features	L:bulk_digit9_g1	0.10242286	0.1024682	0.0001115	-0.398	0.694	1	0
+A: small-start reference, all features	L:bulk_digit9_g2	0.10406743	0.10422241	0.0002328	-0.652	0.521	1	0
+A: small-start reference, all features	L:bulk_even_g0	0.49984129	0.49999864	0.0001785	-0.864	0.397	1	0
+A: small-start reference, all features	L:bulk_even_g1	0.5002182	0.50000878	0.0001807	1.136	0.268	1	0
+A: small-start reference, all features	L:bulk_even_g2	0.49990704	0.49993276	0.0002209	-0.114	0.91	1	0
+A: small-start reference, all features	L:carry_bin00_g0	0.49955025	0.49947025	0.000942	0.083	0.934	1	0
+A: small-start reference, all features	L:carry_bin00_g1	0.50026861	0.5002107	0.0008451	0.067	0.947	1	0
+A: small-start reference, all features	L:carry_bin00_g2	0.4996742	0.50014776	0.0007616	-0.609	0.548	1	0
+A: small-start reference, all features	L:carry_bin01_g0	0.50085799	0.49999057	0.0007013	1.212	0.238	1	0
+A: small-start reference, all features	L:carry_bin01_g1	0.50059354	0.49974092	0.0006824	1.224	0.233	1	0
+A: small-start reference, all features	L:carry_bin01_g2	0.49978224	0.49973653	0.0009338	0.048	0.962	1	0
+A: small-start reference, all features	L:carry_bin02_g0	0.49920728	0.49989676	0.0009917	-0.681	0.503	1	0
+A: small-start reference, all features	L:carry_bin02_g1	0.50040344	0.50005579	0.000652	0.522	0.606	1	0
+A: small-start reference, all features	L:carry_bin02_g2	0.49869048	0.49991677	0.0009173	-1.310	0.203	1	0
+A: small-start reference, all features	L:carry_bin03_g0	0.5004775	0.50001124	0.0006885	0.664	0.514	1	0
+A: small-start reference, all features	L:carry_bin03_g1	0.49982113	0.4999246	0.0006927	-0.146	0.885	1	0
+A: small-start reference, all features	L:carry_bin03_g2	0.50077033	0.49996001	0.001027	0.773	0.447	1	0
+A: small-start reference, all features	L:carry_bin04_g0	0.50095246	0.49991941	0.0007615	1.329	0.197	1	0
+A: small-start reference, all features	L:carry_bin04_g1	0.50053581	0.50015185	0.0005815	0.647	0.524	1	0
+A: small-start reference, all features	L:carry_bin04_g2	0.49755275	0.49980947	0.0007809	-2.831	0.00946	1	0
+A: small-start reference, all features	L:carry_bin05_g0	0.49978426	0.49990483	0.0007566	-0.156	0.877	1	0
+A: small-start reference, all features	L:carry_bin05_g1	0.49946184	0.49996553	0.0008376	-0.589	0.561	1	0
+A: small-start reference, all features	L:carry_bin05_g2	0.49998667	0.49983125	0.001018	0.150	0.882	1	0
+A: small-start reference, all features	L:carry_bin06_g0	0.49963876	0.50003608	0.0007921	-0.492	0.628	1	0
+A: small-start reference, all features	L:carry_bin06_g1	0.49904716	0.49993765	0.0006946	-1.256	0.222	1	0
+A: small-start reference, all features	L:carry_bin06_g2	0.50001926	0.5002494	0.0008	-0.282	0.781	1	0
+A: small-start reference, all features	L:carry_bin07_g0	0.49948737	0.49974253	0.0009945	-0.251	0.804	1	0
+A: small-start reference, all features	L:carry_bin07_g1	0.49980829	0.50003516	0.0009643	-0.231	0.82	1	0
+A: small-start reference, all features	L:carry_bin07_g2	0.50075996	0.50032164	0.0008945	0.480	0.636	1	0
+A: small-start reference, all features	L:carry_bin08_g0	0.50077263	0.49996812	0.001122	0.702	0.489	1	0
+A: small-start reference, all features	L:carry_bin08_g1	0.49935756	0.49991577	0.0007626	-0.717	0.48	1	0
+A: small-start reference, all features	L:carry_bin08_g2	0.50050217	0.49996428	0.0008907	0.592	0.56	1	0
+A: small-start reference, all features	L:carry_bin09_g0	0.49943966	0.49994827	0.0006009	-0.829	0.415	1	0
+A: small-start reference, all features	L:carry_bin09_g1	0.49951548	0.4999258	0.0007635	-0.527	0.604	1	0
+A: small-start reference, all features	L:carry_bin09_g2	0.50119262	0.4996979	0.0009825	1.491	0.15	1	0
+A: small-start reference, all features	L:carry_bin10_g0	0.49971071	0.49992126	0.0005567	-0.371	0.714	1	0
+A: small-start reference, all features	L:carry_bin10_g1	0.49967281	0.49982266	0.0008235	-0.178	0.86	nan	0
+A: small-start reference, all features	L:carry_bin10_g2	0.50155519	0.49962253	0.0009966	1.900	0.07	1	0
+A: small-start reference, all features	L:carry_bin11_g0	0.50048754	0.49993255	0.001062	0.512	0.613	1	0
+A: small-start reference, all features	L:carry_bin11_g1	0.49908638	0.49998902	0.0005234	-1.690	0.105	1	0
+A: small-start reference, all features	L:carry_bin11_g2	0.50107111	0.49997198	0.000918	1.173	0.253	1	0
+A: small-start reference, all features	L:carry_bin12_g0	0.49898486	0.49986015	0.001009	-0.850	0.404	1	0
+A: small-start reference, all features	L:carry_bin12_g1	0.4996848	0.49986725	0.0009844	-0.182	0.857	1	0
+A: small-start reference, all features	L:carry_bin12_g2	0.50076284	0.50038769	0.0009174	0.401	0.692	1	0
+A: small-start reference, all features	L:carry_bin13_g0	0.49923402	0.49993559	0.0008052	-0.854	0.402	1	0
+A: small-start reference, all features	L:carry_bin13_g1	0.49904953	0.50008362	0.0007075	-1.432	0.166	1	0
+A: small-start reference, all features	L:carry_bin13_g2	0.49945188	0.50010336	0.0008193	-0.779	0.444	1	0
+A: small-start reference, all features	L:carry_bin14_g0	0.49966132	0.49991338	0.0007501	-0.329	0.745	1	0
+A: small-start reference, all features	L:carry_bin14_g1	0.49986043	0.49995944	0.0007183	-0.135	0.894	1	0
+A: small-start reference, all features	L:carry_bin14_g2	0.50014666	0.49981659	0.0009774	0.331	0.744	1	0
+A: small-start reference, all features	L:carry_bin15_g0	0.50089558	0.49999142	0.0007648	1.158	0.259	1	0
+A: small-start reference, all features	L:carry_bin15_g1	0.50028393	0.50018084	0.0006042	0.167	0.869	1	0
+A: small-start reference, all features	L:carry_bin15_g2	0.49745355	0.49977503	0.0006865	-3.313	0.00303	1	0
+A: small-start reference, all features	L:carry_bin16_g0	0.49998328	0.4999289	0.0006999	0.076	0.94	1	0
+A: small-start reference, all features	L:carry_bin16_g1	0.4993319	0.49995922	0.0006287	-0.978	0.338	1	0
+A: small-start reference, all features	L:carry_bin16_g2	0.50060435	0.49987641	0.001066	0.669	0.51	1	0
+A: small-start reference, all features	L:carry_bin17_g0	0.49904001	0.49985561	0.0009049	-0.883	0.386	1	0
+A: small-start reference, all features	L:carry_bin17_g1	0.5000385	0.4999875	0.0006281	0.080	0.937	nan	0
+A: small-start reference, all features	L:carry_bin17_g2	0.49878673	0.4998001	0.001023	-0.970	0.342	1	0
+A: small-start reference, all features	L:carry_bin18_g0	0.50056027	0.4999504	0.0007622	0.784	0.441	1	0
+A: small-start reference, all features	L:carry_bin18_g1	0.50038098	0.49981718	0.0007646	0.722	0.477	1	0
+A: small-start reference, all features	L:carry_bin18_g2	0.4994845	0.49975309	0.0008502	-0.310	0.76	1	0
+A: small-start reference, all features	L:carry_bin19_g0	0.49938771	0.49948204	0.0009434	-0.098	0.923	1	0
+A: small-start reference, all features	L:carry_bin19_g1	0.50011553	0.50017658	0.0008512	-0.070	0.945	1	0
+A: small-start reference, all features	L:carry_bin19_g2	0.49979255	0.50022087	0.0008027	-0.523	0.606	1	0
+A: small-start reference, all features	L:cin_acf1	-0.16098315	-0.15850714	0.003406	-0.712	0.483	1	0
+A: small-start reference, all features	L:cin_acf2	-0.08159775	-0.080172952	0.005007	-0.279	0.783	1	0
+A: small-start reference, all features	L:cin_acf3	-0.081299676	-0.090278323	0.003742	2.351	0.0277	1	0
+A: small-start reference, all features	L:cin_acf4	0.036456521	0.043374108	0.003844	-1.763	0.0912	1	0
+A: small-start reference, all features	L:cin_acf5	-0.028253659	-0.031974872	0.004656	0.783	0.442	1	0
+A: small-start reference, all features	L:cin_freq	0.50414	0.5055825	0.001913	-0.739	0.468	1	0
+A: small-start reference, all features	L:cin_h1	0.98117423	0.98169096	0.000779	-0.650	0.522	1	0
+A: small-start reference, all features	L:cin_h2	0.97223908	0.97315299	0.000794	-1.128	0.271	1	0
+A: small-start reference, all features	L:cin_h4	0.95140122	0.95217021	0.001053	-0.716	0.481	1	0
+A: small-start reference, all features	L:cin_h8	0.71327426	0.71214543	0.004222	0.262	0.796	1	0
+A: small-start reference, all features	L:cin_p1_t01	0.090338333	0.091150011	0.005818	-0.137	0.892	1	0
+A: small-start reference, all features	L:cin_p1_t02	0.41414463	0.42401544	0.00768	-1.259	0.221	1	0
+A: small-start reference, all features	L:cin_p1_t03	0.28726614	0.29458114	0.0099	-0.724	0.476	1	0
+A: small-start reference, all features	L:cin_p1_t04	0.39095238	0.3814244	0.01257	0.743	0.465	1	0
+A: small-start reference, all features	L:cin_p1_t05	0.3023918	0.29387593	0.009999	0.834	0.413	1	0
+A: small-start reference, all features	L:cin_p1_t06	0.62819149	0.63174082	0.006288	-0.553	0.586	1	0
+A: small-start reference, all features	L:cin_p1_t07	0.84975288	0.84842507	0.006169	0.211	0.835	1	0
+A: small-start reference, all features	L:cin_p1_t08	0.66843742	0.67023874	0.005803	-0.304	0.764	1	0
+A: small-start reference, all features	L:cin_p1_t09	0.58663809	0.58718944	0.006524	-0.083	0.935	1	0
+A: small-start reference, all features	L:cin_p1_t10	0.26752703	0.27415739	0.009801	-0.663	0.514	1	0
+A: small-start reference, all features	L:cin_p1_t11	0.3220339	0.34073319	0.0199	-0.921	0.367	1	0
+A: small-start reference, all features	L:cin_p1_t12	0.9341917	0.93280016	0.007191	0.190	0.851	1	0
+A: small-start reference, all features	L:cin_p1_t13	0.27730737	0.28134771	0.009837	-0.402	0.691	1	0
+A: small-start reference, all features	L:cin_p1_t14	0.27631579	0.26027942	0.02291	0.686	0.5	1	0
+A: small-start reference, all features	L:cin_p1_t15	0.51221404	0.51302952	0.0105	-0.076	0.94	1	0
+A: small-start reference, all features	L:cin_p1_t16	0.99335678	0.9933977	0.001493	-0.027	0.979	1	0
+A: small-start reference, all features	L:cin_p1_t17	0.30581395	0.31109594	0.004625	-1.119	0.275	1	0
+A: small-start reference, all features	L:cin_p1_t18	0.68366465	0.6747951	0.01192	0.729	0.473	1	0
+A: small-start reference, all features	L:cin_t_MI	0.18525335	0.18443588	0.003388	0.236	0.815	1	0
+A: small-start reference, all features	L:corr_zB_zN9	-0.39330052	-0.38650314	0.00376	-1.771	0.0897	1	0
+A: small-start reference, all features	L:dd_MI_g0	0.00015362171	0.00016312861	9.643e-06	-0.966	0.344	1	0
+A: small-start reference, all features	L:dd_MI_g1	0.040603282	0.040463362	0.000239	0.574	0.572	1	0
+A: small-start reference, all features	L:dd_MI_g2	0.0098231597	0.0098011592	8.285e-05	0.260	0.797	1	0
+A: small-start reference, all features	L:frac_g1	0.35897282	0.36077612	0.0024	-0.736	0.469	1	0
+A: small-start reference, all features	L:frac_g2	0.22681546	0.22513466	0.003241	0.508	0.616	1	0
+A: small-start reference, all features	L:high00_even_g1	0.46342415	0.46161881	0.006063	0.292	0.773	1	0
+A: small-start reference, all features	L:high00_even_g2	0.34220968	0.34318695	0.003572	-0.268	0.791	1	0
+A: small-start reference, all features	L:high00_mean_g1	5.7890133	5.8152129	0.04456	-0.576	0.57	1	0
+A: small-start reference, all features	L:high00_mean_g2	5.8255886	5.8235983	0.04022	0.048	0.962	1	0
+A: small-start reference, all features	L:high01_even_g0	0.39940128	0.39990079	0.005033	-0.097	0.923	1	0
+A: small-start reference, all features	L:high01_even_g1	0.47005404	0.47367669	0.004423	-0.802	0.431	1	0
+A: small-start reference, all features	L:high01_even_g2	0.35411339	0.35702448	0.00538	-0.530	0.601	1	0
+A: small-start reference, all features	L:high01_mean_g0	4.5926802	4.6170168	0.04332	-0.550	0.587	1	0
+A: small-start reference, all features	L:high01_mean_g1	4.6925177	4.6942217	0.01805	-0.092	0.927	1	0
+A: small-start reference, all features	L:high01_mean_g2	4.8287629	4.8408641	0.03417	-0.347	0.732	1	0
+A: small-start reference, all features	L:high02_even_g0	0.39268987	0.39797448	0.003207	-1.615	0.12	1	0
+A: small-start reference, all features	L:high02_even_g1	0.49300797	0.49552375	0.003262	-0.756	0.458	1	0
+A: small-start reference, all features	L:high02_even_g2	0.39828939	0.40130407	0.003999	-0.739	0.468	1	0
+A: small-start reference, all features	L:high02_mean_g0	4.4729854	4.4856109	0.02255	-0.549	0.589	1	0
+A: small-start reference, all features	L:high02_mean_g1	4.5904507	4.5618539	0.01733	1.616	0.12	1	0
+A: small-start reference, all features	L:high02_mean_g2	4.5884843	4.5390084	0.03144	1.542	0.137	1	0
+A: small-start reference, all features	L:high03_even_g0	0.53333977	0.53210252	0.003561	0.340	0.737	1	0
+A: small-start reference, all features	L:high03_even_g1	0.50827344	0.50523825	0.003525	0.844	0.408	1	0
+A: small-start reference, all features	L:high03_even_g2	0.47438497	0.47123961	0.004217	0.731	0.472	1	0
+A: small-start reference, all features	L:high03_mean_g0	4.526049	4.5219061	0.01876	0.216	0.831	1	0
+A: small-start reference, all features	L:high03_mean_g1	4.5779709	4.5278473	0.01714	2.866	0.00874	1	0
+A: small-start reference, all features	L:high03_mean_g2	4.5688211	4.5448477	0.03223	0.729	0.474	1	0
+A: small-start reference, all features	L:high04_even_g0	0.50890831	0.50553417	0.00399	0.828	0.416	1	0
+A: small-start reference, all features	L:high04_even_g1	0.50387208	0.50380618	0.003588	0.018	0.986	1	0
+A: small-start reference, all features	L:high04_even_g2	0.50824442	0.50256688	0.003942	1.411	0.172	1	0
+A: small-start reference, all features	L:high04_mean_g0	4.5137849	4.5005486	0.02343	0.554	0.585	nan	0
+A: small-start reference, all features	L:high04_mean_g1	4.5103906	4.5097659	0.02405	0.025	0.98	1	0
+A: small-start reference, all features	L:high04_mean_g2	4.5095671	4.5095271	0.03297	0.001	0.999	1	0
+A: small-start reference, all features	L:high05_even_g0	0.50364541	0.49834173	0.002815	1.846	0.0778	1	0
+A: small-start reference, all features	L:high05_even_g1	0.50220068	0.49906194	0.003492	0.881	0.388	1	0
+A: small-start reference, all features	L:high05_even_g2	0.49537078	0.49709192	0.004515	-0.373	0.712	1	0
+A: small-start reference, all features	L:high05_mean_g0	4.5198204	4.5005423	0.02431	0.777	0.445	1	0
+A: small-start reference, all features	L:high05_mean_g1	4.5033707	4.5027129	0.02283	0.028	0.978	1	0
+A: small-start reference, all features	L:high05_mean_g2	4.4809981	4.4829851	0.02793	-0.070	0.945	1	0
+A: small-start reference, all features	L:high06_even_g0	0.50504563	0.49980474	0.00364	1.411	0.172	1	0
+A: small-start reference, all features	L:high06_even_g1	0.49545936	0.49890614	0.004707	-0.718	0.48	1	0
+A: small-start reference, all features	L:high06_even_g2	0.49510625	0.50074912	0.003893	-1.420	0.169	1	0
+A: small-start reference, all features	L:high06_mean_g0	4.5091497	4.4961264	0.02287	0.558	0.582	1	0
+A: small-start reference, all features	L:high06_mean_g1	4.5238175	4.4981316	0.01749	1.439	0.164	1	0
+A: small-start reference, all features	L:high06_mean_g2	4.4891985	4.5004977	0.02329	-0.475	0.639	1	0
+A: small-start reference, all features	L:high07_even_g0	0.50538361	0.50010239	0.004422	1.170	0.254	1	0
+A: small-start reference, all features	L:high07_even_g1	0.49707505	0.50048133	0.002957	-1.129	0.271	1	0
+A: small-start reference, all features	L:high07_even_g2	0.48902213	0.49925217	0.005082	-1.973	0.0607	1	0
+A: small-start reference, all features	L:high07_mean_g0	4.5073632	4.4993705	0.0203	0.386	0.703	1	0
+A: small-start reference, all features	L:high07_mean_g1	4.4965736	4.5014855	0.02544	-0.189	0.852	1	0
+A: small-start reference, all features	L:high07_mean_g2	4.49299	4.4999334	0.03384	-0.201	0.842	1	0
+A: small-start reference, all features	L:high08_even_g0	0.49476124	0.49927023	0.002461	-1.795	0.0858	1	0
+A: small-start reference, all features	L:high08_even_g1	0.50158783	0.50021188	0.003262	0.413	0.683	1	0
+A: small-start reference, all features	L:high08_even_g2	0.49369544	0.50038315	0.004892	-1.340	0.193	1	0
+A: small-start reference, all features	L:high08_mean_g0	4.4747236	4.5103742	0.0166	-2.104	0.0465	1	0
+A: small-start reference, all features	L:high08_mean_g1	4.5115605	4.4992403	0.02095	0.576	0.57	1	0
+A: small-start reference, all features	L:high08_mean_g2	4.5743762	4.5059561	0.03371	1.989	0.0587	1	0
+A: small-start reference, all features	L:high09_even_g0	0.50214862	0.50091336	0.004157	0.291	0.774	1	0
+A: small-start reference, all features	L:high09_even_g1	0.50415065	0.50050419	0.004457	0.802	0.431	1	0
+A: small-start reference, all features	L:high09_even_g2	0.49898598	0.49983535	0.005341	-0.156	0.878	1	0
+A: small-start reference, all features	L:high09_mean_g0	4.5110811	4.4992044	0.02003	0.581	0.567	1	0
+A: small-start reference, all features	L:high09_mean_g1	4.4913923	4.5038755	0.01997	-0.613	0.546	1	0
+A: small-start reference, all features	L:high09_mean_g2	4.4796755	4.4970883	0.02594	-0.658	0.517	1	0
+A: small-start reference, all features	L:high10_even_g0	0.50036213	0.49998013	0.003406	0.110	0.913	1	0
+A: small-start reference, all features	L:high10_even_g1	0.49763218	0.50090586	0.004094	-0.783	0.441	1	0
+A: small-start reference, all features	L:high10_even_g2	0.50683361	0.50110252	0.005521	1.017	0.32	1	0
+A: small-start reference, all features	L:high10_mean_g0	4.5158611	4.4976281	0.01752	1.019	0.319	1	0
+A: small-start reference, all features	L:high10_mean_g1	4.5020335	4.5040743	0.0247	-0.081	0.936	1	0
+A: small-start reference, all features	L:high10_mean_g2	4.4808218	4.5005962	0.03377	-0.574	0.572	1	0
+A: small-start reference, all features	L:high11_even_g0	0.49799623	0.49957207	0.003225	-0.479	0.637	1	0
+A: small-start reference, all features	L:high11_even_g1	0.49885788	0.49888484	0.003892	-0.007	0.995	1	0
+A: small-start reference, all features	L:high11_even_g2	0.50295388	0.5002569	0.005468	0.483	0.633	1	0
+A: small-start reference, all features	L:high11_mean_g0	4.4693641	4.5010243	0.01898	-1.634	0.116	1	0
+A: small-start reference, all features	L:high11_mean_g1	4.5289988	4.5055227	0.01808	1.272	0.216	1	0
+A: small-start reference, all features	L:high11_mean_g2	4.5146812	4.4895	0.03398	0.726	0.475	1	0
+A: small-start reference, all features	L:high12_even_g0	0.49978272	0.49896707	0.004445	0.180	0.859	1	0
+A: small-start reference, all features	L:high12_even_g1	0.5018664	0.49932984	0.002982	0.833	0.413	1	0
+A: small-start reference, all features	L:high12_even_g2	0.49925051	0.50165946	0.005761	-0.410	0.686	1	0
+A: small-start reference, all features	L:high12_mean_g0	4.5274492	4.5041197	0.01888	1.211	0.238	1	0
+A: small-start reference, all features	L:high12_mean_g1	4.5069363	4.4906167	0.02225	0.719	0.48	1	0
+A: small-start reference, all features	L:high12_mean_g2	4.4981042	4.4937807	0.02678	0.158	0.876	1	0
+A: small-start reference, all features	L:high13_even_g0	0.50089325	0.5010426	0.003386	-0.043	0.966	1	0
+A: small-start reference, all features	L:high13_even_g1	0.49941501	0.50096133	0.003498	-0.433	0.669	1	0
+A: small-start reference, all features	L:high13_even_g2	0.49642889	0.50179823	0.004273	-1.231	0.231	nan	0
+A: small-start reference, all features	L:high13_mean_g0	4.5017141	4.4982299	0.01453	0.235	0.816	1	0
+A: small-start reference, all features	L:high13_mean_g1	4.5006964	4.4960326	0.02434	0.188	0.853	1	0
+A: small-start reference, all features	L:high13_mean_g2	4.5182083	4.501194	0.02562	0.651	0.522	1	0
+A: small-start reference, all features	L:high14_even_g0	0.49707885	0.50099183	0.00474	-0.809	0.427	1	0
+A: small-start reference, all features	L:high14_even_g1	0.49635077	0.50138179	0.003744	-1.317	0.201	1	0
+A: small-start reference, all features	L:high14_even_g2	0.49299004	0.50069007	0.005804	-1.300	0.207	1	0
+A: small-start reference, all features	L:high14_mean_g0	4.502052	4.4977803	0.01846	0.227	0.823	1	0
+A: small-start reference, all features	L:high14_mean_g1	4.4911694	4.5003719	0.01509	-0.597	0.556	1	0
+A: small-start reference, all features	L:high14_mean_g2	4.4526938	4.5009754	0.02343	-2.019	0.0553	1	0
+A: small-start reference, all features	L:high15_even_g0	0.5013278	0.50036892	0.003532	0.266	0.793	nan	0
+A: small-start reference, all features	L:high15_even_g1	0.50153212	0.49924564	0.004019	0.557	0.583	1	0
+A: small-start reference, all features	L:high15_even_g2	0.5079799	0.50169898	0.005713	1.077	0.293	1	0
+A: small-start reference, all features	L:high15_mean_g0	4.4785863	4.5023126	0.02131	-1.091	0.287	1	0
+A: small-start reference, all features	L:high15_mean_g1	4.5235389	4.5002626	0.02554	0.893	0.381	1	0
+A: small-start reference, all features	L:high15_mean_g2	4.5190019	4.4885737	0.03967	0.751	0.46	1	0
+A: small-start reference, all features	L:lev00_MI_g1	2.257143	2.2543755	0.006558	0.413	0.683	1	0
+A: small-start reference, all features	L:lev00_MI_g2	2.0816659	2.0825408	0.00366	-0.234	0.817	1	0
+A: small-start reference, all features	L:lev01_MI_g0	0.36147321	0.37580317	0.01061	-1.323	0.199	1	0
+A: small-start reference, all features	L:lev01_MI_g1	2.2987597	2.3001644	0.003131	-0.440	0.664	1	0
+A: small-start reference, all features	L:lev01_MI_g2	2.3020187	2.2977784	0.002267	1.832	0.0799	1	0
+A: small-start reference, all features	L:lev02_MI_g0	0.04118096	0.042565904	0.002933	-0.463	0.648	1	0
+A: small-start reference, all features	L:lev02_MI_g1	1.8549532	1.8474656	0.004471	1.641	0.114	1	0
+A: small-start reference, all features	L:lev02_MI_g2	1.8232378	1.8231244	0.004567	0.024	0.981	1	0
+A: small-start reference, all features	L:lev03_MI_g0	0.012233443	0.012920711	0.001156	-0.582	0.566	1	0
+A: small-start reference, all features	L:lev03_MI_g1	1.8331848	1.8347201	0.003751	-0.401	0.692	1	0
+A: small-start reference, all features	L:lev03_MI_g2	1.825149	1.8284485	0.004114	-0.786	0.44	1	0
+A: small-start reference, all features	L:lev04_MI_g0	0.0063894821	0.0056176602	0.0005468	1.383	0.18	1	0
+A: small-start reference, all features	L:lev04_MI_g1	1.8345446	1.8328015	0.003651	0.468	0.644	1	0
+A: small-start reference, all features	L:lev04_MI_g2	1.8211639	1.8260765	0.003929	-1.225	0.233	1	0
+A: small-start reference, all features	L:lev05_MI_g0	0.0055979014	0.0052739546	0.0006514	0.487	0.631	1	0
+A: small-start reference, all features	L:lev05_MI_g1	1.8363919	1.8383256	0.004201	-0.451	0.656	1	0
+A: small-start reference, all features	L:lev05_MI_g2	1.8266856	1.8289422	0.005575	-0.397	0.695	1	0
+A: small-start reference, all features	L:lev06_MI_g0	0.0043843463	0.0052096629	0.0007469	-1.083	0.29	1	0
+A: small-start reference, all features	L:lev06_MI_g1	1.8410966	1.8351021	0.004795	1.225	0.233	1	0
+A: small-start reference, all features	L:lev06_MI_g2	1.8262712	1.8275103	0.004597	-0.264	0.794	1	0
+A: small-start reference, all features	L:lev07_MI_g0	0.0043873672	0.0050888348	0.0009345	-0.735	0.469	1	0
+A: small-start reference, all features	L:lev07_MI_g1	1.831755	1.8363963	0.003448	-1.319	0.2	1	0
+A: small-start reference, all features	L:lev07_MI_g2	1.8247488	1.8263172	0.005043	-0.305	0.763	1	0
+A: small-start reference, all features	L:lev08_MI_g0	0.0044479079	0.005104207	0.0006794	-0.946	0.354	1	0
+A: small-start reference, all features	L:lev08_MI_g1	1.8314592	1.837236	0.004015	-1.410	0.172	1	0
+A: small-start reference, all features	L:lev08_MI_g2	1.8230673	1.8264359	0.005331	-0.619	0.542	1	0
+A: small-start reference, all features	L:lev09_MI_g0	0.0050014085	0.0055652203	0.000793	-0.697	0.493	1	0
+A: small-start reference, all features	L:lev09_MI_g1	1.827955	1.836036	0.004876	-1.624	0.118	1	0
+A: small-start reference, all features	L:lev09_MI_g2	1.8214777	1.8277154	0.00359	-1.702	0.102	1	0
+A: small-start reference, all features	L:lev10_MI_g0	0.0046984586	0.0050778362	0.0007389	-0.503	0.62	1	0
+A: small-start reference, all features	L:lev10_MI_g1	1.832039	1.836596	0.004168	-1.071	0.295	1	0
+A: small-start reference, all features	L:lev10_MI_g2	1.828532	1.8258845	0.005319	0.488	0.63	1	0
+A: small-start reference, all features	L:lev11_MI_g0	0.0054715146	0.0052861757	0.0007927	0.229	0.821	1	0
+A: small-start reference, all features	L:lev11_MI_g1	1.8313893	1.8352862	0.004194	-0.910	0.372	1	0
+A: small-start reference, all features	L:lev11_MI_g2	1.8172839	1.8260777	0.005092	-1.692	0.104	1	0
+A: small-start reference, all features	L:lev12_MI_g0	0.0046266153	0.0052568507	0.0009777	-0.632	0.534	1	0
+A: small-start reference, all features	L:lev12_MI_g1	1.8341565	1.8347774	0.004466	-0.136	0.893	1	0
+A: small-start reference, all features	L:lev12_MI_g2	1.8301191	1.8264557	0.004035	0.889	0.383	1	0
+A: small-start reference, all features	L:lev13_MI_g0	0.0043205968	0.0053634641	0.0007953	-1.285	0.212	1	0
+A: small-start reference, all features	L:lev13_MI_g1	1.8345551	1.8360709	0.004134	-0.359	0.723	1	0
+A: small-start reference, all features	L:lev13_MI_g2	1.8167315	1.8270432	0.005198	-1.944	0.0643	1	0
+A: small-start reference, all features	L:lev14_MI_g0	0.0040006805	0.0051098352	0.0007517	-1.446	0.162	1	0
+A: small-start reference, all features	L:lev14_MI_g1	1.8294952	1.8353246	0.004675	-1.222	0.234	1	0
+A: small-start reference, all features	L:lev14_MI_g2	1.8246261	1.8267195	0.004917	-0.417	0.68	1	0
+A: small-start reference, all features	L:lev15_MI_g0	0.0051021101	0.0052479322	0.0006131	-0.233	0.818	1	0
+A: small-start reference, all features	L:lev15_MI_g1	1.8361067	1.8354835	0.00509	0.120	0.906	1	0
+A: small-start reference, all features	L:lev15_MI_g2	1.8273053	1.8271574	0.005394	0.027	0.979	1	0
+A: small-start reference, all features	L:low00_even_g0	0.40736807	0.40512324	0.005135	0.428	0.672	1	0
+A: small-start reference, all features	L:low00_even_g1	0.59240069	0.59469536	0.00609	-0.369	0.715	1	0
+A: small-start reference, all features	L:low00_even_g2	0.72171766	0.7210606	0.00302	0.213	0.833	1	0
+A: small-start reference, all features	L:low00_mean_g0	4.8592535	4.8579716	0.02461	0.051	0.96	1	0
+A: small-start reference, all features	L:low00_mean_g1	5.284417	5.3054346	0.04033	-0.511	0.614	1	0
+A: small-start reference, all features	L:low00_mean_g2	5.3624901	5.3630471	0.04004	-0.014	0.989	1	0
+A: small-start reference, all features	L:low01_even_g0	0.53783014	0.53605986	0.001879	0.923	0.365	1	0
+A: small-start reference, all features	L:low01_even_g1	0.55635411	0.56074136	0.003565	-1.206	0.24	1	0
+A: small-start reference, all features	L:low01_even_g2	0.53469712	0.53532355	0.004962	-0.124	0.903	1	0
+A: small-start reference, all features	L:low01_mean_g0	4.4419873	4.4714009	0.01687	-1.709	0.101	1	0
+A: small-start reference, all features	L:low01_mean_g1	4.4424202	4.4381685	0.01768	0.236	0.816	1	0
+A: small-start reference, all features	L:low01_mean_g2	4.6344238	4.639737	0.02876	-0.181	0.858	1	0
+A: small-start reference, all features	L:low02_even_g0	0.4725991	0.47134983	0.003889	0.315	0.756	1	0
+A: small-start reference, all features	L:low02_even_g1	0.51674188	0.51363208	0.003472	0.878	0.389	1	0
+A: small-start reference, all features	L:low02_even_g2	0.49087382	0.49476325	0.004618	-0.825	0.418	1	0
+A: small-start reference, all features	L:low02_mean_g0	4.5417894	4.5306594	0.01955	0.558	0.582	1	0
+A: small-start reference, all features	L:low02_mean_g1	4.664661	4.6450554	0.0208	0.923	0.365	1	0
+A: small-start reference, all features	L:low02_mean_g2	4.4966052	4.4415432	0.02832	1.905	0.0694	1	0
+A: small-start reference, all features	L:low03_even_g0	0.50200377	0.4999217	0.002692	0.758	0.456	1	0
+A: small-start reference, all features	L:low03_even_g1	0.49724219	0.50037016	0.003691	-0.830	0.415	1	0
+A: small-start reference, all features	L:low03_even_g2	0.49642889	0.49827408	0.003723	-0.486	0.632	1	0
+A: small-start reference, all features	L:low03_mean_g0	4.5571918	4.5298098	0.02367	1.133	0.269	1	0
+A: small-start reference, all features	L:low03_mean_g1	4.5879993	4.5341099	0.02492	2.119	0.0451	1	0
+A: small-start reference, all features	L:low03_mean_g2	4.5383123	4.5105031	0.03277	0.831	0.414	1	0
+A: small-start reference, all features	L:low04_even_g0	0.49674086	0.50166381	0.003368	-1.432	0.166	1	0
+A: small-start reference, all features	L:low04_even_g1	0.50387208	0.49988398	0.003707	1.054	0.303	1	0
+A: small-start reference, all features	L:low04_even_g2	0.5050701	0.49937576	0.004032	1.384	0.18	1	0
+A: small-start reference, all features	L:low04_mean_g0	4.5243108	4.487241	0.02183	1.664	0.11	1	0
+A: small-start reference, all features	L:low04_mean_g1	4.5016993	4.5043608	0.02339	-0.112	0.912	1	0
+A: small-start reference, all features	L:low04_mean_g2	4.5134468	4.5217508	0.03106	-0.262	0.796	1	0
+A: small-start reference, all features	L:low05_even_g0	0.49717541	0.49930297	0.003947	-0.528	0.603	1	0
+A: small-start reference, all features	L:low05_even_g1	0.49997214	0.50081996	0.00368	-0.226	0.823	1	0
+A: small-start reference, all features	L:low05_even_g2	0.49325456	0.50012755	0.006179	-1.090	0.287	1	0
+A: small-start reference, all features	L:low05_mean_g0	4.5046594	4.4967848	0.01738	0.444	0.661	1	0
+A: small-start reference, all features	L:low05_mean_g1	4.5028135	4.5046663	0.02284	-0.079	0.937	1	0
+A: small-start reference, all features	L:low05_mean_g2	4.4554272	4.4805401	0.0302	-0.815	0.424	1	0
+A: small-start reference, all features	L:low06_even_g0	0.50436966	0.50041345	0.003934	0.985	0.335	1	0
+A: small-start reference, all features	L:low06_even_g1	0.49752075	0.49864514	0.002916	-0.378	0.709	1	0
+A: small-start reference, all features	L:low06_even_g2	0.50066132	0.50011347	0.004038	0.133	0.895	1	0
+A: small-start reference, all features	L:low06_mean_g0	4.4818213	4.4978046	0.02115	-0.740	0.467	1	0
+A: small-start reference, all features	L:low06_mean_g1	4.5315616	4.5005584	0.02812	1.080	0.291	1	0
+A: small-start reference, all features	L:low06_mean_g2	4.4795873	4.5045765	0.02639	-0.928	0.363	1	0
+A: small-start reference, all features	L:low07_even_g0	0.4945681	0.49990647	0.003058	-1.710	0.101	1	0
+A: small-start reference, all features	L:low07_even_g1	0.49874645	0.5005438	0.003151	-0.559	0.582	1	0
+A: small-start reference, all features	L:low07_even_g2	0.50630456	0.50094195	0.004763	1.103	0.281	1	0
+A: small-start reference, all features	L:low07_mean_g0	4.4999276	4.5086239	0.02076	-0.411	0.685	1	0
+A: small-start reference, all features	L:low07_mean_g1	4.4634799	4.4971264	0.02445	-1.348	0.191	1	0
+A: small-start reference, all features	L:low07_mean_g2	4.5081562	4.4970643	0.03945	0.275	0.785	1	0
+A: small-start reference, all features	L:low08_even_g0	0.50456279	0.49989284	0.003231	1.416	0.17	1	0
+A: small-start reference, all features	L:low08_even_g1	0.50961056	0.50037082	0.004335	2.088	0.048	1	0
+A: small-start reference, all features	L:low08_even_g2	0.4985451	0.50019525	0.004682	-0.345	0.733	1	0
+A: small-start reference, all features	L:low08_mean_g0	4.5093429	4.4978539	0.01873	0.601	0.554	1	0
+A: small-start reference, all features	L:low08_mean_g1	4.5377458	4.4919922	0.02985	1.502	0.147	1	0
+A: small-start reference, all features	L:low08_mean_g2	4.5887488	4.5090799	0.03517	2.220	0.0366	1	0
+A: small-start reference, all features	L:low09_even_g0	0.50364541	0.4998418	0.003935	0.947	0.353	1	0
+A: small-start reference, all features	L:low09_even_g1	0.49947072	0.49879219	0.003353	0.198	0.845	1	0
+A: small-start reference, all features	L:low09_even_g2	0.49960321	0.50107586	0.0054	-0.267	0.792	1	0
+A: small-start reference, all features	L:low09_mean_g0	4.5089083	4.4997196	0.01782	0.505	0.618	1	0
+A: small-start reference, all features	L:low09_mean_g1	4.5010864	4.504997	0.02021	-0.190	0.851	1	0
+A: small-start reference, all features	L:low09_mean_g2	4.4961644	4.4918523	0.0186	0.227	0.822	nan	0
+A: small-start reference, all features	L:low10_even_g0	0.50079668	0.50027913	0.003406	0.149	0.883	1	0
+A: small-start reference, all features	L:low10_even_g1	0.49974929	0.50004525	0.003433	-0.084	0.933	1	0
+A: small-start reference, all features	L:low10_even_g2	0.50207213	0.4986001	0.004398	0.774	0.447	1	0
+A: small-start reference, all features	L:low10_mean_g0	4.4846217	4.5030885	0.01574	-1.149	0.262	1	0
+A: small-start reference, all features	L:low10_mean_g1	4.4728397	4.5055085	0.02334	-1.371	0.184	1	0
+A: small-start reference, all features	L:low10_mean_g2	4.5238515	4.5002114	0.03665	0.632	0.534	1	0
+A: small-start reference, all features	L:low11_even_g0	0.49548549	0.50035778	0.003085	-1.548	0.135	1	0
+A: small-start reference, all features	L:low11_even_g1	0.49116942	0.50107824	0.003851	-2.521	0.0191	1	0
+A: small-start reference, all features	L:low11_even_g2	0.50374746	0.49978601	0.004476	0.867	0.395	1	0
+A: small-start reference, all features	L:low11_mean_g0	4.5490319	4.506793	0.02123	1.949	0.0635	1	0
+A: small-start reference, all features	L:low11_mean_g1	4.5023678	4.5049618	0.01751	-0.145	0.886	1	0
+A: small-start reference, all features	L:low11_mean_g2	4.5320518	4.4963031	0.03638	0.963	0.346	1	0
+A: small-start reference, all features	L:low12_even_g0	0.49891362	0.50005342	0.003095	-0.361	0.722	1	0
+A: small-start reference, all features	L:low12_even_g1	0.49284083	0.49994219	0.003984	-1.747	0.0941	1	0
+A: small-start reference, all features	L:low12_even_g2	0.49272551	0.50011338	0.00471	-1.537	0.138	1	0
+A: small-start reference, all features	L:low12_mean_g0	4.5104534	4.4991838	0.01761	0.627	0.537	1	0
+A: small-start reference, all features	L:low12_mean_g1	4.5320074	4.4885846	0.01962	2.168	0.0407	1	0
+A: small-start reference, all features	L:low12_mean_g2	4.528613	4.5033352	0.02956	0.838	0.411	1	0
+A: small-start reference, all features	L:low13_even_g0	0.50147265	0.4997824	0.004039	0.410	0.686	1	0
+A: small-start reference, all features	L:low13_even_g1	0.50075213	0.50120403	0.004528	-0.098	0.923	1	0
+A: small-start reference, all features	L:low13_even_g2	0.49986774	0.50038164	0.005276	-0.095	0.925	1	0
+A: small-start reference, all features	L:low13_mean_g0	4.4956303	4.5001574	0.01941	-0.229	0.821	1	0
+A: small-start reference, all features	L:low13_mean_g1	4.5010307	4.4928936	0.02385	0.334	0.741	1	0
+A: small-start reference, all features	L:low13_mean_g2	4.5246451	4.5082623	0.02572	0.624	0.539	1	0
+A: small-start reference, all features	L:low14_even_g0	0.50403167	0.49955644	0.003825	1.146	0.263	nan	0
+A: small-start reference, all features	L:low14_even_g1	0.49807789	0.4992558	0.003767	-0.306	0.762	1	0
+A: small-start reference, all features	L:low14_even_g2	0.49986774	0.50107209	0.004722	-0.250	0.805	1	0
+A: small-start reference, all features	L:low14_mean_g0	4.4662257	4.5033351	0.01739	-2.091	0.0478	1	0
+A: small-start reference, all features	L:low14_mean_g1	4.4847624	4.5024967	0.01865	-0.932	0.361	1	0
+A: small-start reference, all features	L:low14_mean_g2	4.4502248	4.4985621	0.02902	-1.632	0.116	1	0
+A: small-start reference, all features	L:low15_even_g0	0.49659601	0.49995031	0.003418	-0.962	0.346	1	0
+A: small-start reference, all features	L:low15_even_g1	0.5010307	0.50098046	0.004052	0.012	0.99	1	0
+A: small-start reference, all features	L:low15_even_g2	0.51141875	0.50011014	0.005418	2.045	0.0525	1	0
+A: small-start reference, all features	L:low15_mean_g0	4.5402926	4.5013375	0.0212	1.800	0.0849	1	0
+A: small-start reference, all features	L:low15_mean_g1	4.5296117	4.498135	0.02034	1.516	0.143	1	0
+A: small-start reference, all features	L:low15_mean_g2	4.5076272	4.493397	0.03637	0.383	0.705	1	0
+A: small-start reference, all features	L:mid_ge5	0.49950042	0.49973084	0.003206	-0.070	0.944	1	0
+A: small-start reference, all features	L:mlev_MI_g0	0.011034297	0.011791279	0.001626	-0.456	0.653	1	0
+A: small-start reference, all features	L:mlev_MI_g1	1.8464704	1.8442396	0.007673	0.285	0.778	1	0
+A: small-start reference, all features	L:mlev_MI_g2	1.8305603	1.825718	0.007626	0.622	0.54	1	0
+A: small-start reference, all features	L:ov_acf1	-0.47938522	-0.48700489	0.009138	0.817	0.422	1	0
+A: small-start reference, all features	L:ov_acf10	0.033328842	0.03652757	0.004928	-0.636	0.531	1	0
+A: small-start reference, all features	L:ov_acf11_100_ss	1798.5671	1664.9941	317.3	0.412	0.684	1	0
+A: small-start reference, all features	L:ov_acf2	0.27640902	0.28266884	0.008966	-0.684	0.501	1	0
+A: small-start reference, all features	L:ov_acf3	-0.38407554	-0.38435824	0.005406	0.051	0.96	1	0
+A: small-start reference, all features	L:ov_acf4	0.17996698	0.18991741	0.006644	-1.467	0.156	1	0
+A: small-start reference, all features	L:ov_acf5	-0.070770938	-0.071880546	0.005691	0.191	0.85	1	0
+A: small-start reference, all features	L:ov_acf6	0.048118569	0.04614235	0.005515	0.351	0.729	1	0
+A: small-start reference, all features	L:ov_acf7	-0.0030876205	-0.0059703792	0.007169	0.394	0.697	1	0
+A: small-start reference, all features	L:ov_acf8	0.015810635	0.016261204	0.006476	-0.068	0.946	1	0
+A: small-start reference, all features	L:ov_acf9	0.032037429	0.02957303	0.005695	0.424	0.675	1	0
+A: small-start reference, all features	L:ov_freq	0.41421172	0.41408922	0.001078	0.111	0.912	1	0
+A: small-start reference, all features	L:ov_h0	0.97865916	0.97859455	0.0005414	0.117	0.908	1	0
+A: small-start reference, all features	L:ov_h1	0.7988342	0.79236232	0.007211	0.879	0.388	1	0
+A: small-start reference, all features	L:ov_h10	0.39948063	0.39876973	0.001832	0.380	0.707	1	0
+A: small-start reference, all features	L:ov_h11	0.38494753	0.38374376	0.001818	0.649	0.523	1	0
+A: small-start reference, all features	L:ov_h12	0.37846948	0.3768245	0.001822	0.885	0.386	1	0
+A: small-start reference, all features	L:ov_h2	0.77606975	0.76968026	0.007712	0.812	0.425	1	0
+A: small-start reference, all features	L:ov_h3	0.65571035	0.65203532	0.004401	0.818	0.422	1	0
+A: small-start reference, all features	L:ov_h4	0.59424096	0.59322995	0.003942	0.251	0.804	1	0
+A: small-start reference, all features	L:ov_h5	0.5641545	0.561899	0.003649	0.606	0.551	1	0
+A: small-start reference, all features	L:ov_h6	0.49474244	0.49291143	0.003291	0.545	0.591	1	0
+A: small-start reference, all features	L:ov_h7	0.44862243	0.44730173	0.00287	0.451	0.656	1	0
+A: small-start reference, all features	L:ov_h8	0.42763711	0.42694249	0.002411	0.282	0.78	1	0
+A: small-start reference, all features	L:ov_h9	0.41392863	0.41354682	0.00201	0.186	0.854	1	0
+A: small-start reference, all features	L:ov_p1_given_000	0.77878211	0.78566772	0.005636	-1.197	0.244	1	0
+A: small-start reference, all features	L:ov_p1_given_001	0.22211323	0.21582427	0.007518	0.820	0.421	1	0
+A: small-start reference, all features	L:ov_p1_given_010	0.66300748	0.66414325	0.004351	-0.256	0.8	1	0
+A: small-start reference, all features	L:ov_p1_given_011	0.68270402	0.67814373	0.01698	0.263	0.795	1	0
+A: small-start reference, all features	L:ov_p1_given_100	0.54119955	0.54235953	0.01109	-0.103	0.919	1	0
+A: small-start reference, all features	L:ov_p1_given_101	0.0052724077	0.0048912742	0.0005857	0.638	0.53	1	0
+A: small-start reference, all features	L:ov_run0_eq1	0.60237339	0.6056508	0.00558	-0.575	0.571	1	0
+A: small-start reference, all features	L:ov_run0_eq2	0.2152209	0.21383833	0.002967	0.457	0.652	1	0
+A: small-start reference, all features	L:ov_run0_eq3	0.13059223	0.13127521	0.005458	-0.123	0.903	1	0
+A: small-start reference, all features	L:ov_run0_eq4	0.051813472	0.049235668	0.001978	1.277	0.214	1	0
+A: small-start reference, all features	L:ov_run1_eq1	0.90851348	0.91190484	0.003833	-0.867	0.395	1	0
+A: small-start reference, all features	L:ov_run1_eq2	0.029028304	0.028384221	0.002294	0.275	0.786	1	0
+A: small-start reference, all features	L:ov_run1_eq3	0.062458213	0.059710938	0.002379	1.132	0.269	1	0
+A: small-start reference, all features	L:ov_spec_band00	0.20173544	0.20955788	0.006794	-1.128	0.271	1	0
+A: small-start reference, all features	L:ov_spec_band01	0.13327656	0.13745192	0.003841	-1.065	0.298	1	0
+A: small-start reference, all features	L:ov_spec_band02	0.12233949	0.12525711	0.00434	-0.659	0.517	1	0
+A: small-start reference, all features	L:ov_spec_band03	0.1730815	0.17628461	0.006415	-0.489	0.629	1	0
+A: small-start reference, all features	L:ov_spec_band04	0.30399891	0.29043469	0.008867	1.499	0.148	1	0
+A: small-start reference, all features	L:ov_spec_band05	0.57029075	0.5427309	0.01736	1.556	0.133	1	0
+A: small-start reference, all features	L:ov_spec_band06	0.70187229	0.69023839	0.02948	0.387	0.703	1	0
+A: small-start reference, all features	L:ov_spec_band07	0.81700638	0.7528956	0.03321	1.891	0.0712	1	0
+A: small-start reference, all features	L:ov_spec_band08	0.80037477	0.77203203	0.02955	0.940	0.357	1	0
+A: small-start reference, all features	L:ov_spec_band09	0.68293985	0.68890622	0.03031	-0.193	0.849	1	0
+A: small-start reference, all features	L:ov_spec_band10	0.87901564	0.84980156	0.0433	0.661	0.515	1	0
+A: small-start reference, all features	L:ov_spec_band11	1.1311141	1.157806	0.06803	-0.384	0.704	1	0
+A: small-start reference, all features	L:ov_spec_band12	0.67970292	0.69690183	0.02118	-0.796	0.434	1	0
+A: small-start reference, all features	L:ov_spec_band13	0.36456599	0.36132966	0.01528	0.208	0.837	1	0
+A: small-start reference, all features	L:ov_spec_band14	0.49552747	0.49360378	0.01546	0.122	0.904	1	0
+A: small-start reference, all features	L:ov_spec_band15	0.6310541	0.63010879	0.02242	0.041	0.967	1	0
+A: small-start reference, all features	L:ov_spec_band16	0.542656	0.53951039	0.01869	0.165	0.87	1	0
+A: small-start reference, all features	L:ov_spec_band17	0.38916928	0.37147055	0.01138	1.524	0.141	1	0
+A: small-start reference, all features	L:ov_spec_band18	0.50968465	0.49577365	0.01792	0.760	0.455	1	0
+A: small-start reference, all features	L:ov_spec_band19	0.92274552	0.91410667	0.02849	0.297	0.769	1	0
+A: small-start reference, all features	L:ov_spec_band20	1.4967311	1.5394373	0.04648	-0.900	0.377	1	0
+A: small-start reference, all features	L:ov_spec_band21	2.6123709	2.6206089	0.08404	-0.096	0.924	1	0
+A: small-start reference, all features	L:ov_spec_band22	2.5931151	2.5915434	0.07818	0.020	0.984	1	0
+A: small-start reference, all features	L:ov_spec_band23	3.0068107	3.0398063	0.08911	-0.363	0.72	1	0
+A: small-start reference, all features	L:ov_spec_band24	4.2393205	4.3129019	0.1009	-0.715	0.482	1	0
+A: small-start reference, all features	L:ov_spec_peak	8.8331099	10.591013	1.228	-1.403	0.174	nan	1
+A: small-start reference, all features	L:run_ge4_g0	0.0016684664	0.0016495332	1.315e-05	1.411	0.172	1	0
+A: small-start reference, all features	L:run_ge4_g1	0.0011585582	0.0011380593	1.853e-05	1.084	0.29	1	0
+A: small-start reference, all features	L:run_ge4_g2	0.0017315272	0.0017073274	1.465e-05	1.619	0.119	nan	0
+A: small-start reference, all features	L:run_mean_g0	1.1254165	1.1249583	0.0003264	1.375	0.182	1	0
+A: small-start reference, all features	L:run_mean_g1	1.1121449	1.1122113	0.00014	-0.464	0.647	1	0
+A: small-start reference, all features	L:run_mean_g2	1.1258721	1.1260369	0.0004637	-0.348	0.731	1	0
+A: small-start reference, all features	L:s_eq9_g0	0.099035183	0.099025909	0.0001355	0.067	0.947	1	0
+A: small-start reference, all features	L:s_eq9_g1	0.1091629	0.1094575	0.0001488	-1.940	0.0647	1	0
+A: small-start reference, all features	L:s_eq9_g2	0.10606994	0.10676503	0.0002272	-2.998	0.00642	1	0
+A: small-start reference, all features	L:s_ge10_g0	0.45041202	0.45041664	0.0002066	-0.022	0.983	1	0
+A: small-start reference, all features	L:s_ge10_g1	0.44524357	0.44525202	0.000197	-0.042	0.967	1	0
+A: small-start reference, all features	L:s_ge10_g2	0.44676211	0.44653994	0.0002277	0.956	0.349	1	0
+A: small-start reference, all features	L:s_mean_g0	9.0001599	8.9997048	0.002156	0.207	0.838	1	0
+A: small-start reference, all features	L:s_mean_g1	8.9977296	8.9997372	0.002216	-0.888	0.384	1	0
+A: small-start reference, all features	L:s_mean_g2	8.9975275	8.999294	0.002986	-0.580	0.568	1	0
+A: small-start reference, all features	L:ss_MI_g0	0.12884086	0.1298389	0.0005517	-1.773	0.0896	1	0
+A: small-start reference, all features	L:ss_MI_g1	0.039115818	0.038615003	0.0004112	1.193	0.245	1	0
+A: small-start reference, all features	L:ss_MI_g2	0.023472931	0.025346635	0.002079	-0.883	0.386	1	0
+A: small-start reference, all features	L:ss_bigbig_excess_g0	0.060039684	0.060636936	0.0002152	-2.720	0.0122	1	0
+A: small-start reference, all features	L:ss_bigbig_excess_g1	0.003650676	0.0037740949	0.0001502	-0.805	0.429	1	0
+A: small-start reference, all features	L:ss_bigbig_excess_g2	0.0058015534	0.0057998015	0.0001542	0.011	0.991	1	0
+A: small-start reference, all features	L:ss_corr_g0	0.36788776	0.36928109	0.001468	-0.930	0.362	1	0
+A: small-start reference, all features	L:ss_corr_g1	0.016624383	0.017008498	0.0007025	-0.536	0.597	1	0
+A: small-start reference, all features	L:ss_corr_g2	0.02729027	0.027544987	0.0006029	-0.414	0.683	1	0
+A: small-start reference, all features	L:top_is1	0.46637067	0.46587318	0.00125	0.390	0.7	1	0
+A: small-start reference, all features	L:zB_acf1	-0.041715042	-0.035444416	0.004671	-1.315	0.201	1	0
+A: small-start reference, all features	L:zB_acf10	-0.0014916408	0.0021208517	0.004309	-0.821	0.42	1	0
+A: small-start reference, all features	L:zB_acf2	-0.042827798	-0.045998121	0.004782	0.650	0.522	1	0
+A: small-start reference, all features	L:zB_acf3	0.0038550392	0.0011355439	0.004424	0.602	0.553	1	0
+A: small-start reference, all features	L:zB_acf5	-0.001356859	0.001165148	0.005299	-0.466	0.645	1	0
+A: small-start reference, all features	L:zB_max	5.4406205	5.1778273	0.4538	0.567	0.576	nan	1
+A: small-start reference, all features	L:zB_min	-4.8826162	-4.9986288	0.308	0.369	0.715	nan	1
+A: small-start reference, all features	L:zB_var	1.3310136	1.3397473	0.007753	-1.104	0.281	1	0
+A: small-start reference, all features	L:zN9_acf1	0.32126042	0.32369792	0.005215	-0.458	0.651	1	0
+A: small-start reference, all features	L:zN9_var	2.0969322	2.1028805	0.02045	-0.285	0.778	1	0
+A: small-start reference, all features	S100000:p010_H0	3.3213854	3.3214441	0.000262	-0.219	0.828	1	0
+A: small-start reference, all features	S100000:p010_H1	3.3177856	3.3188995	0.0009042	-1.207	0.24	1	0
+A: small-start reference, all features	S100000:p010_H2	3.3041077	3.3031006	0.001029	0.959	0.348	1	0
+A: small-start reference, all features	S100000:p010_He	1.493195	1.4964793	0.004928	-0.653	0.52	1	0
+A: small-start reference, all features	S100000:p010_He_given_eprev	1.4453515	1.4550021	0.006344	-1.491	0.15	1	0
+A: small-start reference, all features	S100000:p010_He_given_lo	1.4782135	1.4853615	0.005099	-1.373	0.183	1	0
+A: small-start reference, all features	S100000:p010_Hlev	1.4782135	1.4853615	0.005099	-1.373	0.183	1	0
+A: small-start reference, all features	S100000:p010_Hlev_shift_m1	3.3166824	3.3170893	0.0008905	-0.448	0.659	1	0
+A: small-start reference, all features	S100000:p010_Hlev_shift_p1	3.313375	3.3152776	0.001008	-1.849	0.0774	1	0
+A: small-start reference, all features	S100000:p010_bz_bits_per_digit	3.4655613	3.4635654	0.006032	0.324	0.749	1	0
+A: small-start reference, all features	S100000:p010_bz_inter_ratio	0.74460612	0.74650929	0.002121	-0.879	0.388	1	0
+A: small-start reference, all features	S100000:p010_bz_ratio	1.0035172	1.0009019	0.002403	1.066	0.297	1	0
+A: small-start reference, all features	S100000:p010_e_corr_lag1	0.2334254	0.21999066	0.009188	1.433	0.165	1	0
+A: small-start reference, all features	S100000:p010_e_corr_lag2	-0.3966204	-0.39963841	0.004856	0.609	0.549	1	0
+A: small-start reference, all features	S100000:p010_e_corr_lag3	-0.22730495	-0.20404085	0.01152	-1.979	0.0599	1	0
+A: small-start reference, all features	S100000:p010_e_pair_var	1.2169661	1.2116354	0.01577	0.331	0.744	1	0
+A: small-start reference, all features	S100000:p010_e_pp_lag2_ratio	0.20776155	0.20462497	0.01054	0.292	0.773	1	0
+A: small-start reference, all features	S100000:p010_e_sum_end	0.10413905	0.019492776	0.2812	0.295	0.771	1	0
+A: small-start reference, all features	S100000:p010_e_sum_range	0.38878578	0.44643872	0.1166	-0.485	0.633	1	0
+A: small-start reference, all features	S100000:p010_maxrun	5	5.1666667	0.4815	-0.339	0.738	nan	1
+A: small-start reference, all features	S100000:p010_xz_inter_ratio	0.77137832	0.77509243	0.003507	-1.038	0.31	1	0
+A: small-start reference, all features	S100000:p010_xz_ratio	0.99912165	1.0004029	0.002176	-0.577	0.57	nan	0
+A: small-start reference, all features	S100000:p100_H0	3.321375	3.3210494	0.0003347	0.953	0.35	1	0
+A: small-start reference, all features	S100000:p100_H1	3.2987619	3.3022044	0.001535	-2.198	0.0383	1	0
+A: small-start reference, all features	S100000:p100_H2	3.3026201	3.3025679	0.001224	0.042	0.967	1	0
+A: small-start reference, all features	S100000:p100_He	1.503305	1.498278	0.002452	2.009	0.0564	1	0
+A: small-start reference, all features	S100000:p100_He_given_eprev	1.4939659	1.4884926	0.002848	1.883	0.0724	1	0
+A: small-start reference, all features	S100000:p100_He_given_lo	1.4952185	1.4902175	0.002974	1.648	0.113	1	0
+A: small-start reference, all features	S100000:p100_Hlev	1.4952185	1.4902175	0.002974	1.648	0.113	1	0
+A: small-start reference, all features	S100000:p100_Hlev_shift_m1	3.3051588	3.3066279	0.001896	-0.759	0.455	nan	0
+A: small-start reference, all features	S100000:p100_Hlev_shift_p1	3.3114236	3.3133877	0.0009863	-1.951	0.0633	1	0
+A: small-start reference, all features	S100000:p100_bz_bits_per_digit	3.4720656	3.4673403	0.005499	0.842	0.409	1	0
+A: small-start reference, all features	S100000:p100_bz_inter_ratio	0.77488138	0.78344333	0.001992	-4.212	0.000332	0.382	0
+A: small-start reference, all features	S100000:p100_bz_ratio	1.0037906	1.0016246	0.002313	0.918	0.368	1	0
+A: small-start reference, all features	S100000:p100_e_corr_lag1	0.11289881	0.11489276	0.008885	-0.220	0.828	1	0
+A: small-start reference, all features	S100000:p100_e_corr_lag2	-0.42107909	-0.42239041	0.005365	0.239	0.813	1	0
+A: small-start reference, all features	S100000:p100_e_corr_lag3	-0.085843657	-0.093441161	0.01038	0.717	0.481	1	0
+A: small-start reference, all features	S100000:p100_e_pair_var	1.1201958	1.1111275	0.01081	0.822	0.42	1	0
+A: small-start reference, all features	S100000:p100_e_pp_lag2_ratio	0.14788422	0.158771	0.008295	-1.286	0.211	1	0
+A: small-start reference, all features	S100000:p100_e_sum_end	-0.43046215	-0.0095233549	0.2476	-1.666	0.109	1	0
+A: small-start reference, all features	S100000:p100_e_sum_range	0.49989153	0.42241634	0.1189	0.638	0.53	1	0
+A: small-start reference, all features	S100000:p100_maxrun	5	5.7916667	0.658	-1.179	0.251	nan	1
+A: small-start reference, all features	S100000:p100_xz_inter_ratio	0.79486053	0.80860051	0.005735	-2.347	0.0279	1	0
+A: small-start reference, all features	S100000:p100_xz_ratio	1.0006596	1.0005504	0.001714	0.062	0.951	nan	0
+A: small-start reference, all features	S100000:p101_H0	3.3209271	3.3212119	0.0003014	-0.926	0.364	1	0
+A: small-start reference, all features	S100000:p101_H1	3.3023312	3.3025514	0.00157	-0.137	0.892	1	0
+A: small-start reference, all features	S100000:p101_H2	3.3007462	3.3022727	0.001069	-1.399	0.175	1	0
+A: small-start reference, all features	S100000:p101_He	3.3195184	3.3191632	0.0007717	0.451	0.656	1	0
+A: small-start reference, all features	S100000:p101_He_given_eprev	3.3145003	3.3160766	0.001026	-1.505	0.146	1	0
+A: small-start reference, all features	S100000:p101_He_given_lo	3.3126034	3.3135625	0.001181	-0.795	0.434	1	0
+A: small-start reference, all features	S100000:p101_Hlev	3.3126034	3.3135625	0.001181	-0.795	0.434	1	0
+A: small-start reference, all features	S100000:p101_Hlev_shift_m1	1.4931114	1.4924679	0.005571	0.113	0.911	1	0
+A: small-start reference, all features	S100000:p101_Hlev_shift_p1	3.3181402	3.3178467	0.0005098	0.564	0.578	1	0
+A: small-start reference, all features	S100000:p101_bz_bits_per_digit	3.4650222	3.4668908	0.003868	-0.473	0.64	1	0
+A: small-start reference, all features	S100000:p101_bz_inter_ratio	0.93062747	0.93140133	0.001854	-0.409	0.686	1	0
+A: small-start reference, all features	S100000:p101_bz_ratio	1.0012808	1.0018672	0.002085	-0.276	0.785	1	0
+A: small-start reference, all features	S100000:p101_e_corr_lag1	0.12462907	0.11627341	0.006527	1.254	0.222	1	0
+A: small-start reference, all features	S100000:p101_e_corr_lag2	-0.42273311	-0.42373668	0.006603	0.149	0.883	1	0
+A: small-start reference, all features	S100000:p101_e_corr_lag3	-0.10333493	-0.097921284	0.009079	-0.584	0.565	1	0
+A: small-start reference, all features	S100000:p101_e_pair_var	1.1225507	1.1172838	0.01222	0.422	0.677	1	0
+A: small-start reference, all features	S100000:p101_e_pp_lag2_ratio	0.15345282	0.15279913	0.01192	0.054	0.958	1	0
+A: small-start reference, all features	S100000:p101_e_sum_end	-0.41647591	0.03530396	0.2657	-1.666	0.109	1	0
+A: small-start reference, all features	S100000:p101_e_sum_range	0.48588856	0.41543969	0.1016	0.679	0.504	1	0
+A: small-start reference, all features	S100000:p101_maxrun	6	5.75	0.6079	0.403	0.691	nan	1
+A: small-start reference, all features	S100000:p101_xz_inter_ratio	0.94950604	0.95314515	0.005641	-0.632	0.534	1	0
+A: small-start reference, all features	S100000:p101_xz_ratio	0.99758983	0.99975719	0.002758	-0.770	0.449	nan	0
+A: small-start reference, all features	S10000:p010_H0	3.3208382	3.3190288	0.001481	1.197	0.243	1	0
+A: small-start reference, all features	S10000:p010_H1	3.3041943	3.3022645	0.003585	0.527	0.603	1	0
+A: small-start reference, all features	S10000:p010_H2	3.2685906	3.2653267	0.00442	0.724	0.477	1	0
+A: small-start reference, all features	S10000:p010_He	1.501659	1.4965884	0.01123	0.442	0.662	1	0
+A: small-start reference, all features	S10000:p010_He_given_eprev	1.4576813	1.4531377	0.01464	0.304	0.764	1	0
+A: small-start reference, all features	S10000:p010_He_given_lo	1.4887993	1.4796096	0.01146	0.785	0.44	1	0
+A: small-start reference, all features	S10000:p010_Hlev	1.4887993	1.4796096	0.01146	0.785	0.44	1	0
+A: small-start reference, all features	S10000:p010_Hlev_shift_m1	3.2857889	3.2895923	0.006736	-0.553	0.585	1	0
+A: small-start reference, all features	S10000:p010_Hlev_shift_p1	3.2923145	3.286462	0.005413	1.059	0.3	1	0
+A: small-start reference, all features	S10000:p010_bz_bits_per_digit	3.5604713	3.5679891	0.01098	-0.671	0.509	1	0
+A: small-start reference, all features	S10000:p010_bz_inter_ratio	0.85637149	0.84890771	0.005026	1.455	0.159	1	0
+A: small-start reference, all features	S10000:p010_bz_ratio	1	1.0012223	0.004348	-0.275	0.785	1	0
+A: small-start reference, all features	S10000:p010_e_corr_lag1	0.21772566	0.22119087	0.02394	-0.142	0.888	1	0
+A: small-start reference, all features	S10000:p010_e_corr_lag2	-0.38601721	-0.39707951	0.01764	0.614	0.545	1	0
+A: small-start reference, all features	S10000:p010_e_corr_lag3	-0.19031559	-0.20966945	0.03282	0.578	0.569	1	0
+A: small-start reference, all features	S10000:p010_e_pair_var	1.2204434	1.2138847	0.03819	0.168	0.868	1	0
+A: small-start reference, all features	S10000:p010_e_pp_lag2_ratio	0.17365277	0.20737776	0.03746	-0.882	0.387	1	0
+A: small-start reference, all features	S10000:p010_e_sum_end	0.15352206	0.00084497466	0.1858	0.805	0.429	1	0
+A: small-start reference, all features	S10000:p010_e_sum_range	0.46056619	0.37891744	0.06747	1.186	0.248	1	0
+A: small-start reference, all features	S10000:p010_maxrun	5	4.375	0.5758	1.064	0.299	nan	1
+A: small-start reference, all features	S10000:p010_xz_inter_ratio	0.98553719	0.96143746	0.01674	1.411	0.172	1	0
+A: small-start reference, all features	S10000:p010_xz_ratio	1.0269151	1.0077027	0.02199	0.856	0.401	1	0
+A: small-start reference, all features	S10000:p100_H0	3.3174596	3.318937	0.001839	-0.787	0.439	nan	0
+A: small-start reference, all features	S10000:p100_H1	3.2866955	3.2880559	0.005116	-0.261	0.797	1	0
+A: small-start reference, all features	S10000:p100_H2	3.2618686	3.2628797	0.00413	-0.240	0.813	1	0
+A: small-start reference, all features	S10000:p100_He	1.5111217	1.4992021	0.009545	1.224	0.233	1	0
+A: small-start reference, all features	S10000:p100_He_given_eprev	1.4942088	1.4885836	0.01069	0.516	0.611	1	0
+A: small-start reference, all features	S10000:p100_He_given_lo	1.4945551	1.4849304	0.01051	0.897	0.379	1	0
+A: small-start reference, all features	S10000:p100_Hlev	1.4945551	1.4849304	0.01051	0.897	0.379	1	0
+A: small-start reference, all features	S10000:p100_Hlev_shift_m1	3.2726922	3.2774494	0.007863	-0.593	0.559	1	0
+A: small-start reference, all features	S10000:p100_Hlev_shift_p1	3.2869681	3.2851879	0.005062	0.345	0.734	1	0
+A: small-start reference, all features	S10000:p100_bz_bits_per_digit	3.5807692	3.5753931	0.01463	0.360	0.722	1	0
+A: small-start reference, all features	S10000:p100_bz_inter_ratio	0.87607759	0.86986132	0.006001	1.015	0.321	1	0
+A: small-start reference, all features	S10000:p100_bz_ratio	1.0075758	1.0023147	0.004941	1.043	0.308	1	0
+A: small-start reference, all features	S10000:p100_e_corr_lag1	0.14946408	0.11191318	0.01675	2.197	0.0384	1	0
+A: small-start reference, all features	S10000:p100_e_corr_lag2	-0.40533572	-0.4221186	0.0149	1.104	0.281	1	0
+A: small-start reference, all features	S10000:p100_e_corr_lag3	-0.13457638	-0.088066517	0.02891	-1.576	0.129	1	0
+A: small-start reference, all features	S10000:p100_e_pair_var	1.17651	1.110561	0.0256	2.524	0.019	1	0
+A: small-start reference, all features	S10000:p100_e_pp_lag2_ratio	0.17991656	0.14916646	0.03498	0.861	0.398	nan	0
+A: small-start reference, all features	S10000:p100_e_sum_end	-0.2192645	0.023857285	0.3271	-0.728	0.474	1	0
+A: small-start reference, all features	S10000:p100_e_sum_range	0.43852901	0.47305571	0.1459	-0.232	0.819	1	0
+A: small-start reference, all features	S10000:p100_maxrun	4	4.5	0.7223	-0.678	0.504	nan	1
+A: small-start reference, all features	S10000:p100_xz_inter_ratio	0.98544699	0.97925396	0.01843	0.329	0.745	nan	0
+A: small-start reference, all features	S10000:p100_xz_ratio	1.010352	0.999436	0.02128	0.502	0.62	nan	0
+A: small-start reference, all features	S10000:p101_H0	3.3161402	3.3189273	0.001794	-1.522	0.142	nan	0
+A: small-start reference, all features	S10000:p101_H1	3.2832266	3.2885758	0.004457	-1.176	0.252	1	0
+A: small-start reference, all features	S10000:p101_H2	3.271309	3.2649421	0.004155	1.501	0.147	1	0
+A: small-start reference, all features	S10000:p101_He	3.3186712	3.3158871	0.002183	1.250	0.224	1	0
+A: small-start reference, all features	S10000:p101_He_given_eprev	3.2934122	3.2879036	0.00444	1.216	0.236	1	0
+A: small-start reference, all features	S10000:p101_He_given_lo	3.2896607	3.2859841	0.004362	0.826	0.417	1	0
+A: small-start reference, all features	S10000:p101_Hlev	3.2896607	3.2859841	0.004362	0.826	0.417	1	0
+A: small-start reference, all features	S10000:p101_Hlev_shift_m1	1.5023248	1.4814403	0.01255	1.631	0.117	1	0
+A: small-start reference, all features	S10000:p101_Hlev_shift_p1	3.2830996	3.2883698	0.005012	-1.030	0.314	1	0
+A: small-start reference, all features	S10000:p101_bz_bits_per_digit	3.5604713	3.574554	0.01407	-0.981	0.337	1	0
+A: small-start reference, all features	S10000:p101_bz_inter_ratio	0.97375469	0.98558372	0.004485	-2.584	0.0166	1	0
+A: small-start reference, all features	S10000:p101_bz_ratio	0.99730603	1.0022993	0.005722	-0.855	0.401	nan	0
+A: small-start reference, all features	S10000:p101_e_corr_lag1	0.12112371	0.11250637	0.01307	0.646	0.525	1	0
+A: small-start reference, all features	S10000:p101_e_corr_lag2	-0.44501501	-0.41958679	0.02087	-1.194	0.245	1	0
+A: small-start reference, all features	S10000:p101_e_corr_lag3	-0.097054449	-0.092214551	0.02202	-0.215	0.831	1	0
+A: small-start reference, all features	S10000:p101_e_pair_var	1.1578364	1.1045084	0.03353	1.558	0.133	1	0
+A: small-start reference, all features	S10000:p101_e_pp_lag2_ratio	0.16911302	0.15831377	0.0427	0.248	0.806	1	0
+A: small-start reference, all features	S10000:p101_e_sum_end	-0.19738551	-0.019211975	0.3052	-0.572	0.573	1	0
+A: small-start reference, all features	S10000:p101_e_sum_range	0.43863446	0.4511209	0.1449	-0.084	0.933	1	0
+A: small-start reference, all features	S10000:p101_maxrun	4	4.8333333	0.8681	-0.941	0.357	nan	1
+A: small-start reference, all features	S10000:p101_xz_inter_ratio	1.0474227	1.0229255	0.02056	1.167	0.255	1	0
+A: small-start reference, all features	S10000:p101_xz_ratio	1.0041068	1.0022054	0.01667	0.112	0.912	1	0
+A: small-start reference, all features	S1000:p010_H0	3.3126338	3.2974902	0.0135	1.099	0.283	nan	0
+A: small-start reference, all features	S1000:p010_H1	3.1603348	3.1363682	0.03509	0.669	0.51	1	0
+A: small-start reference, all features	S1000:p010_H2	2.8530844	2.8433884	0.04725	0.201	0.842	1	0
+A: small-start reference, all features	S1000:p010_He	1.5220524	1.497959	0.03999	0.590	0.561	1	0
+A: small-start reference, all features	S1000:p010_He_given_eprev	1.4330028	1.445383	0.04293	-0.283	0.78	1	0
+A: small-start reference, all features	S1000:p010_He_given_lo	1.4530699	1.4244229	0.05408	0.519	0.609	1	0
+A: small-start reference, all features	S1000:p010_Hlev	1.4530699	1.4244229	0.05408	0.519	0.609	1	0
+A: small-start reference, all features	S1000:p010_Hlev_shift_m1	2.9254174	2.9821991	0.06217	-0.895	0.38	1	0
+A: small-start reference, all features	S1000:p010_Hlev_shift_p1	2.9591461	2.9486622	0.0552	0.186	0.854	1	0
+A: small-start reference, all features	S1000:p010_bz_bits_per_digit	4.407767	4.3132011	0.08933	1.037	0.31	1	0
+A: small-start reference, all features	S1000:p010_bz_inter_ratio	1.018018	0.98447595	0.02037	1.614	0.12	1	0
+A: small-start reference, all features	S1000:p010_bz_ratio	1.0179372	0.99791254	0.02462	0.797	0.434	1	0
+A: small-start reference, all features	S1000:p010_e_corr_lag1	0.32522462	0.22335353	0.04502	2.217	0.0368	1	0
+A: small-start reference, all features	S1000:p010_e_corr_lag2	-0.35568428	-0.38352982	0.05547	0.492	0.627	1	0
+A: small-start reference, all features	S1000:p010_e_corr_lag3	-0.36839398	-0.19138431	0.07979	-2.174	0.0403	1	0
+A: small-start reference, all features	S1000:p010_e_pair_var	1.3768502	1.2295485	0.1071	1.348	0.191	1	0
+A: small-start reference, all features	S1000:p010_e_pp_lag2_ratio	0.30772131	0.24697995	0.1187	0.501	0.621	1	0
+A: small-start reference, all features	S1000:p010_e_sum_end	-0.27869321	0.13772911	0.2679	-1.523	0.141	1	0
+A: small-start reference, all features	S1000:p010_e_sum_range	0.48771311	0.48896381	0.1357	-0.009	0.993	nan	0
+A: small-start reference, all features	S1000:p010_maxrun	4	3.375	0.6469	0.947	0.354	nan	1
+A: small-start reference, all features	S1000:p010_xz_inter_ratio	1	1.0080872	0.02562	-0.309	0.76	1	0
+A: small-start reference, all features	S1000:p010_xz_ratio	1.012987	1.0102555	0.02869	0.093	0.926	1	0
+A: small-start reference, all features	S1000:p100_H0	3.3038358	3.3007279	0.007323	0.416	0.681	1	0
+A: small-start reference, all features	S1000:p100_H1	3.1682985	3.1315575	0.02549	1.412	0.171	1	0
+A: small-start reference, all features	S1000:p100_H2	2.8860883	2.8358896	0.04174	1.178	0.251	1	0
+A: small-start reference, all features	S1000:p100_He	1.5327198	1.4991109	0.03014	1.092	0.286	1	0
+A: small-start reference, all features	S1000:p100_He_given_eprev	1.5133953	1.4745085	0.03128	1.218	0.236	1	0
+A: small-start reference, all features	S1000:p100_He_given_lo	1.4957379	1.435209	0.0287	2.066	0.0503	1	0
+A: small-start reference, all features	S1000:p100_Hlev	1.4957379	1.435209	0.0287	2.066	0.0503	1	0
+A: small-start reference, all features	S1000:p100_Hlev_shift_m1	2.9493345	2.9613522	0.05417	-0.217	0.83	1	0
+A: small-start reference, all features	S1000:p100_Hlev_shift_p1	3.0221384	2.9770687	0.05222	0.846	0.407	1	0
+A: small-start reference, all features	S1000:p100_bz_bits_per_digit	4.3211679	4.3268137	0.07942	-0.070	0.945	1	0
+A: small-start reference, all features	S1000:p100_bz_inter_ratio	1.0410959	0.99434825	0.02124	2.156	0.0418	1	0
+A: small-start reference, all features	S1000:p100_bz_ratio	0.99107143	1.0053835	0.01839	-0.763	0.453	1	0
+A: small-start reference, all features	S1000:p100_e_corr_lag1	0.14675062	0.12109005	0.04435	0.567	0.576	1	0
+A: small-start reference, all features	S1000:p100_e_corr_lag2	-0.44254219	-0.42441047	0.05145	-0.345	0.733	nan	0
+A: small-start reference, all features	S1000:p100_e_corr_lag3	-0.14816173	-0.10694913	0.08445	-0.478	0.637	1	0
+A: small-start reference, all features	S1000:p100_e_pair_var	1.2114344	1.1214143	0.07677	1.149	0.262	1	0
+A: small-start reference, all features	S1000:p100_e_pp_lag2_ratio	0.13687253	0.12570334	0.1091	0.100	0.921	1	0
+A: small-start reference, all features	S1000:p100_e_sum_end	0	-0.0047312048	0.2442	0.019	0.985	1	0
+A: small-start reference, all features	S1000:p100_e_sum_range	0.34921515	0.48874557	0.1201	-1.138	0.267	1	0
+A: small-start reference, all features	S1000:p100_maxrun	3	3.5	0.5108	-0.959	0.347	nan	1
+A: small-start reference, all features	S1000:p100_xz_inter_ratio	1	1.0211193	0.02438	-0.849	0.405	1	0
+A: small-start reference, all features	S1000:p100_xz_ratio	1.0131579	0.99650969	0.0302	0.540	0.594	1	0
+A: small-start reference, all features	S1000:p101_H0	3.3014962	3.2925926	0.01338	0.652	0.521	nan	0
+A: small-start reference, all features	S1000:p101_H1	3.0983955	3.1131729	0.03225	-0.449	0.658	1	0
+A: small-start reference, all features	S1000:p101_H2	2.8096926	2.8461452	0.03602	-0.992	0.332	1	0
+A: small-start reference, all features	S1000:p101_He	3.3073929	3.2921096	0.01518	0.987	0.334	1	0
+A: small-start reference, all features	S1000:p101_He_given_eprev	2.9022136	2.9823408	0.04318	-1.818	0.0821	1	0
+A: small-start reference, all features	S1000:p101_He_given_lo	2.9064049	2.9809686	0.056	-1.304	0.205	1	0
+A: small-start reference, all features	S1000:p101_Hlev	2.9064049	2.9809686	0.056	-1.304	0.205	1	0
+A: small-start reference, all features	S1000:p101_Hlev_shift_m1	1.3999135	1.4136174	0.05146	-0.261	0.796	1	0
+A: small-start reference, all features	S1000:p101_Hlev_shift_p1	2.9224137	2.9692489	0.05407	-0.849	0.405	1	0
+A: small-start reference, all features	S1000:p101_bz_bits_per_digit	4.3478261	4.2822841	0.0804	0.799	0.433	1	0
+A: small-start reference, all features	S1000:p101_bz_inter_ratio	1.0313901	1.0212398	0.02205	0.451	0.656	1	0
+A: small-start reference, all features	S1000:p101_bz_ratio	0.98684211	1.0005051	0.01757	-0.762	0.454	1	0
+A: small-start reference, all features	S1000:p101_e_corr_lag1	0.071133101	0.11041398	0.06497	-0.592	0.559	1	0
+A: small-start reference, all features	S1000:p101_e_corr_lag2	-0.43080572	-0.41913184	0.05225	-0.219	0.829	1	0
+A: small-start reference, all features	S1000:p101_e_corr_lag3	-0.03248009	-0.076833162	0.1013	0.429	0.672	1	0
+A: small-start reference, all features	S1000:p101_e_pair_var	1.007401	1.1164418	0.1019	-1.048	0.306	1	0
+A: small-start reference, all features	S1000:p101_e_pp_lag2_ratio	0	0.1522499	0.1053	-1.417	0.17	1	0
+A: small-start reference, all features	S1000:p101_e_sum_end	-0.34836651	-0.027970368	0.2861	-1.097	0.284	1	0
+A: small-start reference, all features	S1000:p101_e_sum_range	0.55738641	0.51900199	0.07638	0.492	0.627	nan	0
+A: small-start reference, all features	S1000:p101_maxrun	3	3.2916667	0.55	-0.520	0.608	nan	1
+A: small-start reference, all features	S1000:p101_xz_inter_ratio	1.012987	1.008516	0.02854	0.154	0.879	1	0
+A: small-start reference, all features	S1000:p101_xz_ratio	1.0540541	1.0024574	0.03384	1.494	0.149	1	0
+B: all 60 trajectories, late-window features	L:Bfrac_g0	0.45042078	0.45045011	3.044e-05	-0.956	0.343	1	0
+B: all 60 trajectories, late-window features	L:Bfrac_g1	0.44532195	0.44528555	3.555e-05	1.016	0.314	1	0
+B: all 60 trajectories, late-window features	L:Bfrac_g2	0.44660131	0.44666286	4.951e-05	-1.233	0.222	1	0
+B: all 60 trajectories, late-window features	L:Cfrac_g0	0.49996106	0.49996767	2.877e-05	-0.228	0.821	1	0
+B: all 60 trajectories, late-window features	L:Cfrac_g1	0.50004666	0.50001386	3.44e-05	0.945	0.348	1	0
+B: all 60 trajectories, late-window features	L:Cfrac_g2	0.4999471	0.50000982	3.841e-05	-1.619	0.111	1	0
+B: all 60 trajectories, late-window features	L:D_eq0	0.38137237	0.38198503	0.001927	-0.315	0.754	1	0
+B: all 60 trajectories, late-window features	L:D_eq1	0.30065399	0.30134031	0.001644	-0.414	0.68	1	0
+B: all 60 trajectories, late-window features	L:D_eq2	0.11685766	0.11657067	0.002139	0.133	0.895	1	0
+B: all 60 trajectories, late-window features	L:D_eq3	0.083958321	0.08416665	0.001348	-0.153	0.879	1	0
+B: all 60 trajectories, late-window features	L:D_max	28	23.783333	2.882	1.451	0.152	nan	1
+B: all 60 trajectories, late-window features	L:D_mean	1.4428911	1.4387186	0.008351	0.496	0.622	1	0
+B: all 60 trajectories, late-window features	L:N9frac_g0	0.099080598	0.099040214	2.263e-05	1.770	0.0819	1	0
+B: all 60 trajectories, late-window features	L:N9frac_g1	0.1094535	0.1094582	3.442e-05	-0.136	0.893	1	0
+B: all 60 trajectories, late-window features	L:N9frac_g2	0.10672733	0.10669681	6.218e-05	0.487	0.628	1	0
+B: all 60 trajectories, late-window features	L:Peq_g0	0.11276111	0.11275204	2.671e-05	0.337	0.737	1	0
+B: all 60 trajectories, late-window features	L:Peq_g1	0.5023424	0.50234245	3.587e-05	-0.001	0.999	1	0
+B: all 60 trajectories, late-window features	L:Peq_g2	0.50089405	0.50093585	3.524e-05	-1.176	0.244	1	0
+B: all 60 trajectories, late-window features	L:Pm1_g0	0.096636829	0.096592754	6.482e-05	0.674	0.503	1	0
+B: all 60 trajectories, late-window features	L:Pm1_g1	0.24879317	0.2487949	1.924e-05	-0.089	0.929	1	0
+B: all 60 trajectories, late-window features	L:Pm1_g2	0.24951977	0.2494978	2.193e-05	0.993	0.325	1	0
+B: all 60 trajectories, late-window features	L:Pp1_g0	0.096637837	0.096602773	6.793e-05	0.512	0.611	1	0
+B: all 60 trajectories, late-window features	L:Pp1_g1	0.24886442	0.24886265	1.96e-05	0.090	0.929	1	0
+B: all 60 trajectories, late-window features	L:Pp1_g2	0.24958618	0.24956635	1.852e-05	1.062	0.292	1	0
+B: all 60 trajectories, late-window features	L:R_minus_log2h_max	31.648509	28.177806	2.934	1.173	0.245	nan	1
+B: all 60 trajectories, late-window features	L:R_minus_log2h_mean	3.5066414	3.495666	0.01541	0.706	0.483	nan	1
+B: all 60 trajectories, late-window features	L:R_minus_log2h_sd	3.2822228	3.2771641	0.01427	0.352	0.726	nan	1
+B: all 60 trajectories, late-window features	L:adj_MI_g0	0.0066090892	0.0059468556	0.0004055	1.620	0.111	1	0
+B: all 60 trajectories, late-window features	L:adj_MI_g1	0.0004892482	0.00052047515	2.435e-05	-1.272	0.208	1	0
+B: all 60 trajectories, late-window features	L:adj_MI_g2	0.0077240834	0.008369169	0.0006293	-1.017	0.313	1	0
+B: all 60 trajectories, late-window features	L:adj_equal_g0	0.11144358	0.11110161	0.0002926	1.159	0.251	1	0
+B: all 60 trajectories, late-window features	L:adj_equal_g1	0.10083987	0.10089558	0.0001299	-0.425	0.672	1	0
+B: all 60 trajectories, late-window features	L:adj_equal_g2	0.11180326	0.11200821	0.0003392	-0.599	0.551	1	0
+B: all 60 trajectories, late-window features	L:blev_MI_g0	0.0025122018	0.0023743669	7.095e-05	1.927	0.0588	1	0
+B: all 60 trajectories, late-window features	L:blev_MI_g1	1.8353325	1.8351254	0.0003625	0.567	0.573	1	0
+B: all 60 trajectories, late-window features	L:blev_MI_g2	1.8252802	1.8255824	0.0003983	-0.752	0.455	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit0_g0	0.104713	0.10476833	0.0001812	-0.303	0.763	nan	0
+B: all 60 trajectories, late-window features	L:bulk_digit0_g1	0.10250724	0.10246464	0.0001271	0.333	0.741	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit0_g2	0.10416905	0.10419065	0.0001874	-0.114	0.909	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit1_g0	0.098481661	0.098618182	0.000125	-1.083	0.283	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit1_g1	0.09841795	0.098300966	0.0001251	0.927	0.358	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit1_g2	0.098072979	0.097900145	0.0001524	1.125	0.265	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit2_g0	0.099213603	0.099184217	0.0001783	0.163	0.871	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit2_g1	0.10042273	0.1003224	9.434e-05	1.055	0.296	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit2_g2	0.09949908	0.0994595	0.0002516	0.156	0.877	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit3_g0	0.09751934	0.097504321	0.0001334	0.112	0.911	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit3_g1	0.098737015	0.098765157	0.0001079	-0.259	0.797	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit3_g2	0.097886032	0.097615834	0.0001294	2.071	0.0427	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit4_g0	0.10005668	0.099938578	0.000124	0.945	0.349	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit4_g1	0.10008057	0.10016312	0.0001264	-0.648	0.52	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit4_g2	0.10055588	0.10087712	0.0001961	-1.625	0.11	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit5_g0	0.10017241	0.099950828	0.0001437	1.530	0.131	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit5_g1	0.10007928	0.10016684	0.0001284	-0.676	0.501	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit5_g2	0.1006455	0.10089215	0.0001766	-1.385	0.171	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit6_g0	0.097416736	0.097481763	0.0001207	-0.534	0.595	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit6_g1	0.098809923	0.098763048	0.0001359	0.342	0.734	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit6_g2	0.097630794	0.097575372	0.0001576	0.349	0.728	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit7_g0	0.099260264	0.099198814	0.0001582	0.385	0.701	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit7_g1	0.10012468	0.10027077	0.0001189	-1.219	0.228	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit7_g2	0.099421012	0.099439287	0.0002427	-0.075	0.941	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit8_g0	0.098441271	0.098582982	0.0001272	-1.105	0.274	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit8_g1	0.098397738	0.098284322	0.0001418	0.793	0.431	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit8_g2	0.09805224	0.097862899	0.0001471	1.277	0.207	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit9_g0	0.10472504	0.10477198	0.0001782	-0.261	0.795	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit9_g1	0.10242286	0.10249874	0.0001263	-0.596	0.554	1	0
+B: all 60 trajectories, late-window features	L:bulk_digit9_g2	0.10406743	0.10418704	0.0002276	-0.521	0.604	1	0
+B: all 60 trajectories, late-window features	L:bulk_even_g0	0.49984129	0.49995587	0.0001697	-0.670	0.506	1	0
+B: all 60 trajectories, late-window features	L:bulk_even_g1	0.5002182	0.49999753	0.0001569	1.395	0.168	1	0
+B: all 60 trajectories, late-window features	L:bulk_even_g2	0.49990704	0.49996554	0.0002063	-0.281	0.78	1	0
+B: all 60 trajectories, late-window features	L:carry_bin00_g0	0.49955025	0.49967394	0.0009598	-0.128	0.899	1	0
+B: all 60 trajectories, late-window features	L:carry_bin00_g1	0.50026861	0.50014459	0.0007714	0.159	0.874	1	0
+B: all 60 trajectories, late-window features	L:carry_bin00_g2	0.4996742	0.50002396	0.0009456	-0.367	0.715	1	0
+B: all 60 trajectories, late-window features	L:carry_bin01_g0	0.50085799	0.49991495	0.0007545	1.240	0.22	1	0
+B: all 60 trajectories, late-window features	L:carry_bin01_g1	0.50059354	0.49986923	0.0006437	1.116	0.269	1	0
+B: all 60 trajectories, late-window features	L:carry_bin01_g2	0.49978224	0.49977062	0.0008571	0.013	0.989	1	0
+B: all 60 trajectories, late-window features	L:carry_bin02_g0	0.49920728	0.50000779	0.0009079	-0.874	0.385	1	0
+B: all 60 trajectories, late-window features	L:carry_bin02_g1	0.50040344	0.49999326	0.0009539	0.426	0.671	1	0
+B: all 60 trajectories, late-window features	L:carry_bin02_g2	0.49869048	0.49988168	0.0009414	-1.255	0.214	1	0
+B: all 60 trajectories, late-window features	L:carry_bin03_g0	0.5004775	0.50022336	0.0007638	0.330	0.743	1	0
+B: all 60 trajectories, late-window features	L:carry_bin03_g1	0.49982113	0.50002437	0.0006249	-0.323	0.748	1	0
+B: all 60 trajectories, late-window features	L:carry_bin03_g2	0.50077033	0.49989319	0.0009183	0.947	0.347	1	0
+B: all 60 trajectories, late-window features	L:carry_bin04_g0	0.50095246	0.49978976	0.0007343	1.570	0.122	1	0
+B: all 60 trajectories, late-window features	L:carry_bin04_g1	0.50053581	0.49994413	0.0007604	0.772	0.443	1	0
+B: all 60 trajectories, late-window features	L:carry_bin04_g2	0.49755275	0.4999306	0.0008526	-2.766	0.00756	1	0
+B: all 60 trajectories, late-window features	L:carry_bin05_g0	0.49978426	0.49996803	0.0008284	-0.220	0.827	1	0
+B: all 60 trajectories, late-window features	L:carry_bin05_g1	0.49946184	0.50000003	0.0006549	-0.815	0.418	1	0
+B: all 60 trajectories, late-window features	L:carry_bin05_g2	0.49998667	0.49995475	0.0009326	0.034	0.973	1	0
+B: all 60 trajectories, late-window features	L:carry_bin06_g0	0.49963876	0.50007698	0.0009021	-0.482	0.632	1	0
+B: all 60 trajectories, late-window features	L:carry_bin06_g1	0.49904716	0.49989767	0.0007509	-1.123	0.266	1	0
+B: all 60 trajectories, late-window features	L:carry_bin06_g2	0.50001926	0.49997195	0.001043	0.045	0.964	1	0
+B: all 60 trajectories, late-window features	L:carry_bin07_g0	0.49948737	0.50001113	0.0008194	-0.634	0.529	1	0
+B: all 60 trajectories, late-window features	L:carry_bin07_g1	0.49980829	0.49991953	0.0008597	-0.128	0.898	1	0
+B: all 60 trajectories, late-window features	L:carry_bin07_g2	0.50075996	0.50017929	0.0009889	0.582	0.563	1	0
+B: all 60 trajectories, late-window features	L:carry_bin08_g0	0.50077263	0.49991229	0.0009033	0.945	0.349	1	0
+B: all 60 trajectories, late-window features	L:carry_bin08_g1	0.49935756	0.49990456	0.000713	-0.761	0.45	1	0
+B: all 60 trajectories, late-window features	L:carry_bin08_g2	0.50050217	0.49999978	0.0008457	0.589	0.558	1	0
+B: all 60 trajectories, late-window features	L:carry_bin09_g0	0.49943966	0.49998329	0.0006996	-0.771	0.444	1	0
+B: all 60 trajectories, late-window features	L:carry_bin09_g1	0.49951548	0.50003309	0.0007991	-0.642	0.523	1	0
+B: all 60 trajectories, late-window features	L:carry_bin09_g2	0.50119262	0.49999425	0.0009406	1.263	0.211	1	0
+B: all 60 trajectories, late-window features	L:carry_bin10_g0	0.49971071	0.4999732	0.0007257	-0.359	0.721	1	0
+B: all 60 trajectories, late-window features	L:carry_bin10_g1	0.49967281	0.4999967	0.0007457	-0.431	0.668	1	0
+B: all 60 trajectories, late-window features	L:carry_bin10_g2	0.50155519	0.49999653	0.0009872	1.566	0.123	1	0
+B: all 60 trajectories, late-window features	L:carry_bin11_g0	0.50048754	0.49997481	0.0008535	0.596	0.554	1	0
+B: all 60 trajectories, late-window features	L:carry_bin11_g1	0.49908638	0.49997564	0.0006405	-1.377	0.174	1	0
+B: all 60 trajectories, late-window features	L:carry_bin11_g2	0.50107111	0.50000222	0.0008073	1.313	0.194	1	0
+B: all 60 trajectories, late-window features	L:carry_bin12_g0	0.49898486	0.50001153	0.0008164	-1.247	0.217	1	0
+B: all 60 trajectories, late-window features	L:carry_bin12_g1	0.4996848	0.49988896	0.0008596	-0.236	0.815	1	0
+B: all 60 trajectories, late-window features	L:carry_bin12_g2	0.50076284	0.5002353	0.001042	0.502	0.617	1	0
+B: all 60 trajectories, late-window features	L:carry_bin13_g0	0.49923402	0.50000733	0.000864	-0.888	0.378	1	0
+B: all 60 trajectories, late-window features	L:carry_bin13_g1	0.49904953	0.49993921	0.000776	-1.137	0.26	1	0
+B: all 60 trajectories, late-window features	L:carry_bin13_g2	0.49945188	0.49996269	0.0009516	-0.532	0.596	1	0
+B: all 60 trajectories, late-window features	L:carry_bin14_g0	0.49966132	0.50001258	0.0008081	-0.431	0.668	1	0
+B: all 60 trajectories, late-window features	L:carry_bin14_g1	0.49986043	0.50001385	0.0005981	-0.254	0.8	1	0
+B: all 60 trajectories, late-window features	L:carry_bin14_g2	0.50014666	0.49997273	0.0009846	0.175	0.862	1	0
+B: all 60 trajectories, late-window features	L:carry_bin15_g0	0.50089558	0.49985588	0.0007557	1.364	0.178	1	0
+B: all 60 trajectories, late-window features	L:carry_bin15_g1	0.50028393	0.49994302	0.0006929	0.488	0.627	1	0
+B: all 60 trajectories, late-window features	L:carry_bin15_g2	0.49745355	0.49994294	0.0008869	-2.784	0.00721	1	0
+B: all 60 trajectories, late-window features	L:carry_bin16_g0	0.49998328	0.50012366	0.0007406	-0.188	0.852	1	0
+B: all 60 trajectories, late-window features	L:carry_bin16_g1	0.4993319	0.50001754	0.000596	-1.141	0.259	1	0
+B: all 60 trajectories, late-window features	L:carry_bin16_g2	0.50060435	0.49986831	0.001014	0.720	0.475	1	0
+B: all 60 trajectories, late-window features	L:carry_bin17_g0	0.49904001	0.49997382	0.0008575	-1.080	0.285	1	0
+B: all 60 trajectories, late-window features	L:carry_bin17_g1	0.5000385	0.49999451	0.0008932	0.049	0.961	1	0
+B: all 60 trajectories, late-window features	L:carry_bin17_g2	0.49878673	0.49991491	0.001041	-1.075	0.287	1	0
+B: all 60 trajectories, late-window features	L:carry_bin18_g0	0.50056027	0.49985365	0.0007676	0.913	0.365	1	0
+B: all 60 trajectories, late-window features	L:carry_bin18_g1	0.50038098	0.4998538	0.0006164	0.848	0.4	1	0
+B: all 60 trajectories, late-window features	L:carry_bin18_g2	0.4994845	0.49979526	0.0008064	-0.382	0.704	1	0
+B: all 60 trajectories, late-window features	L:carry_bin19_g0	0.49938771	0.49969445	0.0008999	-0.338	0.737	1	0
+B: all 60 trajectories, late-window features	L:carry_bin19_g1	0.50011553	0.50015802	0.0007488	-0.056	0.955	1	0
+B: all 60 trajectories, late-window features	L:carry_bin19_g2	0.49979255	0.5000489	0.0009173	-0.277	0.783	1	0
+B: all 60 trajectories, late-window features	L:cin_acf1	-0.16098315	-0.15817451	0.003355	-0.830	0.41	1	0
+B: all 60 trajectories, late-window features	L:cin_acf2	-0.08159775	-0.080566982	0.004609	-0.222	0.825	1	0
+B: all 60 trajectories, late-window features	L:cin_acf3	-0.081299676	-0.089841935	0.003765	2.250	0.0282	1	0
+B: all 60 trajectories, late-window features	L:cin_acf4	0.036456521	0.043840455	0.004055	-1.806	0.076	1	0
+B: all 60 trajectories, late-window features	L:cin_acf5	-0.028253659	-0.032470959	0.003753	1.114	0.27	1	0
+B: all 60 trajectories, late-window features	L:cin_freq	0.50414	0.50530067	0.002119	-0.543	0.589	1	0
+B: all 60 trajectories, late-window features	L:cin_h1	0.98117423	0.98177383	0.0007836	-0.759	0.451	1	0
+B: all 60 trajectories, late-window features	L:cin_h2	0.97223908	0.9731923	0.0007557	-1.251	0.216	1	0
+B: all 60 trajectories, late-window features	L:cin_h4	0.95140122	0.95225698	0.001036	-0.819	0.416	1	0
+B: all 60 trajectories, late-window features	L:cin_h8	0.71327426	0.71295203	0.003927	0.081	0.935	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t01	0.090338333	0.090122095	0.00551	0.039	0.969	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t02	0.41414463	0.42460419	0.007009	-1.480	0.144	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t03	0.28726614	0.2955419	0.01101	-0.745	0.459	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t04	0.39095238	0.38287195	0.01134	0.707	0.483	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t05	0.3023918	0.29402808	0.008999	0.922	0.36	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t06	0.62819149	0.63121751	0.005574	-0.538	0.592	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t07	0.84975288	0.84764427	0.006368	0.328	0.744	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t08	0.66843742	0.6698558	0.005569	-0.253	0.801	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t09	0.58663809	0.58717486	0.005725	-0.093	0.926	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t10	0.26752703	0.27410884	0.01077	-0.606	0.547	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t11	0.3220339	0.34636575	0.02197	-1.098	0.276	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t12	0.9341917	0.93264633	0.005899	0.260	0.796	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t13	0.27730737	0.28122616	0.00933	-0.417	0.679	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t14	0.27631579	0.25849336	0.0213	0.830	0.41	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t15	0.51221404	0.51356022	0.01047	-0.127	0.899	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t16	0.99335678	0.9929745	0.001721	0.220	0.826	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t17	0.30581395	0.31150072	0.004581	-1.231	0.223	1	0
+B: all 60 trajectories, late-window features	L:cin_p1_t18	0.68366465	0.67465159	0.009984	0.895	0.374	1	0
+B: all 60 trajectories, late-window features	L:cin_t_MI	0.18525335	0.18402505	0.003423	0.356	0.723	1	0
+B: all 60 trajectories, late-window features	L:corr_zB_zN9	-0.39330052	-0.3875007	0.004522	-1.272	0.208	1	0
+B: all 60 trajectories, late-window features	L:dd_MI_g0	0.00015362171	0.00016262703	9.931e-06	-0.899	0.372	1	0
+B: all 60 trajectories, late-window features	L:dd_MI_g1	0.040603282	0.04049094	0.0002061	0.541	0.591	1	0
+B: all 60 trajectories, late-window features	L:dd_MI_g2	0.0098231597	0.0097928842	9.323e-05	0.322	0.749	1	0
+B: all 60 trajectories, late-window features	L:frac_g1	0.35897282	0.36036579	0.0024	-0.576	0.567	1	0
+B: all 60 trajectories, late-window features	L:frac_g2	0.22681546	0.22574649	0.003341	0.317	0.752	1	0
+B: all 60 trajectories, late-window features	L:high00_even_g1	0.46342415	0.46142729	0.005254	0.377	0.708	1	0
+B: all 60 trajectories, late-window features	L:high00_even_g2	0.34220968	0.34284969	0.003324	-0.191	0.849	1	0
+B: all 60 trajectories, late-window features	L:high00_mean_g1	5.7890133	5.807214	0.04544	-0.397	0.693	1	0
+B: all 60 trajectories, late-window features	L:high00_mean_g2	5.8255886	5.8173866	0.03888	0.209	0.835	1	0
+B: all 60 trajectories, late-window features	L:high01_even_g0	0.39940128	0.40097168	0.004933	-0.316	0.753	1	0
+B: all 60 trajectories, late-window features	L:high01_even_g1	0.47005404	0.47279589	0.004375	-0.622	0.537	1	0
+B: all 60 trajectories, late-window features	L:high01_even_g2	0.35411339	0.35772342	0.004405	-0.813	0.42	1	0
+B: all 60 trajectories, late-window features	L:high01_mean_g0	4.5926802	4.6101582	0.04428	-0.391	0.697	1	0
+B: all 60 trajectories, late-window features	L:high01_mean_g1	4.6925177	4.6962982	0.01402	-0.267	0.79	1	0
+B: all 60 trajectories, late-window features	L:high01_mean_g2	4.8287629	4.8396287	0.03442	-0.313	0.755	1	0
+B: all 60 trajectories, late-window features	L:high02_even_g0	0.39268987	0.39802908	0.003375	-1.569	0.122	1	0
+B: all 60 trajectories, late-window features	L:high02_even_g1	0.49300797	0.49553915	0.003155	-0.796	0.429	1	0
+B: all 60 trajectories, late-window features	L:high02_even_g2	0.39828939	0.40223109	0.003748	-1.043	0.301	1	0
+B: all 60 trajectories, late-window features	L:high02_mean_g0	4.4729854	4.4849889	0.02149	-0.554	0.582	1	0
+B: all 60 trajectories, late-window features	L:high02_mean_g1	4.5904507	4.5630942	0.02055	1.320	0.192	1	0
+B: all 60 trajectories, late-window features	L:high02_mean_g2	4.5884843	4.5422691	0.03125	1.467	0.148	1	0
+B: all 60 trajectories, late-window features	L:high03_even_g0	0.53333977	0.53236119	0.003237	0.300	0.765	1	0
+B: all 60 trajectories, late-window features	L:high03_even_g1	0.50827344	0.50476353	0.003386	1.028	0.308	1	0
+B: all 60 trajectories, late-window features	L:high03_even_g2	0.47438497	0.47206607	0.004498	0.511	0.611	1	0
+B: all 60 trajectories, late-window features	L:high03_mean_g0	4.526049	4.5229	0.0203	0.154	0.878	1	0
+B: all 60 trajectories, late-window features	L:high03_mean_g1	4.5779709	4.5295089	0.0214	2.246	0.0285	1	0
+B: all 60 trajectories, late-window features	L:high03_mean_g2	4.5688211	4.5561236	0.03631	0.347	0.73	1	0
+B: all 60 trajectories, late-window features	L:high04_even_g0	0.50890831	0.50515005	0.003557	1.048	0.299	1	0
+B: all 60 trajectories, late-window features	L:high04_even_g1	0.50387208	0.50316845	0.003831	0.182	0.856	1	0
+B: all 60 trajectories, late-window features	L:high04_even_g2	0.50824442	0.50194959	0.004763	1.311	0.195	1	0
+B: all 60 trajectories, late-window features	L:high04_mean_g0	4.5137849	4.5008431	0.02186	0.587	0.559	1	0
+B: all 60 trajectories, late-window features	L:high04_mean_g1	4.5103906	4.5066282	0.02158	0.173	0.863	1	0
+B: all 60 trajectories, late-window features	L:high04_mean_g2	4.5095671	4.5077029	0.02782	0.066	0.947	1	0
+B: all 60 trajectories, late-window features	L:high05_even_g0	0.50364541	0.49851257	0.002905	1.752	0.0849	1	0
+B: all 60 trajectories, late-window features	L:high05_even_g1	0.50220068	0.49947411	0.003664	0.738	0.463	1	0
+B: all 60 trajectories, late-window features	L:high05_even_g2	0.49537078	0.4987176	0.005059	-0.656	0.514	1	0
+B: all 60 trajectories, late-window features	L:high05_mean_g0	4.5198204	4.4974414	0.02112	1.051	0.298	1	0
+B: all 60 trajectories, late-window features	L:high05_mean_g1	4.5033707	4.503255	0.02259	0.005	0.996	1	0
+B: all 60 trajectories, late-window features	L:high05_mean_g2	4.4809981	4.4867523	0.02805	-0.203	0.839	1	0
+B: all 60 trajectories, late-window features	L:high06_even_g0	0.50504563	0.50003439	0.003225	1.541	0.129	1	0
+B: all 60 trajectories, late-window features	L:high06_even_g1	0.49545936	0.4993801	0.003899	-0.997	0.323	1	0
+B: all 60 trajectories, late-window features	L:high06_even_g2	0.49510625	0.5005778	0.005158	-1.052	0.297	1	0
+B: all 60 trajectories, late-window features	L:high06_mean_g0	4.5091497	4.5019885	0.02206	0.322	0.749	1	0
+B: all 60 trajectories, late-window features	L:high06_mean_g1	4.5238175	4.5006989	0.01802	1.273	0.208	1	0
+B: all 60 trajectories, late-window features	L:high06_mean_g2	4.4891985	4.5001404	0.02909	-0.373	0.71	1	0
+B: all 60 trajectories, late-window features	L:high07_even_g0	0.50538361	0.50025411	0.004136	1.230	0.224	1	0
+B: all 60 trajectories, late-window features	L:high07_even_g1	0.49707505	0.50045122	0.003717	-0.901	0.371	1	0
+B: all 60 trajectories, late-window features	L:high07_even_g2	0.48902213	0.49884009	0.004402	-2.212	0.0309	1	0
+B: all 60 trajectories, late-window features	L:high07_mean_g0	4.5073632	4.5012507	0.01969	0.308	0.759	1	0
+B: all 60 trajectories, late-window features	L:high07_mean_g1	4.4965736	4.5029557	0.02144	-0.295	0.769	1	0
+B: all 60 trajectories, late-window features	L:high07_mean_g2	4.49299	4.5043765	0.03373	-0.335	0.739	1	0
+B: all 60 trajectories, late-window features	L:high08_even_g0	0.49476124	0.50010652	0.003363	-1.576	0.12	1	0
+B: all 60 trajectories, late-window features	L:high08_even_g1	0.50158783	0.50026258	0.003729	0.352	0.726	1	0
+B: all 60 trajectories, late-window features	L:high08_even_g2	0.49369544	0.50028993	0.004976	-1.314	0.194	1	0
+B: all 60 trajectories, late-window features	L:high08_mean_g0	4.4747236	4.5034114	0.02166	-1.313	0.194	1	0
+B: all 60 trajectories, late-window features	L:high08_mean_g1	4.5115605	4.5009294	0.01944	0.542	0.59	1	0
+B: all 60 trajectories, late-window features	L:high08_mean_g2	4.5743762	4.5044716	0.02984	2.323	0.0236	1	0
+B: all 60 trajectories, late-window features	L:high09_even_g0	0.50214862	0.50046528	0.003719	0.449	0.655	1	0
+B: all 60 trajectories, late-window features	L:high09_even_g1	0.50415065	0.5001026	0.003718	1.080	0.285	1	0
+B: all 60 trajectories, late-window features	L:high09_even_g2	0.49898598	0.50025744	0.005319	-0.237	0.813	1	0
+B: all 60 trajectories, late-window features	L:high09_mean_g0	4.5110811	4.5006504	0.01831	0.565	0.574	1	0
+B: all 60 trajectories, late-window features	L:high09_mean_g1	4.4913923	4.4985389	0.02034	-0.348	0.729	1	0
+B: all 60 trajectories, late-window features	L:high09_mean_g2	4.4796755	4.4992948	0.02726	-0.714	0.478	1	0
+B: all 60 trajectories, late-window features	L:high10_even_g0	0.50036213	0.49993957	0.003407	0.123	0.903	1	0
+B: all 60 trajectories, late-window features	L:high10_even_g1	0.49763218	0.4998391	0.003902	-0.561	0.577	1	0
+B: all 60 trajectories, late-window features	L:high10_even_g2	0.50683361	0.50049976	0.004823	1.302	0.198	1	0
+B: all 60 trajectories, late-window features	L:high10_mean_g0	4.5158611	4.5012509	0.01963	0.738	0.463	1	0
+B: all 60 trajectories, late-window features	L:high10_mean_g1	4.5020335	4.5035437	0.02129	-0.070	0.944	1	0
+B: all 60 trajectories, late-window features	L:high10_mean_g2	4.4808218	4.4977238	0.03467	-0.484	0.631	1	0
+B: all 60 trajectories, late-window features	L:high11_even_g0	0.49799623	0.50048519	0.00369	-0.669	0.506	1	0
+B: all 60 trajectories, late-window features	L:high11_even_g1	0.49885788	0.49918262	0.003902	-0.083	0.934	1	0
+B: all 60 trajectories, late-window features	L:high11_even_g2	0.50295388	0.49972034	0.00561	0.572	0.57	1	0
+B: all 60 trajectories, late-window features	L:high11_mean_g0	4.4693641	4.4984433	0.01976	-1.460	0.15	1	0
+B: all 60 trajectories, late-window features	L:high11_mean_g1	4.5289988	4.5007092	0.01819	1.543	0.128	1	0
+B: all 60 trajectories, late-window features	L:high11_mean_g2	4.5146812	4.4961167	0.03075	0.599	0.552	1	0
+B: all 60 trajectories, late-window features	L:high12_even_g0	0.49978272	0.49999326	0.004023	-0.052	0.959	1	0
+B: all 60 trajectories, late-window features	L:high12_even_g1	0.5018664	0.50006696	0.00387	0.461	0.646	1	0
+B: all 60 trajectories, late-window features	L:high12_even_g2	0.49925051	0.50138721	0.004928	-0.430	0.669	1	0
+B: all 60 trajectories, late-window features	L:high12_mean_g0	4.5274492	4.501099	0.01908	1.370	0.176	1	0
+B: all 60 trajectories, late-window features	L:high12_mean_g1	4.5069363	4.4938346	0.02133	0.609	0.545	1	0
+B: all 60 trajectories, late-window features	L:high12_mean_g2	4.4981042	4.4946475	0.03086	0.111	0.912	1	0
+B: all 60 trajectories, late-window features	L:high13_even_g0	0.50089325	0.50097798	0.003499	-0.024	0.981	1	0
+B: all 60 trajectories, late-window features	L:high13_even_g1	0.49941501	0.50028797	0.004205	-0.206	0.838	1	0
+B: all 60 trajectories, late-window features	L:high13_even_g2	0.49642889	0.50067607	0.004642	-0.907	0.368	1	0
+B: all 60 trajectories, late-window features	L:high13_mean_g0	4.5017141	4.4979788	0.01866	0.198	0.843	1	0
+B: all 60 trajectories, late-window features	L:high13_mean_g1	4.5006964	4.4995399	0.02293	0.050	0.96	1	0
+B: all 60 trajectories, late-window features	L:high13_mean_g2	4.5182083	4.5016319	0.03062	0.537	0.593	1	0
+B: all 60 trajectories, late-window features	L:high14_even_g0	0.49707885	0.50067436	0.004121	-0.865	0.39	1	0
+B: all 60 trajectories, late-window features	L:high14_even_g1	0.49635077	0.50067407	0.00332	-1.291	0.202	nan	0
+B: all 60 trajectories, late-window features	L:high14_even_g2	0.49299004	0.50060923	0.005305	-1.424	0.16	1	0
+B: all 60 trajectories, late-window features	L:high14_mean_g0	4.502052	4.4974506	0.02067	0.221	0.826	1	0
+B: all 60 trajectories, late-window features	L:high14_mean_g1	4.4911694	4.5011185	0.0152	-0.649	0.519	1	0
+B: all 60 trajectories, late-window features	L:high14_mean_g2	4.4526938	4.5032939	0.02569	-1.953	0.0555	1	0
+B: all 60 trajectories, late-window features	L:high15_even_g0	0.5013278	0.49985005	0.003466	0.423	0.674	nan	0
+B: all 60 trajectories, late-window features	L:high15_even_g1	0.50153212	0.49946619	0.003583	0.572	0.57	1	0
+B: all 60 trajectories, late-window features	L:high15_even_g2	0.5079799	0.50030109	0.004945	1.540	0.129	1	0
+B: all 60 trajectories, late-window features	L:high15_mean_g0	4.4785863	4.4984729	0.02187	-0.902	0.371	1	0
+B: all 60 trajectories, late-window features	L:high15_mean_g1	4.5235389	4.5001032	0.02253	1.032	0.306	1	0
+B: all 60 trajectories, late-window features	L:high15_mean_g2	4.5190019	4.4971883	0.03374	0.641	0.524	1	0
+B: all 60 trajectories, late-window features	L:lev00_MI_g1	2.257143	2.2554193	0.006417	0.266	0.791	1	0
+B: all 60 trajectories, late-window features	L:lev00_MI_g2	2.0816659	2.0826667	0.003618	-0.274	0.785	1	0
+B: all 60 trajectories, late-window features	L:lev01_MI_g0	0.36147321	0.37462401	0.009705	-1.344	0.184	1	0
+B: all 60 trajectories, late-window features	L:lev01_MI_g1	2.2987597	2.3000213	0.003158	-0.396	0.693	1	0
+B: all 60 trajectories, late-window features	L:lev01_MI_g2	2.3020187	2.2980878	0.00221	1.764	0.0828	1	0
+B: all 60 trajectories, late-window features	L:lev02_MI_g0	0.04118096	0.042539315	0.002838	-0.475	0.637	1	0
+B: all 60 trajectories, late-window features	L:lev02_MI_g1	1.8549532	1.8475552	0.004397	1.669	0.1	1	0
+B: all 60 trajectories, late-window features	L:lev02_MI_g2	1.8232378	1.8238644	0.004656	-0.133	0.894	1	0
+B: all 60 trajectories, late-window features	L:lev03_MI_g0	0.012233443	0.012995611	0.001167	-0.648	0.52	1	0
+B: all 60 trajectories, late-window features	L:lev03_MI_g1	1.8331848	1.8333661	0.003599	-0.050	0.96	1	0
+B: all 60 trajectories, late-window features	L:lev03_MI_g2	1.825149	1.8286668	0.004315	-0.809	0.422	1	0
+B: all 60 trajectories, late-window features	L:lev04_MI_g0	0.0063894821	0.0059081088	0.0008275	0.577	0.566	1	0
+B: all 60 trajectories, late-window features	L:lev04_MI_g1	1.8345446	1.832452	0.003908	0.531	0.597	1	0
+B: all 60 trajectories, late-window features	L:lev04_MI_g2	1.8211639	1.8256885	0.004413	-1.017	0.313	1	0
+B: all 60 trajectories, late-window features	L:lev05_MI_g0	0.0055979014	0.0052012885	0.0007781	0.506	0.615	1	0
+B: all 60 trajectories, late-window features	L:lev05_MI_g1	1.8363919	1.8369106	0.004173	-0.123	0.902	1	0
+B: all 60 trajectories, late-window features	L:lev05_MI_g2	1.8266856	1.8274766	0.00474	-0.166	0.869	1	0
+B: all 60 trajectories, late-window features	L:lev06_MI_g0	0.0043843463	0.0051918532	0.0008305	-0.964	0.339	1	0
+B: all 60 trajectories, late-window features	L:lev06_MI_g1	1.8410966	1.835721	0.004297	1.241	0.22	1	0
+B: all 60 trajectories, late-window features	L:lev06_MI_g2	1.8262712	1.8277975	0.005103	-0.297	0.768	1	0
+B: all 60 trajectories, late-window features	L:lev07_MI_g0	0.0043873672	0.005074695	0.0008414	-0.810	0.421	1	0
+B: all 60 trajectories, late-window features	L:lev07_MI_g1	1.831755	1.8361068	0.004023	-1.073	0.288	1	0
+B: all 60 trajectories, late-window features	L:lev07_MI_g2	1.8247488	1.8263984	0.00483	-0.339	0.736	1	0
+B: all 60 trajectories, late-window features	L:lev08_MI_g0	0.0044479079	0.0052160504	0.0007473	-1.019	0.312	1	0
+B: all 60 trajectories, late-window features	L:lev08_MI_g1	1.8314592	1.8364509	0.00412	-1.202	0.234	1	0
+B: all 60 trajectories, late-window features	L:lev08_MI_g2	1.8230673	1.8273288	0.00486	-0.870	0.388	1	0
+B: all 60 trajectories, late-window features	L:lev09_MI_g0	0.0050014085	0.0053758409	0.0007669	-0.484	0.63	1	0
+B: all 60 trajectories, late-window features	L:lev09_MI_g1	1.827955	1.8356108	0.004318	-1.759	0.0838	1	0
+B: all 60 trajectories, late-window features	L:lev09_MI_g2	1.8214777	1.8264911	0.004466	-1.113	0.27	1	0
+B: all 60 trajectories, late-window features	L:lev10_MI_g0	0.0046984586	0.0052432025	0.0006931	-0.780	0.439	1	0
+B: all 60 trajectories, late-window features	L:lev10_MI_g1	1.832039	1.8353235	0.003991	-0.816	0.418	1	0
+B: all 60 trajectories, late-window features	L:lev10_MI_g2	1.828532	1.8256615	0.00491	0.580	0.564	1	0
+B: all 60 trajectories, late-window features	L:lev11_MI_g0	0.0054715146	0.0051646629	0.0007101	0.429	0.67	1	0
+B: all 60 trajectories, late-window features	L:lev11_MI_g1	1.8313893	1.8360845	0.004079	-1.142	0.258	1	0
+B: all 60 trajectories, late-window features	L:lev11_MI_g2	1.8172839	1.8269533	0.004864	-1.972	0.0534	1	0
+B: all 60 trajectories, late-window features	L:lev12_MI_g0	0.0046266153	0.0052258717	0.0008071	-0.736	0.464	1	0
+B: all 60 trajectories, late-window features	L:lev12_MI_g1	1.8341565	1.8349738	0.004322	-0.188	0.852	1	0
+B: all 60 trajectories, late-window features	L:lev12_MI_g2	1.8301191	1.8267461	0.003648	0.917	0.363	1	0
+B: all 60 trajectories, late-window features	L:lev13_MI_g0	0.0043205968	0.0053088979	0.0008984	-1.091	0.28	1	0
+B: all 60 trajectories, late-window features	L:lev13_MI_g1	1.8345551	1.8359872	0.004629	-0.307	0.76	1	0
+B: all 60 trajectories, late-window features	L:lev13_MI_g2	1.8167315	1.8266985	0.004881	-2.025	0.0474	1	0
+B: all 60 trajectories, late-window features	L:lev14_MI_g0	0.0040006805	0.0051610834	0.0007922	-1.453	0.152	1	0
+B: all 60 trajectories, late-window features	L:lev14_MI_g1	1.8294952	1.8353855	0.004446	-1.314	0.194	1	0
+B: all 60 trajectories, late-window features	L:lev14_MI_g2	1.8246261	1.8262737	0.004893	-0.334	0.74	1	0
+B: all 60 trajectories, late-window features	L:lev15_MI_g0	0.0051021101	0.0051970906	0.0007224	-0.130	0.897	1	0
+B: all 60 trajectories, late-window features	L:lev15_MI_g1	1.8361067	1.8355538	0.004514	0.121	0.904	1	0
+B: all 60 trajectories, late-window features	L:lev15_MI_g2	1.8273053	1.8274428	0.005064	-0.027	0.979	1	0
+B: all 60 trajectories, late-window features	L:low00_even_g0	0.40736807	0.40600137	0.00502	0.270	0.788	1	0
+B: all 60 trajectories, late-window features	L:low00_even_g1	0.59240069	0.59367421	0.005934	-0.213	0.832	1	0
+B: all 60 trajectories, late-window features	L:low00_even_g2	0.72171766	0.72060637	0.003345	0.329	0.743	1	0
+B: all 60 trajectories, late-window features	L:low00_mean_g0	4.8592535	4.8543492	0.02477	0.196	0.845	1	0
+B: all 60 trajectories, late-window features	L:low00_mean_g1	5.284417	5.2984167	0.04136	-0.336	0.738	1	0
+B: all 60 trajectories, late-window features	L:low00_mean_g2	5.3624901	5.3568753	0.03854	0.144	0.886	1	0
+B: all 60 trajectories, late-window features	L:low01_even_g0	0.53783014	0.53652732	0.002259	0.572	0.57	1	0
+B: all 60 trajectories, late-window features	L:low01_even_g1	0.55635411	0.5602505	0.003496	-1.105	0.273	1	0
+B: all 60 trajectories, late-window features	L:low01_even_g2	0.53469712	0.53576493	0.0048	-0.221	0.826	1	0
+B: all 60 trajectories, late-window features	L:low01_mean_g0	4.4419873	4.4708264	0.01889	-1.514	0.135	1	0
+B: all 60 trajectories, late-window features	L:low01_mean_g1	4.4424202	4.4386679	0.01378	0.270	0.788	1	0
+B: all 60 trajectories, late-window features	L:low01_mean_g2	4.6344238	4.6382636	0.03016	-0.126	0.9	1	0
+B: all 60 trajectories, late-window features	L:low02_even_g0	0.4725991	0.47147956	0.003338	0.333	0.741	1	0
+B: all 60 trajectories, late-window features	L:low02_even_g1	0.51674188	0.51388569	0.00365	0.776	0.441	1	0
+B: all 60 trajectories, late-window features	L:low02_even_g2	0.49087382	0.49401741	0.004262	-0.731	0.467	1	0
+B: all 60 trajectories, late-window features	L:low02_mean_g0	4.5417894	4.5309646	0.01889	0.568	0.572	1	0
+B: all 60 trajectories, late-window features	L:low02_mean_g1	4.664661	4.6464697	0.01932	0.934	0.354	1	0
+B: all 60 trajectories, late-window features	L:low02_mean_g2	4.4966052	4.4448258	0.02756	1.864	0.0674	1	0
+B: all 60 trajectories, late-window features	L:low03_even_g0	0.50200377	0.49951687	0.003087	0.799	0.427	1	0
+B: all 60 trajectories, late-window features	L:low03_even_g1	0.49724219	0.50024111	0.003978	-0.748	0.458	1	0
+B: all 60 trajectories, late-window features	L:low03_even_g2	0.49642889	0.49923933	0.004206	-0.663	0.51	1	0
+B: all 60 trajectories, late-window features	L:low03_mean_g0	4.5571918	4.5312297	0.0215	1.198	0.236	1	0
+B: all 60 trajectories, late-window features	L:low03_mean_g1	4.5879993	4.5356162	0.02701	1.923	0.0592	1	0
+B: all 60 trajectories, late-window features	L:low03_mean_g2	4.5383123	4.5159284	0.03176	0.699	0.487	1	0
+B: all 60 trajectories, late-window features	L:low04_even_g0	0.49674086	0.50171493	0.00319	-1.546	0.127	1	0
+B: all 60 trajectories, late-window features	L:low04_even_g1	0.50387208	0.49952419	0.003859	1.118	0.268	1	0
+B: all 60 trajectories, late-window features	L:low04_even_g2	0.5050701	0.50074323	0.004837	0.887	0.379	1	0
+B: all 60 trajectories, late-window features	L:low04_mean_g0	4.5243108	4.4863413	0.01877	2.006	0.0494	1	0
+B: all 60 trajectories, late-window features	L:low04_mean_g1	4.5016993	4.5037621	0.02126	-0.096	0.924	1	0
+B: all 60 trajectories, late-window features	L:low04_mean_g2	4.5134468	4.5159785	0.0294	-0.085	0.932	1	0
+B: all 60 trajectories, late-window features	L:low05_even_g0	0.49717541	0.49992362	0.003261	-0.836	0.407	1	0
+B: all 60 trajectories, late-window features	L:low05_even_g1	0.49997214	0.50165725	0.003864	-0.433	0.667	1	0
+B: all 60 trajectories, late-window features	L:low05_even_g2	0.49325456	0.49884861	0.00488	-1.137	0.26	1	0
+B: all 60 trajectories, late-window features	L:low05_mean_g0	4.5046594	4.5016465	0.01689	0.177	0.86	1	0
+B: all 60 trajectories, late-window features	L:low05_mean_g1	4.5028135	4.5018863	0.02431	0.038	0.97	1	0
+B: all 60 trajectories, late-window features	L:low05_mean_g2	4.4554272	4.4869953	0.03055	-1.025	0.31	1	0
+B: all 60 trajectories, late-window features	L:low06_even_g0	0.50436966	0.50068942	0.003584	1.019	0.313	1	0
+B: all 60 trajectories, late-window features	L:low06_even_g1	0.49752075	0.49956327	0.003426	-0.591	0.557	1	0
+B: all 60 trajectories, late-window features	L:low06_even_g2	0.50066132	0.50095506	0.005238	-0.056	0.956	1	0
+B: all 60 trajectories, late-window features	L:low06_mean_g0	4.4818213	4.4990395	0.01898	-0.900	0.372	1	0
+B: all 60 trajectories, late-window features	L:low06_mean_g1	4.5315616	4.5018462	0.02408	1.224	0.226	1	0
+B: all 60 trajectories, late-window features	L:low06_mean_g2	4.4795873	4.5002135	0.02848	-0.718	0.475	1	0
+B: all 60 trajectories, late-window features	L:low07_even_g0	0.4945681	0.49983433	0.003511	-1.488	0.142	1	0
+B: all 60 trajectories, late-window features	L:low07_even_g1	0.49874645	0.5007416	0.00324	-0.611	0.544	1	0
+B: all 60 trajectories, late-window features	L:low07_even_g2	0.50630456	0.50114132	0.005089	1.006	0.318	1	0
+B: all 60 trajectories, late-window features	L:low07_mean_g0	4.4999276	4.5047069	0.02118	-0.224	0.824	1	0
+B: all 60 trajectories, late-window features	L:low07_mean_g1	4.4634799	4.4980204	0.02183	-1.569	0.122	1	0
+B: all 60 trajectories, late-window features	L:low07_mean_g2	4.5081562	4.5011953	0.03476	0.199	0.843	1	0
+B: all 60 trajectories, late-window features	L:low08_even_g0	0.50456279	0.49993731	0.00389	1.179	0.243	1	0
+B: all 60 trajectories, late-window features	L:low08_even_g1	0.50961056	0.50029797	0.004056	2.277	0.0264	1	0
+B: all 60 trajectories, late-window features	L:low08_even_g2	0.4985451	0.50056557	0.004423	-0.453	0.652	1	0
+B: all 60 trajectories, late-window features	L:low08_mean_g0	4.5093429	4.4999491	0.01756	0.531	0.598	1	0
+B: all 60 trajectories, late-window features	L:low08_mean_g1	4.5377458	4.4972442	0.02471	1.625	0.109	1	0
+B: all 60 trajectories, late-window features	L:low08_mean_g2	4.5887488	4.502985	0.02982	2.852	0.00598	1	0
+B: all 60 trajectories, late-window features	L:low09_even_g0	0.50364541	0.500018	0.003638	0.989	0.327	1	0
+B: all 60 trajectories, late-window features	L:low09_even_g1	0.49947072	0.49939264	0.003455	0.022	0.982	1	0
+B: all 60 trajectories, late-window features	L:low09_even_g2	0.49960321	0.50025339	0.005223	-0.123	0.902	1	0
+B: all 60 trajectories, late-window features	L:low09_mean_g0	4.5089083	4.4994859	0.01981	0.472	0.639	1	0
+B: all 60 trajectories, late-window features	L:low09_mean_g1	4.5010864	4.4987879	0.02074	0.110	0.913	1	0
+B: all 60 trajectories, late-window features	L:low09_mean_g2	4.4961644	4.4985094	0.02344	-0.099	0.921	1	0
+B: all 60 trajectories, late-window features	L:low10_even_g0	0.50079668	0.50025307	0.00355	0.152	0.88	1	0
+B: all 60 trajectories, late-window features	L:low10_even_g1	0.49974929	0.49993104	0.003602	-0.050	0.96	1	0
+B: all 60 trajectories, late-window features	L:low10_even_g2	0.50207213	0.49943803	0.004424	0.590	0.557	1	0
+B: all 60 trajectories, late-window features	L:low10_mean_g0	4.4846217	4.4996674	0.01834	-0.814	0.419	1	0
+B: all 60 trajectories, late-window features	L:low10_mean_g1	4.4728397	4.5008039	0.01998	-1.388	0.17	1	0
+B: all 60 trajectories, late-window features	L:low10_mean_g2	4.5238515	4.4991092	0.03614	0.679	0.5	1	0
+B: all 60 trajectories, late-window features	L:low11_even_g0	0.49548549	0.50015448	0.00326	-1.421	0.161	1	0
+B: all 60 trajectories, late-window features	L:low11_even_g1	0.49116942	0.50070757	0.003557	-2.659	0.0101	1	0
+B: all 60 trajectories, late-window features	L:low11_even_g2	0.50374746	0.49955678	0.004778	0.870	0.388	1	0
+B: all 60 trajectories, late-window features	L:low11_mean_g0	4.5490319	4.5034931	0.02103	2.148	0.0358	1	0
+B: all 60 trajectories, late-window features	L:low11_mean_g1	4.5023678	4.5003346	0.02173	0.093	0.926	1	0
+B: all 60 trajectories, late-window features	L:low11_mean_g2	4.5320518	4.5015073	0.03293	0.920	0.361	1	0
+B: all 60 trajectories, late-window features	L:low12_even_g0	0.49891362	0.49961061	0.00335	-0.206	0.837	1	0
+B: all 60 trajectories, late-window features	L:low12_even_g1	0.49284083	0.49980001	0.003758	-1.836	0.0713	1	0
+B: all 60 trajectories, late-window features	L:low12_even_g2	0.49272551	0.49986653	0.004795	-1.477	0.145	1	0
+B: all 60 trajectories, late-window features	L:low12_mean_g0	4.5104534	4.5013486	0.01843	0.490	0.626	1	0
+B: all 60 trajectories, late-window features	L:low12_mean_g1	4.5320074	4.4923206	0.0216	1.822	0.0735	1	0
+B: all 60 trajectories, late-window features	L:low12_mean_g2	4.528613	4.5018943	0.03178	0.834	0.408	1	0
+B: all 60 trajectories, late-window features	L:low13_even_g0	0.50147265	0.50002911	0.003534	0.405	0.687	1	0
+B: all 60 trajectories, late-window features	L:low13_even_g1	0.50075213	0.49993126	0.004066	0.200	0.842	1	0
+B: all 60 trajectories, late-window features	L:low13_even_g2	0.49986774	0.49980597	0.004787	0.013	0.99	1	0
+B: all 60 trajectories, late-window features	L:low13_mean_g0	4.4956303	4.4993004	0.01987	-0.183	0.855	1	0
+B: all 60 trajectories, late-window features	L:low13_mean_g1	4.5010307	4.4979476	0.02538	0.120	0.905	1	0
+B: all 60 trajectories, late-window features	L:low13_mean_g2	4.5246451	4.5035295	0.02805	0.747	0.458	1	0
+B: all 60 trajectories, late-window features	L:low14_even_g0	0.50403167	0.49953326	0.00332	1.344	0.184	1	0
+B: all 60 trajectories, late-window features	L:low14_even_g1	0.49807789	0.49974469	0.003328	-0.497	0.621	1	0
+B: all 60 trajectories, late-window features	L:low14_even_g2	0.49986774	0.5002447	0.005137	-0.073	0.942	1	0
+B: all 60 trajectories, late-window features	L:low14_mean_g0	4.4662257	4.499388	0.01951	-1.686	0.0971	1	0
+B: all 60 trajectories, late-window features	L:low14_mean_g1	4.4847624	4.503084	0.0198	-0.918	0.363	1	0
+B: all 60 trajectories, late-window features	L:low14_mean_g2	4.4502248	4.5013645	0.03017	-1.681	0.0981	1	0
+B: all 60 trajectories, late-window features	L:low15_even_g0	0.49659601	0.5000527	0.003482	-0.985	0.329	1	0
+B: all 60 trajectories, late-window features	L:low15_even_g1	0.5010307	0.50032785	0.003863	0.180	0.857	1	0
+B: all 60 trajectories, late-window features	L:low15_even_g2	0.51141875	0.49996377	0.005176	2.195	0.0321	1	0
+B: all 60 trajectories, late-window features	L:low15_mean_g0	4.5402926	4.5032554	0.02246	1.635	0.107	1	0
+B: all 60 trajectories, late-window features	L:low15_mean_g1	4.5296117	4.4989955	0.02268	1.339	0.186	1	0
+B: all 60 trajectories, late-window features	L:low15_mean_g2	4.5076272	4.4990295	0.03004	0.284	0.777	1	0
+B: all 60 trajectories, late-window features	L:mid_ge5	0.49950042	0.5003853	0.002888	-0.304	0.762	1	0
+B: all 60 trajectories, late-window features	L:mlev_MI_g0	0.011034297	0.011518528	0.001598	-0.301	0.765	1	0
+B: all 60 trajectories, late-window features	L:mlev_MI_g1	1.8464704	1.8419707	0.0081	0.551	0.584	1	0
+B: all 60 trajectories, late-window features	L:mlev_MI_g2	1.8305603	1.8267892	0.007524	0.497	0.621	1	0
+B: all 60 trajectories, late-window features	L:ov_acf1	-0.47938522	-0.48552306	0.009007	0.676	0.502	1	0
+B: all 60 trajectories, late-window features	L:ov_acf10	0.033328842	0.035394134	0.006455	-0.317	0.752	1	0
+B: all 60 trajectories, late-window features	L:ov_acf11_100_ss	1798.5671	1599.0926	283.6	0.698	0.488	1	0
+B: all 60 trajectories, late-window features	L:ov_acf2	0.27640902	0.28136924	0.009044	-0.544	0.589	1	0
+B: all 60 trajectories, late-window features	L:ov_acf3	-0.38407554	-0.38445145	0.004257	0.088	0.931	1	0
+B: all 60 trajectories, late-window features	L:ov_acf4	0.17996698	0.18986247	0.005984	-1.640	0.106	1	0
+B: all 60 trajectories, late-window features	L:ov_acf5	-0.070770938	-0.071665334	0.006166	0.144	0.886	1	0
+B: all 60 trajectories, late-window features	L:ov_acf6	0.048118569	0.046236708	0.006191	0.301	0.764	1	0
+B: all 60 trajectories, late-window features	L:ov_acf7	-0.0030876205	-0.0061063824	0.00683	0.438	0.663	1	0
+B: all 60 trajectories, late-window features	L:ov_acf8	0.015810635	0.016190742	0.006657	-0.057	0.955	1	0
+B: all 60 trajectories, late-window features	L:ov_acf9	0.032037429	0.030210766	0.00726	0.250	0.804	1	0
+B: all 60 trajectories, late-window features	L:ov_freq	0.41421172	0.41388772	0.001115	0.288	0.774	1	0
+B: all 60 trajectories, late-window features	L:ov_h0	0.97865916	0.97849321	0.0005582	0.295	0.769	1	0
+B: all 60 trajectories, late-window features	L:ov_h1	0.7988342	0.7934584	0.006989	0.763	0.449	1	0
+B: all 60 trajectories, late-window features	L:ov_h10	0.39948063	0.39923164	0.001885	0.131	0.896	1	0
+B: all 60 trajectories, late-window features	L:ov_h11	0.38494753	0.38441562	0.002056	0.257	0.798	1	0
+B: all 60 trajectories, late-window features	L:ov_h12	0.37846948	0.3774326	0.002041	0.504	0.616	1	0
+B: all 60 trajectories, late-window features	L:ov_h2	0.77606975	0.77082305	0.007424	0.701	0.486	1	0
+B: all 60 trajectories, late-window features	L:ov_h3	0.65571035	0.65284835	0.004451	0.638	0.526	1	0
+B: all 60 trajectories, late-window features	L:ov_h4	0.59424096	0.59404139	0.004133	0.048	0.962	1	0
+B: all 60 trajectories, late-window features	L:ov_h5	0.5641545	0.56264486	0.00353	0.424	0.673	1	0
+B: all 60 trajectories, late-window features	L:ov_h6	0.49474244	0.49343013	0.003405	0.382	0.704	1	0
+B: all 60 trajectories, late-window features	L:ov_h7	0.44862243	0.44749131	0.002859	0.392	0.696	1	0
+B: all 60 trajectories, late-window features	L:ov_h8	0.42763711	0.42704157	0.002184	0.270	0.788	1	0
+B: all 60 trajectories, late-window features	L:ov_h9	0.41392863	0.41365211	0.00195	0.141	0.889	1	0
+B: all 60 trajectories, late-window features	L:ov_p1_given_000	0.77878211	0.78568643	0.005831	-1.174	0.245	1	0
+B: all 60 trajectories, late-window features	L:ov_p1_given_001	0.22211323	0.21633611	0.006567	0.872	0.386	1	0
+B: all 60 trajectories, late-window features	L:ov_p1_given_010	0.66300748	0.66348861	0.004385	-0.109	0.914	1	0
+B: all 60 trajectories, late-window features	L:ov_p1_given_011	0.68270402	0.67787374	0.01517	0.316	0.753	1	0
+B: all 60 trajectories, late-window features	L:ov_p1_given_100	0.54119955	0.54038453	0.01059	0.076	0.939	1	0
+B: all 60 trajectories, late-window features	L:ov_p1_given_101	0.0052724077	0.0049932617	0.0006368	0.435	0.665	1	0
+B: all 60 trajectories, late-window features	L:ov_run0_eq1	0.60237339	0.60475228	0.005736	-0.411	0.682	1	0
+B: all 60 trajectories, late-window features	L:ov_run0_eq2	0.2152209	0.2135419	0.002398	0.695	0.49	1	0
+B: all 60 trajectories, late-window features	L:ov_run0_eq3	0.13059223	0.13214947	0.005531	-0.279	0.781	1	0
+B: all 60 trajectories, late-window features	L:ov_run0_eq4	0.051813472	0.049556351	0.002029	1.103	0.274	1	0
+B: all 60 trajectories, late-window features	L:ov_run1_eq1	0.90851348	0.91144744	0.003556	-0.818	0.417	1	0
+B: all 60 trajectories, late-window features	L:ov_run1_eq2	0.029028304	0.028549788	0.00208	0.228	0.82	1	0
+B: all 60 trajectories, late-window features	L:ov_run1_eq3	0.062458213	0.060002776	0.002253	1.081	0.284	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band00	0.20173544	0.21000567	0.006892	-1.190	0.239	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band01	0.13327656	0.13809421	0.003691	-1.294	0.201	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band02	0.12233949	0.12593032	0.004532	-0.786	0.435	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band03	0.1730815	0.17632608	0.00596	-0.540	0.591	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band04	0.30399891	0.29246319	0.01014	1.129	0.264	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band05	0.57029075	0.54444092	0.01893	1.354	0.181	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band06	0.70187229	0.68935942	0.02937	0.423	0.674	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band07	0.81700638	0.75965433	0.0327	1.739	0.0872	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band08	0.80037477	0.77308711	0.02986	0.906	0.368	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band09	0.68293985	0.69598045	0.02928	-0.442	0.66	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band10	0.87901564	0.84886955	0.03538	0.845	0.402	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band11	1.1311141	1.1661395	0.0669	-0.519	0.606	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band12	0.67970292	0.69774942	0.02746	-0.652	0.517	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band13	0.36456599	0.36081347	0.01346	0.277	0.783	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band14	0.49552747	0.49239666	0.01524	0.204	0.839	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band15	0.6310541	0.63454373	0.02061	-0.168	0.867	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band16	0.542656	0.53611711	0.01486	0.437	0.664	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band17	0.38916928	0.37044372	0.0107	1.735	0.0879	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band18	0.50968465	0.49941821	0.01646	0.618	0.539	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band19	0.92274552	0.90839189	0.02828	0.503	0.617	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band20	1.4967311	1.5336105	0.04463	-0.820	0.416	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band21	2.6123709	2.6080109	0.07225	0.060	0.952	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band22	2.5931151	2.5921489	0.07301	0.013	0.99	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band23	3.0068107	3.047862	0.07725	-0.527	0.6	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_band24	4.2393205	4.2986427	0.1209	-0.487	0.628	1	0
+B: all 60 trajectories, late-window features	L:ov_spec_peak	8.8331099	10.481066	1.272	-1.285	0.204	nan	1
+B: all 60 trajectories, late-window features	L:run_ge4_g0	0.0016684664	0.0016511058	1.481e-05	1.163	0.25	1	0
+B: all 60 trajectories, late-window features	L:run_ge4_g1	0.0011585582	0.0011364051	1.651e-05	1.331	0.188	1	0
+B: all 60 trajectories, late-window features	L:run_ge4_g2	0.0017315272	0.0017146993	1.904e-05	0.876	0.384	1	0
+B: all 60 trajectories, late-window features	L:run_mean_g0	1.1254165	1.1249836	0.0003704	1.159	0.251	1	0
+B: all 60 trajectories, late-window features	L:run_mean_g1	1.1121449	1.1122139	0.0001607	-0.426	0.672	1	0
+B: all 60 trajectories, late-window features	L:run_mean_g2	1.1258721	1.1261322	0.0004301	-0.600	0.551	1	0
+B: all 60 trajectories, late-window features	L:s_eq9_g0	0.099035183	0.099048475	0.0001228	-0.107	0.915	1	0
+B: all 60 trajectories, late-window features	L:s_eq9_g1	0.1091629	0.10949611	0.0002152	-1.536	0.13	1	0
+B: all 60 trajectories, late-window features	L:s_eq9_g2	0.10606994	0.10670985	0.0002409	-2.634	0.0108	1	0
+B: all 60 trajectories, late-window features	L:s_ge10_g0	0.45041202	0.45045998	0.0002353	-0.202	0.841	1	0
+B: all 60 trajectories, late-window features	L:s_ge10_g1	0.44524357	0.44522284	0.0002332	0.088	0.93	1	0
+B: all 60 trajectories, late-window features	L:s_ge10_g2	0.44676211	0.44659235	0.0002786	0.604	0.548	nan	0
+B: all 60 trajectories, late-window features	L:s_mean_g0	9.0001599	9.0000011	0.00224	0.070	0.944	1	0
+B: all 60 trajectories, late-window features	L:s_mean_g1	8.9977296	8.9997451	0.002231	-0.896	0.374	1	0
+B: all 60 trajectories, late-window features	L:s_mean_g2	8.9975275	8.9993278	0.003009	-0.593	0.555	nan	0
+B: all 60 trajectories, late-window features	L:ss_MI_g0	0.12884086	0.1297921	0.0005065	-1.863	0.0675	1	0
+B: all 60 trajectories, late-window features	L:ss_MI_g1	0.039115818	0.038515875	0.0003677	1.618	0.111	1	0
+B: all 60 trajectories, late-window features	L:ss_MI_g2	0.023472931	0.025596141	0.001889	-1.114	0.27	1	0
+B: all 60 trajectories, late-window features	L:ss_bigbig_excess_g0	0.060039684	0.060615599	0.0002272	-2.514	0.0147	1	0
+B: all 60 trajectories, late-window features	L:ss_bigbig_excess_g1	0.003650676	0.0037945492	0.0001406	-1.015	0.314	1	0
+B: all 60 trajectories, late-window features	L:ss_bigbig_excess_g2	0.0058015534	0.0058224647	0.0001412	-0.147	0.884	1	0
+B: all 60 trajectories, late-window features	L:ss_corr_g0	0.36788776	0.36915123	0.001161	-1.079	0.285	1	0
+B: all 60 trajectories, late-window features	L:ss_corr_g1	0.016624383	0.01704539	0.0005804	-0.719	0.475	1	0
+B: all 60 trajectories, late-window features	L:ss_corr_g2	0.02729027	0.027456644	0.0006688	-0.247	0.806	1	0
+B: all 60 trajectories, late-window features	L:top_is1	0.46637067	0.46600301	0.001142	0.319	0.751	1	0
+B: all 60 trajectories, late-window features	L:zB_acf1	-0.041715042	-0.034039059	0.004847	-1.571	0.122	1	0
+B: all 60 trajectories, late-window features	L:zB_acf10	-0.0014916408	0.002079173	0.004235	-0.836	0.406	1	0
+B: all 60 trajectories, late-window features	L:zB_acf2	-0.042827798	-0.047086955	0.005252	0.804	0.425	1	0
+B: all 60 trajectories, late-window features	L:zB_acf3	0.0038550392	0.0014181093	0.004118	0.587	0.56	1	0
+B: all 60 trajectories, late-window features	L:zB_acf5	-0.001356859	0.0013169757	0.004469	-0.593	0.555	1	0
+B: all 60 trajectories, late-window features	L:zB_max	5.4406205	5.1762783	0.4266	0.615	0.541	nan	1
+B: all 60 trajectories, late-window features	L:zB_min	-4.8826162	-5.0503034	0.3502	0.475	0.637	nan	1
+B: all 60 trajectories, late-window features	L:zB_var	1.3310136	1.3396179	0.008859	-0.963	0.339	1	0
+B: all 60 trajectories, late-window features	L:zN9_acf1	0.32126042	0.32416298	0.004735	-0.608	0.546	1	0
+B: all 60 trajectories, late-window features	L:zN9_var	2.0969322	2.1190188	0.03156	-0.694	0.49	1	0
+B: all 60 trajectories, late-window features	S100000:p010_H0	3.3213854	3.3214553	0.0002544	-0.272	0.786	1	0
+B: all 60 trajectories, late-window features	S100000:p010_H1	3.3177856	3.3188728	0.000827	-1.304	0.197	1	0
+B: all 60 trajectories, late-window features	S100000:p010_H2	3.3041077	3.303128	0.0009149	1.062	0.293	1	0
+B: all 60 trajectories, late-window features	S100000:p010_He	1.493195	1.4973084	0.004857	-0.840	0.404	1	0
+B: all 60 trajectories, late-window features	S100000:p010_He_given_eprev	1.4453515	1.4560305	0.006065	-1.746	0.086	1	0
+B: all 60 trajectories, late-window features	S100000:p010_He_given_lo	1.4782135	1.4861208	0.004899	-1.601	0.115	1	0
+B: all 60 trajectories, late-window features	S100000:p010_Hlev	1.4782135	1.4861208	0.004899	-1.601	0.115	1	0
+B: all 60 trajectories, late-window features	S100000:p010_Hlev_shift_m1	3.3166824	3.3173545	0.001005	-0.664	0.51	1	0
+B: all 60 trajectories, late-window features	S100000:p010_Hlev_shift_p1	3.313375	3.3153784	0.001161	-1.711	0.0924	1	0
+B: all 60 trajectories, late-window features	S100000:p010_bz_bits_per_digit	3.4655613	3.4617937	0.005697	0.656	0.514	1	0
+B: all 60 trajectories, late-window features	S100000:p010_bz_inter_ratio	0.74460612	0.74623895	0.002294	-0.706	0.483	1	0
+B: all 60 trajectories, late-window features	S100000:p010_bz_ratio	1.0035172	1.0003951	0.002145	1.443	0.154	1	0
+B: all 60 trajectories, late-window features	S100000:p010_e_corr_lag1	0.2334254	0.21981695	0.009373	1.440	0.155	1	0
+B: all 60 trajectories, late-window features	S100000:p010_e_corr_lag2	-0.3966204	-0.40036391	0.005867	0.633	0.529	1	0
+B: all 60 trajectories, late-window features	S100000:p010_e_corr_lag3	-0.22730495	-0.20511501	0.01155	-1.906	0.0615	1	0
+B: all 60 trajectories, late-window features	S100000:p010_e_pair_var	1.2169661	1.2134643	0.01577	0.220	0.826	1	0
+B: all 60 trajectories, late-window features	S100000:p010_e_pp_lag2_ratio	0.20776155	0.20676268	0.0112	0.088	0.93	1	0
+B: all 60 trajectories, late-window features	S100000:p010_e_sum_end	0.10413905	-0.0071832561	0.2518	0.439	0.663	1	0
+B: all 60 trajectories, late-window features	S100000:p010_e_sum_range	0.38878578	0.42563468	0.1199	-0.305	0.762	1	0
+B: all 60 trajectories, late-window features	S100000:p010_maxrun	5	5.3666667	0.6369	-0.571	0.57	nan	1
+B: all 60 trajectories, late-window features	S100000:p010_xz_inter_ratio	0.77137832	0.77537731	0.003823	-1.037	0.304	1	0
+B: all 60 trajectories, late-window features	S100000:p010_xz_ratio	0.99912165	1.0000704	0.001937	-0.486	0.629	nan	0
+B: all 60 trajectories, late-window features	S100000:p100_H0	3.321375	3.321088	0.0003298	0.863	0.391	1	0
+B: all 60 trajectories, late-window features	S100000:p100_H1	3.2987619	3.3022454	0.001762	-1.961	0.0546	1	0
+B: all 60 trajectories, late-window features	S100000:p100_H2	3.3026201	3.3025309	0.001171	0.076	0.94	1	0
+B: all 60 trajectories, late-window features	S100000:p100_He	1.503305	1.4994366	0.003859	0.994	0.324	1	0
+B: all 60 trajectories, late-window features	S100000:p100_He_given_eprev	1.4939659	1.4896587	0.004085	1.046	0.3	1	0
+B: all 60 trajectories, late-window features	S100000:p100_He_given_lo	1.4952185	1.49146	0.003867	0.964	0.339	1	0
+B: all 60 trajectories, late-window features	S100000:p100_Hlev	1.4952185	1.49146	0.003867	0.964	0.339	1	0
+B: all 60 trajectories, late-window features	S100000:p100_Hlev_shift_m1	3.3051588	3.3067571	0.001913	-0.829	0.411	1	0
+B: all 60 trajectories, late-window features	S100000:p100_Hlev_shift_p1	3.3114236	3.3133855	0.0009408	-2.068	0.043	1	0
+B: all 60 trajectories, late-window features	S100000:p100_bz_bits_per_digit	3.4720656	3.4674062	0.004795	0.964	0.339	1	0
+B: all 60 trajectories, late-window features	S100000:p100_bz_inter_ratio	0.77488138	0.78313846	0.003069	-2.669	0.00982	nan	0
+B: all 60 trajectories, late-window features	S100000:p100_bz_ratio	1.0037906	1.0018696	0.002093	0.910	0.366	1	0
+B: all 60 trajectories, late-window features	S100000:p100_e_corr_lag1	0.11289881	0.11497833	0.007996	-0.258	0.797	1	0
+B: all 60 trajectories, late-window features	S100000:p100_e_corr_lag2	-0.42107909	-0.42246365	0.005833	0.235	0.815	1	0
+B: all 60 trajectories, late-window features	S100000:p100_e_corr_lag3	-0.085843657	-0.093605705	0.00983	0.783	0.437	1	0
+B: all 60 trajectories, late-window features	S100000:p100_e_pair_var	1.1201958	1.1138263	0.01195	0.529	0.599	1	0
+B: all 60 trajectories, late-window features	S100000:p100_e_pp_lag2_ratio	0.14788422	0.15782474	0.0108	-0.913	0.365	1	0
+B: all 60 trajectories, late-window features	S100000:p100_e_sum_end	-0.43046215	-0.018914861	0.2808	-1.453	0.151	1	0
+B: all 60 trajectories, late-window features	S100000:p100_e_sum_range	0.49989153	0.44851862	0.137	0.372	0.711	1	0
+B: all 60 trajectories, late-window features	S100000:p100_maxrun	5	5.8333333	0.6152	-1.343	0.184	nan	1
+B: all 60 trajectories, late-window features	S100000:p100_xz_inter_ratio	0.79486053	0.80594529	0.006044	-1.819	0.074	1	0
+B: all 60 trajectories, late-window features	S100000:p100_xz_ratio	1.0006596	1.0006636	0.003993	-0.001	0.999	nan	0
+B: all 60 trajectories, late-window features	S100000:p101_H0	3.3209271	3.3211269	0.0003494	-0.567	0.573	1	0
+B: all 60 trajectories, late-window features	S100000:p101_H1	3.3023312	3.3026061	0.001629	-0.167	0.868	1	0
+B: all 60 trajectories, late-window features	S100000:p101_H2	3.3007462	3.3023733	0.0009981	-1.617	0.111	1	0
+B: all 60 trajectories, late-window features	S100000:p101_He	3.3195184	3.3191516	0.0007348	0.495	0.622	1	0
+B: all 60 trajectories, late-window features	S100000:p101_He_given_eprev	3.3145003	3.3161269	0.0009339	-1.727	0.0893	1	0
+B: all 60 trajectories, late-window features	S100000:p101_He_given_lo	3.3126034	3.313279	0.001124	-0.596	0.553	1	0
+B: all 60 trajectories, late-window features	S100000:p101_Hlev	3.3126034	3.313279	0.001124	-0.596	0.553	1	0
+B: all 60 trajectories, late-window features	S100000:p101_Hlev_shift_m1	1.4931114	1.4915422	0.004339	0.359	0.721	1	0
+B: all 60 trajectories, late-window features	S100000:p101_Hlev_shift_p1	3.3181402	3.3178747	0.0005245	0.502	0.618	1	0
+B: all 60 trajectories, late-window features	S100000:p101_bz_bits_per_digit	3.4650222	3.4675752	0.004473	-0.566	0.573	1	0
+B: all 60 trajectories, late-window features	S100000:p101_bz_inter_ratio	0.93062747	0.93067147	0.001923	-0.023	0.982	1	0
+B: all 60 trajectories, late-window features	S100000:p101_bz_ratio	1.0012808	1.0020921	0.002058	-0.391	0.697	1	0
+B: all 60 trajectories, late-window features	S100000:p101_e_corr_lag1	0.12462907	0.11555413	0.006397	1.407	0.165	1	0
+B: all 60 trajectories, late-window features	S100000:p101_e_corr_lag2	-0.42273311	-0.42276897	0.006081	0.006	0.995	1	0
+B: all 60 trajectories, late-window features	S100000:p101_e_corr_lag3	-0.10333493	-0.09570792	0.009614	-0.787	0.435	1	0
+B: all 60 trajectories, late-window features	S100000:p101_e_pair_var	1.1225507	1.1143541	0.01035	0.786	0.435	1	0
+B: all 60 trajectories, late-window features	S100000:p101_e_pp_lag2_ratio	0.15345282	0.15431633	0.01157	-0.074	0.941	1	0
+B: all 60 trajectories, late-window features	S100000:p101_e_sum_end	-0.41647591	-0.0063971659	0.2462	-1.652	0.104	1	0
+B: all 60 trajectories, late-window features	S100000:p101_e_sum_range	0.48588856	0.41477194	0.1013	0.696	0.489	nan	0
+B: all 60 trajectories, late-window features	S100000:p101_maxrun	6	5.7833333	0.5849	0.367	0.715	nan	1
+B: all 60 trajectories, late-window features	S100000:p101_xz_inter_ratio	0.94950604	0.95140342	0.006019	-0.313	0.756	1	0
+B: all 60 trajectories, late-window features	S100000:p101_xz_ratio	0.99758983	1.0002659	0.002902	-0.915	0.364	nan	0

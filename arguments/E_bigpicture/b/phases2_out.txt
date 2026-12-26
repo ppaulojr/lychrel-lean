@@ -1,0 +1,5 @@
+trials 300: palindrome 33, with transfer phase 26, #phases histogram {0: 145, 1: 128, 2: 24, 3: 3}
+richest: 3 phases (2 transfer), palindrome None; start: 1001111111111111111111111111111111111111111111111111111010010100000000000000000000000000000
+   ends at step 36 after 4 laps: 6 long runs, per-lap change [0, 1, -1, 1, -1, 2]
+   ends at step 56 after 5 laps: 6 long runs, per-lap change [0, 1, 0, 0, -1, 2]
+   ends at step 1500 after 361 laps: 6 long runs, per-lap change [1, 0, 0, 0, 0, 1]

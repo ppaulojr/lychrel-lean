@@ -1,0 +1,13 @@
+k=39292 n=16337 d_no=13 -> fooling at D=12
+  T= 1: no witness found (w<=4)
+  T= 2: no witness found (w<=4)
+  T= 3: no witness found (w<=4)
+  T= 4: no witness found (w<=4)
+  T= 5: no witness found (w<=4)
+  T= 6: no witness found (w<=4)
+  T= 7: no witness found (w<=4)
+  T= 8: no witness found (w<=4)
+  T= 9: no witness found (w<=4)
+  T=10: no witness found (w<=4)
+  T=11: no witness found (w<=4)
+  T=12: no witness found (w<=4)

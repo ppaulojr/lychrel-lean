@@ -1,0 +1,35 @@
+A_literature — working notes (sources opened, and local checks). Final report is the agent's message.
+
+SOURCES OPENED (WebFetch), with what each was used for
+- https://en.wikipedia.org/wiki/Lychrel_number  (stored copy 2026-12-14): base-2 pattern 10110 -> "10",1^(n+1),"01",0^(n+1) after 4n steps;
+  bases 11,17,20,26 + powers of 2 (cites Seal letter, OEIS A060382); 196 records (Killman 1985; Walker 1987-90;
+  Irvin & Simkins 1995; Doucette 2000; VanLandingham 2006; Dolbeau 2011/2015); seed/kin/thread; heuristic claim
+  cites MathOverflow q/117277 (flagged "better source needed"); no 2026 results; Sprague not named.
+- https://mathworld.wolfram.com/LychrelNumber.html (modified 2026-11-29): Hughes base 6, two families, 110+2m / 108+2m digits,
+  12 steps m -> m+3, runs of 0s and 5s; AI-assisted; Lean. Refs: mathdiscoveries.org/results/lychrel-base-6-families,
+  palomar-registry.org entry PALOMAR-2026-11-22-000028 v3 (not opened).
+- https://mathworld.wolfram.com/196-Algorithm.html : records (Walker, Irvin, VanLandingham 724,756,966 its / 300M digits),
+  rec.puzzles correction; first candidates 196,295,394,493,592,689,691,788,790,879,887. No statistics.
+- https://mathpages.com/home/kmath004/kmath004.htm : mirror digits differ by <=1; no carry => palindrome; base-2 proof by
+  growing blocks + induction; base 2^k cycles of length 2(k+1); Seal "sporadic examples"; 63 candidates <= 4619 -> 3 sequences;
+  "quasi-periodicity of order 8" for sequence C from 1750067 (quantity unspecified); base-3 "period near 13".
+- https://mathpages.com/home/kmath602/kmath602.htm : exploratory, no proof, no automaton; small binary seeds settle into
+  self-similar patterns; 215302 irregular ~500 steps then settles; 271 smallest binary seed not known to settle.
+- https://p196.org/html/papers4.html : informal notes (7/14/03); Kruppa's overflow-palindrome condition (pair sums 11 or 0,
+  centre 0); pair sum 9 most frequent; recurring pair-sum strings in 196 iterates.
+- https://arxiv.org/abs/2408.02527 (v2, 2026-03-16) Almirantis & Li: hybrid reverse-add/subtract map; no undecidability claim.
+- https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/ : Alpoge, 20 Nov 2026,
+  claimed (G)RH proof with Claude + ~17M Lean lines, unverified at the time; no mention of 196.
+- False leads: https://www.preprints.org/manuscript/202611.0575 (digit-sum map), https://arxiv.org/abs/math/0511366v2
+  (Pudwell, digit reversal multiples), https://zenodo.org/records/19476765 (unrelated).
+NOT OPENED (allowlist refused / not found by search): zenodo.org/records/24581754 (Kusayama), github.com/dew-web/lychrel-self-similar,
+  mathpages.com/home/dseal.htm (Seal), mathoverflow.net/q/117277, OEIS pages, Wikipedia talk page (fetch failed).
+
+LOCAL CHECKS (all single-threaded, seconds)
+- scripts/thread.py : 295,394,493,592,689,691,788,790,887 join 196's trajectory in <=1 step; 879,1997,7059 do not within 60.
+- scripts/overflow_pal.c, scripts/overflow_conv.c : for x <= 10^7, F(x) is an overflow palindrome  <=>  every outer pair sum
+  in {0,11} and (odd length) middle digit 0.  1456 cases each way (matches BRIEF count).
+- scripts/stats.py, stats_half.py, stats_pool.py, stats_consist.py ; data/p_k80000..p_k100000.txt, data/p_len.txt (from common/ra):
+  pooled low halves of F^k(196), k = 80000..100000 step 1000: digit freq 0:0.1038 1:0.0964 ... 9:0.1037 (non-overflow steps,
+  chi2 = 120.9, 9 df, 219,563 digits); overflow steps chi2 = 89.1 (172,654 digits); digit-0 excess in 19/21 iterates.
+  At k = 10^5 (non-overflow step): pair sum 9 frequency 0.111 vs ~0.05 for others; 55.5% of levels have pair sum <= 9.

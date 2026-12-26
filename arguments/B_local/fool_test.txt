@@ -1,0 +1,52 @@
+k=93 n=44 d_no=8 -> fooling at D=7
+  T= 1: no witness found (w<=4)
+  T= 2: no witness found (w<=4)
+  T= 3: no witness found (w<=4)
+  T= 4: no witness found (w<=4)
+  T= 5: no witness found (w<=4)
+  T= 6: no witness found (w<=4)
+  T= 7: no witness found (w<=4)
+  T= 8: no witness found (w<=4)
+  T= 9: no witness found (w<=4)
+  T=10: no witness found (w<=4)
+  T=11: no witness found (w<=4)
+  T=12: no witness found (w<=4)
+k=10513 n=4355 d_no=9 -> fooling at D=8
+  T= 1: VERIFIED witness, w=1, outer ctrl 0, inner ctrl 0
+  T= 2: VERIFIED witness, w=1, outer ctrl 10, inner ctrl 10
+  T= 3: VERIFIED witness, w=1, outer ctrl 1, inner ctrl 9
+  T= 4: VERIFIED witness, w=2, outer ctrl 1 0, inner ctrl 10 9
+  T= 5: VERIFIED witness, w=2, outer ctrl 3 0, inner ctrl 5 5
+  T= 6: VERIFIED witness, w=2, outer ctrl 1 0, inner ctrl 4 2
+  T= 7: VERIFIED witness, w=2, outer ctrl 2 3, inner ctrl 13 10
+  T= 8: VERIFIED witness, w=3, outer ctrl 10 14 0, inner ctrl 12 15 4
+  T= 9: VERIFIED witness, w=4, outer ctrl 14 15 0 0, inner ctrl 4 13 7 2
+  T=10: VERIFIED witness, w=4, outer ctrl 17 9 1 0, inner ctrl 8 6 1 10
+  T=11: VERIFIED witness, w=4, outer ctrl 4 4 3 0, inner ctrl 17 9 5 5
+  T=12: no witness found (w<=4)
+k=12682 n=5252 d_no=10 -> fooling at D=9
+  T= 1: VERIFIED witness, w=1, outer ctrl 10, inner ctrl 0
+  T= 2: VERIFIED witness, w=1, outer ctrl 5, inner ctrl 10
+  T= 3: VERIFIED witness, w=3, outer ctrl 2 4 1, inner ctrl 0 1 9
+  T= 4: VERIFIED witness, w=3, outer ctrl 10 16 0, inner ctrl 9 10 4
+  T= 5: VERIFIED witness, w=3, outer ctrl 5 8 0, inner ctrl 6 5 2
+  T= 6: VERIFIED witness, w=3, outer ctrl 13 6 0, inner ctrl 3 12 10
+  T= 7: no witness found (w<=4)
+  T= 8: no witness found (w<=4)
+  T= 9: no witness found (w<=4)
+  T=10: no witness found (w<=4)
+  T=11: no witness found (w<=4)
+  T=12: no witness found (w<=4)
+k=35276 n=14650 d_no=13 -> fooling at D=12
+  T= 1: VERIFIED witness, w=1, outer ctrl 0, inner ctrl 7
+  T= 2: VERIFIED witness, w=1, outer ctrl 0, inner ctrl 3
+  T= 3: VERIFIED witness, w=1, outer ctrl 0, inner ctrl 1
+  T= 4: VERIFIED witness, w=3, outer ctrl 10 0 0, inner ctrl 10 9 10
+  T= 5: VERIFIED witness, w=3, outer ctrl 5 0 0, inner ctrl 6 4 5
+  T= 6: VERIFIED witness, w=4, outer ctrl 1 0 0 0, inner ctrl 1 5 8 15
+  T= 7: VERIFIED witness, w=4, outer ctrl 7 3 0 0, inner ctrl 9 13 1 7
+  T= 8: VERIFIED witness, w=4, outer ctrl 18 1 0 0, inner ctrl 11 14 10 13
+  T= 9: VERIFIED witness, w=4, outer ctrl 9 1 0 0, inner ctrl 2 8 7 6
+  T=10: VERIFIED witness, w=4, outer ctrl 6 5 0 0, inner ctrl 2 6 1 5
+  T=11: VERIFIED witness, w=4, outer ctrl 7 7 0 0, inner ctrl 1 7 10 12
+  T=12: no witness found (w<=4)

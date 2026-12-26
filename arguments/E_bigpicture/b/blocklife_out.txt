@@ -1,0 +1,17 @@
+base 2, a=60, T=400, trials=60: palindrome 16 (steps [1, 2, 2, 2, 3, 4, 4, 5, 5, 6, 9, 10]), blocks died 18, blocks alive at T 26
+   death step quartiles: 39, 45, 58, max 102
+   longest run at T among survivors: [84, 99, 99, 100, 100, 100, 101, 101, 101, 102, 104, 106, 115, 132, 133, 133, 134, 136, 158, 160, 161, 161, 164, 164, 164, 166]
+base 3, a=60, T=400, trials=60: palindrome 7 (steps [1, 2, 4, 4, 4, 5, 16]), blocks died 53, blocks alive at T 0
+   death step quartiles: 50, 52, 57, max 132
+base 4, a=60, T=400, trials=60: palindrome 4 (steps [2, 3, 7, 7]), blocks died 56, blocks alive at T 0
+   death step quartiles: 53, 56, 61, max 149
+base 9, a=60, T=400, trials=60: palindrome 3 (steps [1, 5, 7]), blocks died 57, blocks alive at T 0
+   death step quartiles: 64, 68, 71, max 189
+base 10, a=60, T=400, trials=60: palindrome 5 (steps [1, 1, 2, 2, 3]), blocks died 55, blocks alive at T 0
+   death step quartiles: 65, 68, 71, max 182
+base 11, a=60, T=400, trials=60: palindrome 4 (steps [1, 1, 2, 10]), blocks died 56, blocks alive at T 0
+   death step quartiles: 65, 69, 71, max 171
+base 10, a=30, T=120, trials=40: palindrome 3 (steps [1, 3, 9]), blocks died 37, blocks alive at T 0
+   death step quartiles: 32, 34, 36, max 41
+base 10, a=120, T=480, trials=40: palindrome 3 (steps [1, 3, 9]), blocks died 37, blocks alive at T 0
+   death step quartiles: 129, 134, 137, max 157

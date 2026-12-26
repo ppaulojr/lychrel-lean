@@ -1,0 +1,21 @@
+Part A (x = 1..1e7): mismatches 0; overflow palindromes 1456; no-overflow palindromes 831875
+Part B n= 1: 9 pair-sum sequences, mismatches 0; #x with overflow palindrome 0 (formula 8*9^(floor(n/2)-1) = 0); no-overflow 4 (formula 4)
+Part B n= 2: 18 pair-sum sequences, mismatches 0; #x with overflow palindrome 8 (formula 8*9^(floor(n/2)-1) = 8); no-overflow 45 (formula 45)
+Part B n= 3: 180 pair-sum sequences, mismatches 0; #x with overflow palindrome 8 (formula 8*9^(floor(n/2)-1) = 8); no-overflow 225 (formula 225)
+Part B n= 4: 342 pair-sum sequences, mismatches 0; #x with overflow palindrome 72 (formula 8*9^(floor(n/2)-1) = 72); no-overflow 2475 (formula 2475)
+Part B n= 5: 3420 pair-sum sequences, mismatches 0; #x with overflow palindrome 72 (formula 8*9^(floor(n/2)-1) = 72); no-overflow 12375 (formula 12375)
+Part B n= 6: 6498 pair-sum sequences, mismatches 0; #x with overflow palindrome 648 (formula 8*9^(floor(n/2)-1) = 648); no-overflow 136125 (formula 136125)
+Part B n= 7: 64980 pair-sum sequences, mismatches 0; #x with overflow palindrome 648 (formula 8*9^(floor(n/2)-1) = 648); no-overflow 680625 (formula 680625)
+Part B n= 8: 123462 pair-sum sequences, mismatches 0; #x with overflow palindrome 5832 (formula 8*9^(floor(n/2)-1) = 5832); no-overflow 7486875 (formula 7486875)
+Part B n= 9: 1234620 pair-sum sequences, mismatches 0; #x with overflow palindrome 5832 (formula 8*9^(floor(n/2)-1) = 5832); no-overflow 37434375 (formula 37434375)
+Part B n=10: 2345778 pair-sum sequences, mismatches 0; #x with overflow palindrome 52488 (formula 8*9^(floor(n/2)-1) = 52488); no-overflow 411778125 (formula 411778125)
+Part B n=11: 23457780 pair-sum sequences, mismatches 0; #x with overflow palindrome 52488 (formula 8*9^(floor(n/2)-1) = 52488); no-overflow 2058890625 (formula 2058890625)
+Part B n=12: 44569782 pair-sum sequences, mismatches 0; #x with overflow palindrome 472392 (formula 8*9^(floor(n/2)-1) = 472392); no-overflow 22647796875 (formula 22647796875)
+Part B n=13: 445697820 pair-sum sequences, mismatches 0; #x with overflow palindrome 472392 (formula 8*9^(floor(n/2)-1) = 472392); no-overflow 113238984375 (formula 113238984375)
+Part B n=14: 846825858 pair-sum sequences, mismatches 0; #x with overflow palindrome 4251528 (formula 8*9^(floor(n/2)-1) = 4251528); no-overflow 1245628828125 (formula 1245628828125)
+Part C (random n in [14,3000]): {0,11}-structured: 20000 tests, 0 failures; perturbed: 20000 tests, 0 mismatches with prediction;
+        all s<=9: 20000 tests, 0 failures; one level raised to >=10: 20000 tests, 0 mismatches
+
+real	0m37.020s
+user	0m36.982s
+sys	0m0.009s

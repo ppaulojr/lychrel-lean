@@ -1,0 +1,6 @@
+k=39292 n=16337 d_no=13 -> fooling at D=12 (beam 300, width <= 24)
+  T= 16: outer controller not found
+  T= 24: outer controller not found
+k=53144 n=22088 d_no=11 -> fooling at D=10 (beam 300, width <= 24)
+  T= 16: VERIFIED witness on full-length number (outer width 5, inner width 8)
+  T= 24: VERIFIED witness on full-length number (outer width 5, inner width 11)

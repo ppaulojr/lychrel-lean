@@ -4,8 +4,8 @@ title: "Lychrel numbers in Lean: a machine-checked proof of Kusayama's base-9 fa
 authors:
   - family-names: "Oliveira Junior"
     given-names: "Pedro Paulo de Magalhães"
-version: "1.0.1"
-date-released: 2026-12-14
+version: "1.1.0"
+date-released: 2026-12-26
 doi: 10.5281/zenodo.25169722
 license: MIT
 repository-code: "https://github.com/ppaulojr/lychrel-lean"

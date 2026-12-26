@@ -1,0 +1,4 @@
+distinct first palindromes with >= 8 digits reached at step >= 2 from x < 10^6: 493
+  F^(k-1) produced by an overflow step: False; palindrome step overflowed: False: 112 (0.227)
+  F^(k-1) produced by an overflow step: True ; palindrome step overflowed: False: 381 (0.773)
+for comparison, fraction of overflow steps along long trajectories: 0.414

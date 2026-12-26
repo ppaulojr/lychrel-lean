@@ -60,12 +60,19 @@ All main theorems depend only on `propext`, `Classical.choice` and `Quot.sound`;
 | `search/bigbox/` | Script and instructions for running base 10 on a large machine |
 | `search/family.py` | Family descriptions, members, direct simulation |
 | `verification/` | Build, axiom-audit and kernel-replay logs |
+| `arguments/` | Search for a non-family argument for 196: five agent studies and the window test |
 | `README.pt.md` | Project notes in Portuguese |
 
 ## Base 10
 
 No base-10 Lychrel number is known. Our searches exclude families with single-digit blocks in base 10 for periods K = 2 to 16, with no limit on the number of block pairs (`search/back.c`; one pattern at K = 11 by `search/famdfs3.c`). Details in `verification/base10-k2-16.md`.
 Kusayama reports that base 10 has no two-run cycles for periods 2 to 23.
+
+We also looked for arguments other than families (`arguments/`). Congruences cannot separate
+any trajectory from palindromes (proved, every seed and modulus); arguments that see a bounded
+number of levels, even over windows of 32 steps, cannot prove 196 Lychrel at the depths
+reached by its trajectory; and 196's trajectory is statistically typical. The remaining open
+routes are listed in `arguments/README.md`.
 
 ## Credits
 

@@ -1,0 +1,22 @@
+L   P_g0(all L free)   P_g1   P_g2   0.55^L    ratio-per-level g0 / g2 (P_L/P_{L-1})
+  1  5.496e-01  5.551e-01  5.532e-01  5.500e-01   0.550  0.553
+  2  3.622e-01  3.117e-01  3.119e-01  3.025e-01   0.659  0.564
+  3  2.291e-01  1.726e-01  1.762e-01  1.664e-01   0.632  0.565
+  4  1.471e-01  9.545e-02  9.968e-02  9.151e-02   0.642  0.566
+  5  9.412e-02  5.293e-02  5.640e-02  5.033e-02   0.640  0.566
+  6  6.034e-02  2.940e-02  3.192e-02  2.768e-02   0.641  0.566
+  8  2.485e-02  9.000e-03  1.025e-02  8.373e-03   0.642  0.565
+ 10  1.030e-02  2.733e-03  3.339e-03  2.533e-03   0.645  0.574
+ 12  4.316e-03  8.352e-04  1.114e-03  7.662e-04   0.648  0.578
+ 15  1.162e-03  1.518e-04  1.961e-04  1.275e-04   0.641  0.553
+ 20  1.202e-04  1.238e-05  1.230e-05  6.416e-06   0.639  0.581
+ 25  1.102e-05  1.997e-06  0.000e+00  3.229e-07   0.633  0.553
+ 30  7.112e-07  0.000e+00  0.000e+00  1.625e-08   0.667  0.553
+/home/claude/ideas/C_structure/cfree_decay.py:30: RuntimeWarning: invalid value encountered in scalar divide
+  r0 = P['g0'][li] / P['g0'][li - 1] if li else P['g0'][0]
+ 35  0.000e+00  0.000e+00  0.000e+00  8.179e-10   nan  0.553
+ 40  0.000e+00  0.000e+00  0.000e+00  4.116e-11   nan  0.553
+g0: fitted decay per level (L=8..25) = 0.6352; levels sampled 2812116
+g1: fitted decay per level (L=8..25) = 0.6084; levels sampled 2503544
+g2: fitted decay per level (L=8..25) = 0.5654; levels sampled 1463791
+transfer-matrix eigenvalue, adjacent-sum model (g0, iid digits, iid d): 0.6414

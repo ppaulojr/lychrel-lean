@@ -11,6 +11,33 @@ depois prova.
 | 3+ | ✔ | **base 9**: família independente (período 10, blocos crescendo 2 por volta), provada em Lean; a primeira família de base 9 é de Kusayama (out/2026) |
 | 3 | ✔ | busca generalizada: base 10 **não tem** famílias autorreprodutoras numa classe ampla (resultado negativo computacional) |
 | 4 | em andamento | invariantes regulares: transdutor dobrado ✔, aprendiz SAT ✔ (calibrado na base 2) |
+| 5 | ✔ | base 10 sem famílias de blocos de um dígito para períodos 2 a 16, sem limite de pares (`search/back.c`) |
+| 6 | ✔ | argumentos além das famílias: cinco agentes e o teste da janela (`arguments/`) — várias rotas fechadas com prova |
+
+---
+
+## Marco 6 — argumentos além das famílias (26/12/2026)
+
+Cinco agentes, cada um num ângulo, com as afirmações principais reconferidas de forma
+independente. Detalhes e código em `arguments/` (relatórios em inglês).
+
+**Fechado:**
+- **Restos (congruências):** para qualquer semente e qualquer módulo, de cada dois iterados
+  seguidos, pelo menos um tem o resto de algum palíndromo do mesmo tamanho (provado).
+- **Visões das pontas:** nenhum conjunto decidido pelos 3 níveis de fora é invariante
+  (provado); na trajetória do 196, visões até profundidade 27 são refutadas.
+- **Janelas locais:** um número de 14.635 dígitos coincide com o 196 nas somas dos 12 pares de
+  fora e dos 12 de dentro por 32 passos e vira palíndromo. A janela de dois passos reduz a
+  profundidade necessária em só 1,85% dos passos e nunca nos recordes (`arguments/window/`).
+- **Invariantes aditivos:** nada novo em 74 classes.
+- **Estatística:** o 196 é típico em cerca de 1.200 medidas.
+- **"Quase todos":** implicaria a existência de um número de Lychrel na base 10.
+
+**Aberto:** invariantes por autômato (≥ 9 estados já para os 12 primeiros iterados),
+universalidade na base 2, famílias da base 10 com blocos de mais de um dígito.
+
+**Identidade:** sem estouro, y − rev(y) = 99·E (E = "vai um" lidos ao contrário); com estouro,
+rev(y) = 10y − 99(10E+1), logo o palíndromo é 11(10E+1), só com dígitos 0, 1 e 2.
 
 ---
 

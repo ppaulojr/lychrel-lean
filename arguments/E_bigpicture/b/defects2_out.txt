@@ -1,0 +1,5 @@
+base 2 (K=4): {'pal': 5, 'grow': 43, 'dissolved': 0, 'other': 28}
+base 4 (K=6): {'pal': 0, 'grow': 0, 'dissolved': 75, 'other': 1}
+base 11 (K=6): {'pal': 0, 'grow': 0, 'dissolved': 76, 'other': 0}
+base 17 (K=6): {'pal': 0, 'grow': 0, 'dissolved': 76, 'other': 0}
+base 26 (K=4): {'pal': 0, 'grow': 0, 'dissolved': 76, 'other': 0}

@@ -1,0 +1,2 @@
+k=35276 n=14650 d_no=13 -> fooling at D=12 (beam 300, width <= 40)
+  T= 40: outer controller not found
